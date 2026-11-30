@@ -494,6 +494,7 @@ export const BLOG_POSTS: BlogPost[] = [
       alt: 'Illustration of a field workforce management dashboard showing technician schedules, job assignments and job status for a service team',
     },
     publishedAt: '2026-11-18',
+    updatedAt: '2026-11-30',
     author: 'FSMFlow Team',
     primaryKeyword: 'Field Workforce Management Software',
     secondaryKeywords: ['Field Workforce Management System', 'Field Employee Management Software', 'Field Staff Management Software', 'Field Technician Management Software', 'Workforce Management Software for Small Businesses', 'Field Staff Scheduling Software', 'Field Employee Tracking Software', 'Field Service Workforce Management', 'Workforce Scheduling Software', 'Field Team Management Software', 'Field Service Management Software', 'Technician Scheduling Software'],

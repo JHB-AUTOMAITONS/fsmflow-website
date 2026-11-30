@@ -3539,6 +3539,10 @@ export const FIELD_WORKFORCE_FAQS: { q: string; a: string }[] = [
     a: 'Yes. Job assignment is a core function. A manager picks the technician, and the job appears on that person’s schedule and phone. Better systems also show who is free, who is already booked and what skills each technician has, so the assignment is a decision rather than a guess.',
   },
   {
+    q: 'How much does field workforce management software cost?',
+    a: 'The cost depends on the pricing model, the size of your team and the features you need. Common models are a per-user monthly subscription, an annual subscription, usage-based billing and custom pricing for larger multi-branch teams. Compare the total for your own number of technicians and branches, and ask what is included. FSMFlow prices its Starter and Growth plans per technician per month, with custom pricing for larger teams.',
+  },
+  {
     q: 'How does field workforce management software improve productivity?',
     a: 'It removes repeated phone calls, double bookings and paperwork, and it makes uneven workloads visible. Technicians spend less time asking for details and updating the office, and managers spend less time chasing status. The gain depends on how well the software fits your workflow and how consistently the team uses it.',
   },
@@ -3566,6 +3570,60 @@ export const FIELD_WORKFORCE_ARTICLE: BlogBlock[] = [
   ),
   p(
     'Field Workforce Management Software gives the office and the field team one shared view of employees, schedules, job assignments and job progress. This guide explains what it is, which problems it solves, the 12 features to check, how different industries use it and how to choose the right system for a small or growing business. It is written for owners and managers of AC, CCTV, solar, electrical, plumbing, construction and maintenance businesses.',
+  ),
+  h2('Best Field Workforce Management Software'),
+  p(
+    'There is no single best field workforce management system for every business, because “field workforce” can mean very different teams. Some products are built to track field sales staff and attendance, some to run sales and distribution, and some to schedule and complete service jobs at customer sites. The table below summarises how each option describes itself on its own website, so you can shortlist field workforce management software in India by the kind of work your team does. Features, plans and pricing change, so confirm current details with each vendor before you decide.',
+  ),
+  {
+    type: 'table',
+    caption: 'Field workforce management software options compared by best fit and key capabilities, based on each vendor’s website',
+    head: ['Software', 'Best suited for', 'Key capabilities'],
+    rows: [
+      [
+        'FSMFlow',
+        'Indian service businesses that send technicians to customer sites, such as AC, CCTV, solar, construction and maintenance companies',
+        'Technician scheduling and job assignment, work orders, a mobile app for technicians, customer and service history, AMC and warranty tracking, inventory, quotations and reports. Not an HRMS or payroll tool',
+      ],
+      [
+        'FieldWeb',
+        'Home service businesses across many trades, including HVAC, plumbing, CCTV and electrical repair',
+        'Quotes, job scheduling, invoicing, AMC management, inventory, asset management, lead management and technician tracking',
+      ],
+      [
+        'Zoho FSM',
+        'Service businesses and contractors',
+        'Work order management, a dispatch console with Gantt, grid and calendar views, recurring maintenance work orders, job sheets, invoicing and a mobile app',
+      ],
+      [
+        'FieldTrack360',
+        'Field employee and sales teams in sectors such as FMCG, logistics, construction and telecom',
+        'GPS location tracking, attendance and leaves, task and visit monitoring, expense management, route optimisation, offline sync and reports',
+      ],
+      [
+        'Lystloc',
+        'Field teams in sectors such as finance, delivery, pharma, logistics and field services',
+        'Live field tracking, location-based attendance, task and schedule assignment, visit notes and field sales reports',
+      ],
+      [
+        'Unolo',
+        'Field sales and field operations teams',
+        'Location tracking, attendance, geo-verified client visits, targets, expense management and order booking',
+      ],
+      [
+        'FieldAssist',
+        'Consumer goods (FMCG and CPG) brands',
+        'Sales force automation, distributor management, van sales, route optimisation and analytics',
+      ],
+      [
+        'BeatRoute',
+        'Retail sales and distribution businesses such as FMCG, building materials, agri-inputs and pharma',
+        'Sales force automation, distributor management, a retailer app and route optimisation',
+      ],
+    ],
+  },
+  p(
+    'How to read this list: FSMFlow, FieldWeb and Zoho FSM focus on running service jobs from request to completion. FieldTrack360, Lystloc and Unolo lean towards field employee tracking, attendance and field sales activity. FieldAssist and BeatRoute are sales and distribution platforms rather than service-job tools. The descriptions come from each company’s public website and we have not tested the other products, so run your own demo before you shortlist.',
   ),
   h2('What Is Field Workforce Management Software?'),
   p(
@@ -3703,6 +3761,45 @@ export const FIELD_WORKFORCE_ARTICLE: BlogBlock[] = [
   p(
     'Consider a ten-technician AC company in peak season. Without software, the dispatcher keeps the day in a notebook and phones three people to fit in one breakdown call. With a shared schedule, the dispatcher sees who has room, assigns the job and the technician receives it on the phone. The same work gets done with fewer calls, and the customer hears back sooner.',
   ),
+  h2('How Field Workforce Management Software Improves Daily Operations'),
+  p(
+    'The productivity gains above come from small routines that change every working day. These are the five places a service team notices the difference first.',
+  ),
+  h3('Centralized job management'),
+  p(
+    'Every request, from a phone call to a walk-in, becomes one job with a customer, a site, a work type and an owner. Nothing lives only in a chat thread, so nobody has to search for the details of a job before dispatching it. This is the role of [work order management](/features/work-order-management-software) in a field team.',
+  ),
+  h3('Technician scheduling'),
+  p(
+    'Technician scheduling software puts each day’s jobs on a shared calendar, so a manager can see who is free, who is travelling and who is already booked. When an urgent call arrives, one visit can be moved without breaking the rest of the plan.',
+  ),
+  h3('Field communication'),
+  p(
+    'Instead of repeating instructions over calls, the office updates the job and the technician sees the change on the phone. The technician sends back notes, photos and status from the site, so field team management software replaces many “where are you?” and “what is the model?” calls.',
+  ),
+  h3('Operational visibility'),
+  p(
+    'Managers can see assigned, ongoing, pending and completed jobs in one view and filter them by technician or date. Delays are noticed while there is still time to act, not after the customer calls to complain.',
+  ),
+  h3('Digital service records'),
+  p(
+    'Visit notes, parts used, photos and customer sign-off are stored against the customer and the equipment. The next technician starts with the history instead of repeating the diagnosis, and contract visits can be tracked through [AMC and warranty management](/features/warranty-management-software).',
+  ),
+  h2('Real-World Workflow: An HVAC Service Visit from Request to Review'),
+  p(
+    'A short example shows how these pieces fit together. Take an AC service company that receives a breakdown call from a customer whose cassette AC has stopped cooling.',
+  ),
+  ul(
+    'Customer service request: The coordinator records the call as a job with the customer, site address, unit and complaint, and marks it as a breakdown.',
+    'Job assignment: The coordinator checks which technicians are free, qualified for cassette units and close to the site, then assigns the job. Planned AMC visits for the day stay in place.',
+    'Technician receives job details: The job appears on the technician’s phone with the address, contact number, unit details and notes from earlier visits.',
+    'Technician service visit: The technician marks the job as started, diagnoses the fault, follows the checklist and records any parts used.',
+    'Work completion updates: The technician adds photos and notes, marks the job complete and shares the service report with the customer.',
+    'Manager reviews progress: The manager sees the job as completed, checks the notes and parts used, and reviews pending jobs for the rest of the day.',
+  ),
+  p(
+    'The same flow works for installations and routine servicing, with a different checklist. For a deeper look at this trade, read our guide to [HVAC technician management and AMC renewals](/blog/hvac-technician-management-amc-renewals) or see the [HVAC field service software](/solutions/hvac-field-service-software) page.',
+  ),
   h2('How Different Industries Benefit from Field Workforce Management Software'),
   p(
     'Each trade uses the same core ideas, scheduling, assignment and tracking, in a different way. The examples below show how they apply in practice.',
@@ -3761,6 +3858,27 @@ export const FIELD_WORKFORCE_ARTICLE: BlogBlock[] = [
   ),
   p(
     'Many of these teams fit the [service business management software](/solutions/service-business-management-software) model.',
+  ),
+  h3('Industry decision matrix'),
+  p(
+    'If you are short on time, use this matrix to see which capabilities matter most for your trade when you compare field workforce management software.',
+  ),
+  {
+    type: 'table',
+    caption: 'Industry decision matrix: capabilities to prioritise in field workforce management software by industry',
+    head: ['Industry', 'Relevant capabilities'],
+    rows: [
+      ['HVAC and AC service', 'Technician scheduling, maintenance records, service requests and spare parts'],
+      ['CCTV installation', 'Site visits, installation jobs and maintenance'],
+      ['Solar businesses', 'Installation workflows, service visits and project tracking'],
+      ['Construction', 'Site tasks, field teams and progress tracking'],
+      ['Plumbing', 'Emergency job scheduling and technician allocation'],
+      ['Electrical services', 'Work orders, scheduling and service reporting'],
+      ['Equipment maintenance', 'Asset history and preventive maintenance'],
+    ],
+  },
+  p(
+    'Businesses that maintain equipment should also look at [asset management](/features/asset-management-software), which keeps each unit’s service history in one place.',
   ),
   h2('Manual Workforce Management vs Digital Workforce Management'),
   p(
@@ -3829,6 +3947,17 @@ export const FIELD_WORKFORCE_ARTICLE: BlogBlock[] = [
   p(
     'Evaluate real workflows before you buy. Give the vendor three of your actual jobs and ask them to run each through the system.',
   ),
+  h3('Extra checks for buyers in India'),
+  p(
+    'Team size, network coverage and branch structure vary widely across Indian service businesses, so add these checks to the ten criteria above.',
+  ),
+  ul(
+    'Connectivity and offline use: Technicians often work in basements, plant rooms and remote sites. Ask whether the app works without a signal and syncs later, and if it does not, what the technician can still do.',
+    'Customer and service history: Open a customer record in the demo and check that earlier visits, equipment, parts and notes are easy to find.',
+    'Scalability: Ask what changes when you double the number of technicians, and whether adding roles or branches needs a new plan.',
+    'Multi-location operations: Check that each branch can keep its own schedule while you still see the whole business in one view.',
+    'Pricing model: Find out whether you pay per user, per month, per year or by usage, and what is included. The pricing guide below explains the common models.',
+  ),
   h3('A practical buyer’s checklist'),
   ul(
     'Can I manage all my field employees?',
@@ -3838,6 +3967,7 @@ export const FIELD_WORKFORCE_ARTICLE: BlogBlock[] = [
     'Can I manage customer service requests?',
     'Can I generate operational reports?',
     'Can the software support business growth?',
+    'Can it cope with weak connectivity and several branches?',
     'Is the pricing suitable for my business?',
   ),
   h2('Common Mistakes to Avoid When Choosing Workforce Management Software'),
@@ -3850,6 +3980,37 @@ export const FIELD_WORKFORCE_ARTICLE: BlogBlock[] = [
     'Not considering future business growth: Think about the next two years, not only this month.',
     'Failing to evaluate actual product usability: A polished demo is not the same as a tool your team can use.',
     'Not requesting a demo before purchasing: A live session with your own jobs reveals gaps quickly.',
+  ),
+  h2('Field Workforce Management Software Pricing Guide'),
+  p(
+    'Pricing differs between vendors, so compare the model as well as the number. This guide explains the common approaches without quoting figures, because plans change over time.',
+  ),
+  h3('Per-user pricing'),
+  p(
+    'Many products charge for each user, or for each technician, every month. The cost grows with your team, which is easy to predict. Ask whether office staff such as dispatchers and accountants count as users.',
+  ),
+  h3('Monthly subscription'),
+  p(
+    'Monthly billing keeps commitment low and suits a team that is still testing the software or expects its size to change. It is usually the most flexible way to start.',
+  ),
+  h3('Annual subscription'),
+  p(
+    'Some vendors also offer annual plans. These may be priced differently from monthly billing, so ask for both quotes and check what happens if you add users mid-year.',
+  ),
+  h3('Custom pricing'),
+  p(
+    'Larger teams and multi-branch businesses are often quoted individually, based on team size, branches and requirements. Expect a demo and a discussion before you see a price.',
+  ),
+  h3('Factors that affect pricing'),
+  ul(
+    'Number of users or technicians, and whether office users are counted.',
+    'Which modules are included, such as scheduling, work orders, inventory, AMC tracking and reports.',
+    'Number of branches or service locations.',
+    'Usage-based charges, since some products bill by the number of jobs or appointments rather than by user.',
+    'Setup, data import, training and support level.',
+  ),
+  p(
+    'FSMFlow’s Starter and Growth plans are priced per technician per month, with custom pricing for larger multi-branch teams. See the [pricing page](/pricing) for the current plan details.',
   ),
   h2('Why Small and Growing Service Businesses Should Consider FSMFlow'),
   p(
