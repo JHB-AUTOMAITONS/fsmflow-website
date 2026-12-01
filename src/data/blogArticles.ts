@@ -5249,3 +5249,373 @@ export const JOB_CARD_ARTICLE: BlogBlock[] = [
     'Start by mapping how a job moves through your business today and where it stalls. Then trial two or three systems with real jobs and ask the hard questions about mobile use, VAT and support. To see how it works in practice, explore [FSMFlow](/) or [request a demo](/demo).',
   ),
 ]
+
+/* -------------------------------------------------------------------------- */
+/* Field service work order management                                         */
+/* -------------------------------------------------------------------------- */
+
+export const WORK_ORDER_FAQS: { q: string; a: string }[] = [
+  {
+    q: 'What is field service work order management?',
+    a: 'Field service work order management is the process of turning each service request into a structured work order, assigning it to a technician, scheduling the visit, tracking its status and closing it with a record of the work done. It gives office teams and technicians one shared view of every job.',
+  },
+  {
+    q: 'What is a work order in field service management?',
+    a: 'A work order is the record of a single service job. It holds the customer, site, problem, assigned technician, schedule, priority, status, notes, parts used and completion details, so everyone involved in the job works from the same information.',
+  },
+  {
+    q: 'How does field service work order management software work?',
+    a: 'Work order management software records a service request, converts it into a work order, lets the office assign and schedule it, and shows the job on the technician’s phone. The technician updates status, notes and parts as work happens, and the completed job becomes part of the customer’s service history.',
+  },
+  {
+    q: 'What are the benefits of work order management software?',
+    a: 'Work order management software gives a service business clearer job organisation, visible technician assignments, real-time status, searchable service history and fewer lost or duplicated jobs. It also helps office and field teams communicate from one record instead of calls and chat threads. Results depend on how consistently the team uses it.',
+  },
+  {
+    q: 'What information should a field service work order contain?',
+    a: 'A field service work order should contain the customer and contact details, service location, reported problem, work description, assigned technician, scheduled date and time, priority, status, service notes, parts or materials used and completion details. Many teams also attach photos and customer sign-off.',
+  },
+  {
+    q: 'What is the difference between a service request and a work order?',
+    a: 'A service request is the customer’s report of a problem or need. A work order is the structured job record created from it to plan and carry out the work. The request starts the workflow; the work order organises assignment, scheduling, execution and completion.',
+  },
+  {
+    q: 'How can businesses track field service work orders?',
+    a: 'Businesses track work orders by giving each job a status such as pending, assigned, in progress or completed, and keeping those statuses in one shared system. Managers filter by status, technician or date, and technicians update the job from the field so the status stays accurate.',
+  },
+  {
+    q: 'How does work order management software help technicians?',
+    a: 'It gives technicians the day’s jobs, customer details, site address, problem description and past service history on a phone, and lets them record notes, parts, photos and completion on site. That reduces calls to the office, repeat questions and end-of-day paperwork.',
+  },
+  {
+    q: 'Which businesses need field service work order management software?',
+    a: 'Any business that sends technicians to customer sites can benefit, including AC and HVAC, CCTV, solar, electrical, plumbing and industrial maintenance teams. The need grows with the number of technicians, jobs and repeat customers, usually once memory and chat threads stop being reliable.',
+  },
+  {
+    q: 'How do I choose the right work order management software?',
+    a: 'Start with your own workflow: job volume, job types, number of technicians and how the team works in the field. Then test work order creation, assignment, scheduling, status tracking, customer history, mobile use, reporting, pricing and support with real jobs during a trial or demo.',
+  },
+]
+
+export const WORK_ORDER_ARTICLE: BlogBlock[] = [
+  p(
+    'A customer calls to say their AC has stopped cooling. The complaint is jotted on a scrap of paper, the address is forwarded to a technician on WhatsApp, the technician fixes the unit, and the details of what he replaced stay in his head. Two weeks later the customer calls again, and nobody can say who attended, what was done or whether the job was ever closed.',
+  ),
+  p(
+    'That is what service operations look like without field service work order management. Field service work order management is the practice of turning every service request into a structured job record, assigning it, scheduling it, tracking its progress and closing it with proper documentation. It gives the office and the field one shared version of every job.',
+  ),
+  p(
+    'With two technicians, memory and chat messages can hold things together. As the business grows, paper slips, spreadsheets and WhatsApp threads multiply, and the usual problems follow: requests that never reach anyone, unclear assignments, late visits, missing job details and no reliable history. This guide explains what work orders are, how the workflow runs from request to completion, which features matter, how different trades use them and how to choose software, with practical examples for AC, CCTV, solar, electrical, plumbing and industrial maintenance teams.',
+  ),
+  h2('What Is Field Service Work Order Management?'),
+  p(
+    'Field service work order management is the process of creating, assigning, scheduling, tracking and completing work orders for jobs carried out at customer sites. A work order is the single record that connects a service request, the customer and site, the technician and the finished work, so a business can organise its service operations without relying on scattered messages.',
+  ),
+  p(
+    'In practice it covers everything that happens to a job after a customer asks for help: recording the request, creating the work order, choosing a technician, fixing a date, following the job’s status, capturing what was done and keeping the record for later. Teams may also call this service work order management, field service job management or service operations management, and the paper or digital records involved are often just called field service work orders. The names overlap; the idea is the same.',
+  ),
+  h3('Service request vs work order'),
+  p(
+    'A service request is what the customer reports: “my AC is not cooling.” A work order is what the business creates to act on it: a structured job with a location, description, technician, schedule and status. Not every request becomes a work order straight away. Some need a phone check, a site survey or a quotation first. We cover the relationship in detail later, and in our guide to [service request management](/blog/service-request-management-for-service-businesses).',
+  ),
+  h3('Example: an AC repair request becomes a work order'),
+  p('Here is how a single request moves through a well-run service business:'),
+  ul(
+    'A customer calls: the split AC in a clinic’s consultation room is blowing warm air.',
+    'The coordinator records the customer, the site address, the unit and the complaint as a service request.',
+    'The request is confirmed as billable repair work, so a work order is created with the problem description, priority and preferred time.',
+    'A technician with AC repair experience is assigned, and a visit is scheduled for the afternoon.',
+    'The technician opens the job, sees the unit’s history, finds a failed capacitor, replaces it and records the part and notes.',
+    'The status moves to completed, the customer confirms, and the visit stays on record for the next time the clinic calls.',
+  ),
+  p(
+    'Nothing in that chain is complicated. What matters is that every step happens against one record instead of in several people’s heads.',
+  ),
+  h2('What Is a Work Order in Field Service Management?'),
+  p(
+    'A work order in field service management is a document or digital record that describes a job a technician must carry out, who will do it, where and when, and what happened. It is the working document of a service business: the office creates it, the technician updates it, and the manager reviews it afterwards.',
+  ),
+  p('The exact fields vary by software and by trade, but a useful field service work order usually carries:'),
+  ul(
+    'Customer information: name, phone number and any contact person at the site.',
+    'Service location: full address, landmark and access notes such as gate or floor details.',
+    'Service request or complaint: what the customer reported, in their words.',
+    'Work description: what needs to be done, such as “check cooling on split AC, inspect capacitor and gas.”',
+    'Assigned technician: who is responsible for the visit.',
+    'Scheduled service date and time: the agreed visit window.',
+    'Job priority: for example urgent breakdown, normal repair or planned maintenance.',
+    'Work status: where the job stands right now.',
+    'Service notes: observations, findings and recommendations from the visit.',
+    'Parts or materials used: items replaced or consumed on the job, where relevant.',
+    'Completion details: what was done, when, and whether any follow-up is needed.',
+    'Customer-related service records: earlier work orders for the same customer or equipment.',
+  ),
+  p(
+    'Different businesses add their own fields. A CCTV installer may record camera locations and cable runs; a solar contractor may record panel counts and inverter details. Software also differs in which fields are standard and which can be customised, so check your own list of required fields before choosing a tool. For related reading, see our note on the [service report format](/blog/service-report-format-ac-cctv-solar) for AC, CCTV and solar jobs.',
+  ),
+  h2('Why Field Service Businesses Need Work Order Management'),
+  p(
+    'Managing work orders on paper, in spreadsheets or in chat apps works until volume rises. These are the problems service businesses most often run into, and each one traces back to information living in too many places:',
+  ),
+  ul(
+    'Lost service requests. A request taken by phone and noted on a sticky note is easy to misplace. The customer waits, then calls a competitor.',
+    'Missing job information. A technician arrives without the unit model, floor number or fault history and has to phone the office from the doorstep.',
+    'Unclear technician assignments. Two people assume the other one is covering the job, or both turn up.',
+    'Duplicate work orders. The same complaint is logged by two coordinators, or a customer’s repeat call creates a second job.',
+    'Delayed service visits. Without a clear schedule, non-urgent jobs slip and urgent ones are discovered late.',
+    'Difficulty tracking job status. The owner cannot tell which jobs are pending, running or finished without ringing around.',
+    'Poor communication between office and technicians. Instructions change on the phone, and the technician holds an old version of the job.',
+    'Incomplete service documentation. Notes, parts used and findings are missing, so invoicing and warranty questions become arguments.',
+    'Difficult customer follow-ups. Nobody remembers who promised a callback or whether the customer was satisfied.',
+    'Poor visibility into pending jobs. A backlog builds quietly until customers complain.',
+    'Difficulty managing multiple technicians. Workload becomes uneven, with some technicians overloaded and others idle.',
+    'Difficulty handling growing service volumes. The process that worked for ten jobs a week breaks at fifty.',
+  ),
+  p(
+    'None of these are technical problems. They are coordination problems, and that is exactly the gap a structured work order process fills.',
+  ),
+  h2('How Field Service Work Order Management Works'),
+  p(
+    'Workflows differ between businesses, but most follow the same eight steps from the first request to the final follow-up. Each step builds on the one before it, which is why it helps to keep them on one record.',
+  ),
+  h3('Step 1 – Receive a Service Request'),
+  p(
+    'Requests arrive by phone call, WhatsApp message, website form, email or a walk-in. Whatever the channel, record each one in a single place with the customer, location and complaint. If requests stay scattered across inboxes and chat threads, nobody can say how many are open or which have been answered. A consistent intake step also makes it easier to spot duplicates.',
+  ),
+  h3('Step 2 – Create a Work Order'),
+  p(
+    'When a request is confirmed as work to be done, convert it into a work order. Include customer details, site location, the service required, a clear job description and the visit details such as preferred time and priority. A complete work order saves the technician from calling the office for basics.',
+  ),
+  h3('Step 3 – Assign the Technician'),
+  p(
+    'Assign the job to someone suited to it. Coordinators usually weigh availability, skills, location and how much work the technician already has. Whether the software suggests technicians or leaves the choice to the coordinator depends on the product, so verify that before relying on it. The goal is a named person responsible for every open job.',
+  ),
+  h3('Step 4 – Schedule the Service Job'),
+  p(
+    'Fix a visit date and time and make sure it fits the technician’s day and the customer’s availability. Good work order scheduling keeps emergency calls and planned visits visible side by side so one does not silently crowd out the other. For more depth, see our guide to [technician scheduling software](/blog/technician-scheduling-software-for-service-businesses).',
+  ),
+  h3('Step 5 – Track Work Order Status'),
+  p(
+    'Status labels show where each job stands. Typical examples are pending, assigned, in progress and completed, though the names differ between systems. The status is only useful if it is true, so technicians should update it as work happens. Managers can then see pending and running jobs at a glance instead of asking for updates. This kind of field service job tracking works in any work order tracking system, from a carefully kept shared sheet to dedicated work order tracking software.',
+  ),
+  h3('Step 6 – Record Service Details'),
+  p(
+    'Technicians should record what they found, what they did, which parts were used and any recommendations. Photos help. These details are the evidence behind the invoice, the warranty decision and the next visit. Recording them while on site is more accurate than reconstructing them in the evening.',
+  ),
+  h3('Step 7 – Complete and Close the Work Order'),
+  p(
+    'Closing a work order means marking the job complete, confirming the work with the customer where the process requires it, and keeping the record. A closed work order with notes and parts is a service document the business can retrieve later for billing, quality checks or disputes.',
+  ),
+  h3('Step 8 – Follow Up with the Customer'),
+  p(
+    'A short follow-up after service confirms the problem is solved, catches repeat faults early and keeps the customer relationship warm. Because the work order is stored against the customer, the next person who handles a call can see the full service history. That is where the [service history](/features/asset-management-software) of each customer and unit becomes useful.',
+  ),
+  h2('Key Features of Field Service Work Order Management Software'),
+  p(
+    'A work order management system replaces notebooks and chat threads with one shared record, and the software behind it is sold under several names, including work order tracking software and service job management software. Feature sets vary widely, so use the list below as a checklist of capabilities to look for and confirm each one in a demo rather than assuming it.',
+  ),
+  h3('Work Order Creation and Management'),
+  p(
+    'The software should let you create work orders quickly with structured fields, edit them as plans change and search them later. Standard job types and templates help keep records consistent.',
+  ),
+  h3('Work Order Assignment'),
+  p(
+    'Look for a clear way to assign each job to a technician and to see every technician’s open work. Visibility matters as much as the assignment itself.',
+  ),
+  h3('Work Order Scheduling'),
+  p(
+    'Scheduling connects work orders to appointment dates and technician availability, so the office can see who is free before promising a visit. Some products also offer work order automation, such as recurring visits created from a maintenance schedule. Confirm what is automated and what stays manual.',
+  ),
+  h3('Work Order Status Tracking'),
+  p(
+    'Managers should be able to view pending, assigned, ongoing and completed jobs and filter them by technician, date or priority.',
+  ),
+  h3('Customer Information Management'),
+  p(
+    'A work order should be linked to the customer record, with contact details and past jobs, so repeat customers are recognised immediately.',
+  ),
+  h3('Service Location Management'),
+  p(
+    'Customers often have more than one site. The system should store each address and its job-site notes so technicians go to the right place with the right details.',
+  ),
+  h3('Technician Work Updates'),
+  p(
+    'Good technician work order management means technicians can update progress, notes and completion from their phones. Check how the mobile experience works, including in areas with weak signal.',
+  ),
+  h3('Work Order Documentation'),
+  p(
+    'Look for fields for service notes, observations and attachments such as photos, so documentation is created as part of the job and not as an afterthought.',
+  ),
+  h3('Parts and Material Tracking'),
+  p(
+    'Recording parts and materials used on each job supports accurate invoices and stock decisions. Whether the software only records parts or also adjusts stock levels varies, so ask what is supported.',
+  ),
+  h3('Work Order History'),
+  p(
+    'A searchable archive of earlier work orders helps answer “what was done last time?” in seconds and supports warranty and repeat-fault checks.',
+  ),
+  h3('Reporting and Operational Visibility'),
+  p(
+    'Reports should show completed jobs, pending work and technician activity, depending on the product. These views help owners spot backlogs and uneven workloads early.',
+  ),
+  h2('Benefits of Field Service Work Order Management'),
+  p(
+    'Organised work orders do not make a business grow on their own, and no software guarantees specific results. They do remove a lot of everyday friction, and the practical benefits are easy to see:',
+  ),
+  ul(
+    'Better service job organisation. Every job exists as a record, so nothing relies on a note or a memory.',
+    'Improved job visibility. The owner can see what is pending, running and completed without phoning technicians.',
+    'Clearer technician assignments. Each open job has a named owner, which ends the “I thought you were going” problem.',
+    'Better communication between office and field. Instructions live on the work order, so changes reach the technician in one place.',
+    'Reduced dependence on manual records. Fewer paper slips and spreadsheets to lose, retype or reconcile.',
+    'Easier service job tracking. Status labels make it simple to chase only the jobs that need attention.',
+    'Better customer service history. A repeat caller is recognised, and the technician knows what happened last time.',
+    'Improved service documentation. Notes, parts and findings are captured at the time of the job.',
+    'Better follow-up management. Completed jobs can be reviewed and customers contacted after service.',
+    'Improved operational coordination. Dispatch, scheduling and invoicing teams work from the same information.',
+    'Easier management of multiple jobs. A coordinator handling many visits a day can filter and prioritise.',
+    'Better scalability for growing businesses. The process stays workable as technicians and jobs increase.',
+  ),
+  h2('Manual Work Order Management vs Digital Work Order Management'),
+  p(
+    'Manual methods are cheap to start and fine for a very small team. The table shows where they typically struggle compared with digital work orders. Individual products differ, so treat the digital column as what good software should enable.',
+  ),
+  {
+    type: 'table',
+    caption: 'Manual work order management compared with digital work order management',
+    head: ['Business Activity', 'Manual Work Order Management', 'Digital Work Order Management'],
+    rows: [
+      ['Service Request Recording', 'Calls and messages noted on paper or in chats', 'Requests recorded in one shared place'],
+      ['Work Order Creation', 'Handwritten or retyped, fields vary by person', 'Structured form with consistent fields'],
+      ['Technician Assignment', 'Phone call or message, easy to miss', 'Assigned on the record with the technician visible'],
+      ['Job Scheduling', 'Whiteboard, diary or memory', 'Schedule linked to the work order and technician'],
+      ['Work Status Tracking', 'Known only when someone asks', 'Status updated as the job progresses'],
+      ['Customer Records', 'Spread across notebooks and phone contacts', 'Customer details linked to each job'],
+      ['Service History', 'Hard to find, often lost', 'Searchable record of earlier work orders'],
+      ['Job Documentation', 'Handwritten notes, photos on personal phones', 'Notes, parts and photos stored with the job'],
+      ['Work Order Search', 'Flipping through papers or scrolling chats', 'Search by customer, date, status or technician'],
+      ['Pending Job Visibility', 'Needs a manual count or phone calls', 'Open jobs visible in a filtered list'],
+      ['Follow-Up Management', 'Relies on someone remembering', 'Completed jobs can be reviewed and followed up'],
+    ],
+  },
+  h2('Common Work Order Management Problems and How Software Helps'),
+  p(
+    'Most work order problems come from missing structure. Software cannot fix a team that ignores the process, but it can make the right behaviour easier. This table pairs common problems with what work order management software can reasonably do about them.',
+  ),
+  {
+    type: 'table',
+    caption: 'Common work order management problems and how work order management software can help',
+    head: ['Common Problem', 'How Work Order Management Software Can Help'],
+    rows: [
+      ['Lost service requests', 'Records every request in one place, so the list of open requests is always available'],
+      ['Unclear technician assignments', 'Shows the assigned technician on each work order, so ownership is visible'],
+      ['Difficulty tracking pending jobs', 'Lets managers filter work orders by status and see what is still open'],
+      ['Missing job details', 'Uses structured fields so customer, location and problem are captured at creation'],
+      ['Scattered service records', 'Keeps job notes, parts and completion details attached to the work order'],
+      ['Delayed customer follow-ups', 'Keeps a history of completed jobs, making follow-up lists easier to build'],
+      ['Poor work order visibility', 'Gives office staff and managers a shared view of all jobs'],
+      ['Incomplete service documentation', 'Provides fields for notes, parts and attachments that technicians fill in on the job'],
+      ['Difficulty managing multiple service jobs', 'Lets coordinators sort and filter jobs by date, priority, status or technician'],
+    ],
+  },
+  h2('Work Order Management for Different Service Businesses'),
+  p(
+    'The core workflow is the same across trades, but the details recorded on a work order differ. Here is how each type of business uses it.',
+  ),
+  h3('AC and HVAC Service Businesses'),
+  p(
+    'AC companies handle complaints, new installations, repair jobs and recurring maintenance visits, often for the same customers. A work order for each visit records the unit, the fault, the technician, the parts used and the completion details, so the next visit starts with history. See how this fits [HVAC field service software](/solutions/hvac-field-service-software) and our guide to [choosing AC service management software](/blog/how-to-choose-ac-service-management-software).',
+  ),
+  h3('CCTV Installation and Maintenance Businesses'),
+  p(
+    'CCTV work spans site surveys, installations, camera repairs and maintenance visits. A work order per job records the site, the cameras and recorder involved, what was installed or repaired and who attended, which makes later service calls quicker. Read more in our guide to [CCTV installation project management](/blog/cctv-installation-project-management).',
+  ),
+  h3('Solar Installation and Maintenance Businesses'),
+  p(
+    'Solar teams manage installation activities, site visits, maintenance requests and technician assignments. Work orders keep the site, the job scope and the visit records together, so a customer’s later fault report can be matched to what was installed. A work order records visits; it is not a monitoring tool for the solar system. See our overview of [solar installation software](/blog/best-solar-installation-software-for-service-businesses).',
+  ),
+  h3('Electrical Service Businesses'),
+  p(
+    'Electrical contractors handle repair requests, installation jobs and inspection visits. Each work order captures the job description, the technician, work details and completion notes, giving the contractor a record to refer to for follow-up work or billing questions.',
+  ),
+  h3('Plumbing Service Businesses'),
+  p(
+    'Plumbing jobs are often urgent and unpredictable. Work orders help the office log the request, assign the nearest suitable technician, record what was repaired and keep completion details, so a repeat call about the same leak is handled with context.',
+  ),
+  h3('Industrial Maintenance Businesses'),
+  p(
+    'Industrial maintenance teams organise maintenance work orders, equipment-related service, repair jobs and documentation. A work order tied to a piece of equipment builds a history of what was done and when. See our guide to [industrial maintenance management](/blog/industrial-maintenance-management) for a closer look.',
+  ),
+  h2('Work Order Management vs Service Request Management'),
+  p(
+    'Service request management handles the front end of a job: capturing what the customer needs and deciding what to do with it. Work order management handles the execution: assigning, scheduling, tracking and completing the work. They are two stages of one workflow, not competing processes.',
+  ),
+  {
+    type: 'table',
+    caption: 'Service request management compared with work order management',
+    head: ['Service Request Management', 'Work Order Management'],
+    rows: [
+      ['Customer reports a problem or service requirement', 'Structured job record created to organise and execute the work'],
+      ['Captures initial customer needs', 'Captures job execution details'],
+      ['May require assessment or approval', 'May include assignment, scheduling and tracking'],
+      ['Starts the service workflow', 'Organises service job execution'],
+      ['Ends when the request is accepted, declined or converted', 'Ends when the work is completed and recorded'],
+    ],
+  },
+  p(
+    'In a working business the two connect directly. A request is logged, reviewed and, if work is needed, converted into a work order that carries the customer and problem details forward without retyping. When the work order is completed, the original request can be marked resolved.',
+  ),
+  h2('How to Choose the Right Work Order Management Software'),
+  p(
+    'There is no universal best product, only the one that fits your jobs and your team. Whether you are comparing work order management software or a wider platform, judge it on the points below. Work through these questions with your own examples, and shortlist two or three options before a trial.',
+  ),
+  ul(
+    'Identify business requirements. Write down your job types, trades and the information every work order must hold.',
+    'Understand service job volume. Estimate jobs per week and technician count now and a year from now.',
+    'Evaluate work order creation. Can a coordinator create a job in under a minute from a phone call?',
+    'Check technician assignment. Can you see each technician’s workload before assigning?',
+    'Evaluate scheduling capabilities. Can you view and change visit times easily?',
+    'Check job status tracking. Are statuses clear, and can technicians update them?',
+    'Evaluate customer management. Are customers, sites and contacts linked to jobs?',
+    'Review service history management. Can you find earlier work orders for a customer or unit?',
+    'Check mobile accessibility. Will technicians use it on the phones they already own?',
+    'Evaluate documentation capabilities. Can technicians add notes, parts and photos on site?',
+    'Consider reporting and visibility. Can you see pending and completed work at a glance?',
+    'Check scalability. Will it cope when technicians, sites and job types increase?',
+    'Review pricing. Understand what is charged per user and what changes as you grow.',
+    'Evaluate ease of use. Could a new technician learn it in a day?',
+    'Review onboarding and customer support. Ask what help is provided when you start.',
+    'Test the software before purchasing. Run real jobs through a trial or demo, including a difficult one.',
+  ),
+  p(
+    'Also compare [field service management software](/blog/what-is-field-service-management) options broadly, since work orders are one part of a wider system that includes customers, scheduling and reporting. Our guide to [field service application software](/blog/field-service-application-software) covers that wider picture.',
+  ),
+  h2('Why FSMFlow Can Be Considered for Field Service Work Order Management'),
+  p(
+    'FSMFlow is field service management software built mainly for AC and HVAC service businesses, and also relevant to CCTV, solar, construction and other teams that send technicians to customer sites. Based on what its website currently describes, its [work order management software](/features/work-order-management-software) supports the workflow in this guide:',
+  ),
+  ul(
+    'Service jobs and work orders: create a job by choosing the customer and unit, the job type (maintenance, repair, installation or AMC visit), the problem, priority and preferred time.',
+    'Technician assignments: see who is free and who has the right skills, then assign the job so it appears on the technician’s phone. Assignment is chosen by your team; FSMFlow does not describe automatic assignment.',
+    'Job tracking: jobs move through assigned, en route, in progress and completed as technicians update them from the [field service app](/features/field-service-app).',
+    'Customer information and history: customers, sites and installed equipment keep their service history in [asset and customer management](/features/asset-management-software).',
+    'Technician scheduling: profiles with skills, availability and workload sit in [employee management](/features/employee-management-software).',
+    'Job documentation: checklists, parts used, photos, notes and a service report are saved on each job.',
+    'Visibility: [reporting](/features/reporting-software) shows jobs, revenue, technician productivity and pending payments.',
+  ),
+  p(
+    'FSMFlow’s website does not describe AI-based work order creation, route optimisation or GPS tracking, so if any of those matter to you, ask for a direct answer in a demo. For a wider look at how the platform fits a service business, see [service business management software](/solutions/service-business-management-software), and check [pricing](/pricing) for plans.',
+  ),
+  callout(
+    'Want to see work orders run from request to completion with your own kind of jobs? [Book an FSMFlow demo](/demo) and walk through it with your team in mind.',
+  ),
+  h2('Frequently Asked Questions About Field Service Work Order Management'),
+  ...WORK_ORDER_FAQS.flatMap((f) => [h3(f.q), p(f.a)]),
+  h2('Conclusion'),
+  p(
+    'Field service work order management turns scattered requests into structured jobs that are assigned, scheduled, tracked and documented. Work orders matter because they are the record that connects the customer, the technician and the finished work. Manual methods are cheap but break as volume grows, leading to lost requests, unclear assignments and missing history, while digital work orders give the office and the field one shared view.',
+  ),
+  p(
+    'When you evaluate software, focus on work order creation, assignment, scheduling, status tracking, customer history, mobile use and reporting, and test them with real jobs. A clear work order process will not grow a business by itself, but it makes growth much easier to handle. To see how it can look in practice, explore [FSMFlow](/) or [request a demo](/demo).',
+  ),
+]
