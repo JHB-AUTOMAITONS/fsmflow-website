@@ -5619,3 +5619,306 @@ export const WORK_ORDER_ARTICLE: BlogBlock[] = [
     'When you evaluate software, focus on work order creation, assignment, scheduling, status tracking, customer history, mobile use and reporting, and test them with real jobs. A clear work order process will not grow a business by itself, but it makes growth much easier to handle. To see how it can look in practice, explore [FSMFlow](/) or [request a demo](/demo).',
   ),
 ]
+
+/* -------------------------------------------------------------------------- */
+/* Customer service request management                                         */
+/* -------------------------------------------------------------------------- */
+
+export const CSRM_FAQS: { q: string; a: string }[] = [
+  {
+    q: 'What is customer service request management?',
+    a: 'Customer service request management is the process of capturing every customer request for service, recording it in one place, prioritising it, assigning it to a technician, scheduling the visit, tracking progress and closing it with a record of what was done. It replaces scattered calls, chats and notebooks with one shared view.',
+  },
+  {
+    q: 'Why is customer service request management important for field service businesses?',
+    a: 'Field service work happens at customer sites, so a lost, delayed or poorly recorded request becomes a missed visit or an unhappy customer. A structured process gives each request an owner, priority, date and status, which protects response times and customer trust as job volume grows.',
+  },
+  {
+    q: 'What is the difference between a service request and a work order?',
+    a: 'A service request is the customer’s report of a problem or need, such as “the AC is not cooling.” A work order is the internal job record created from an accepted request, with technician, schedule, checklist, parts and completion details. The request starts the process; the work order organises the work.',
+  },
+  {
+    q: 'How can field service businesses track customer service requests?',
+    a: 'Give every request its own record and a clear status, such as new, assigned, scheduled, in progress, completed or closed, and keep all records in one shared system. Managers can then filter open requests by status, priority, technician or date instead of phoning for updates.',
+  },
+  {
+    q: 'What information should be collected when receiving a service request?',
+    a: 'Collect the customer’s name and phone number, service address and landmark, a clear description of the issue, the equipment involved, the date and channel of the request, its urgency and the preferred visit time. For AMC or warranty customers, also note the contract or warranty status.',
+  },
+  {
+    q: 'How does service request management software help technicians?',
+    a: 'It gives technicians their assigned jobs with the customer, address, issue description and service history, so they arrive prepared. They can update status and record notes and parts from a phone, which means fewer calls to the office and less paperwork at the end of the day.',
+  },
+  {
+    q: 'Can customer service requests be prioritized based on urgency?',
+    a: 'Yes. Most businesses define levels such as emergency, urgent, normal and planned, with a written rule for each. A failed cooling unit in a clinic or a CCTV outage at a bank branch is treated as urgent, while routine maintenance is booked into the next suitable slot.',
+  },
+  {
+    q: 'How can businesses reduce missed service requests?',
+    a: 'Record every request the moment it arrives, whatever the channel, and give it an owner and a next step. Review new and unassigned requests daily, set a standard first-response time, and avoid keeping requests only in personal phones or chat threads that others cannot see.',
+  },
+  {
+    q: 'What industries benefit from customer service request management software?',
+    a: 'Any business that sends technicians to customer locations can benefit, including AC and HVAC, CCTV, solar, electrical, plumbing and industrial maintenance companies. The benefit grows with the number of customers, technicians and repeat visits, especially where AMC or warranty obligations apply.',
+  },
+  {
+    q: 'How do I choose the right service request management software?',
+    a: 'Write down your own workflow first, then test request recording, categorisation, assignment, scheduling, work orders, status tracking, customer history, mobile use, reporting and pricing with real examples in a demo or trial. Choose the tool your coordinators and technicians will actually use daily.',
+  },
+]
+
+export const CSRM_ARTICLE: BlogBlock[] = [
+  p(
+    'A customer calls at nine in the morning because a split AC has stopped cooling in a clinic. Another sends a WhatsApp message about a CCTV camera that went offline overnight, and a third fills in a website form asking for a rooftop solar quote. Each is a customer service request, and what happens in the next few hours decides whether the customer trusts you or starts looking elsewhere.',
+  ),
+  p(
+    'Customer service request management is the practice of capturing, organising, assigning, tracking and closing every customer request for service through one structured process. Without it, requests drift between phone calls, chat threads and notebooks, and the usual problems follow: missed callbacks, duplicate bookings, late visits and customers who must chase you for an update.',
+  ),
+  p(
+    'This guide explains what field service request management involves, how a request differs from an enquiry, a complaint and a work order, and how to run a nine-step workflow from first call to final feedback. It also covers software features, examples for AC, CCTV, solar, electrical, plumbing and industrial teams, common challenges, and how FSMFlow fits, based on what its website describes today.',
+  ),
+  h2('What Is Customer Service Request Management?'),
+  p(
+    'Customer service request management is the process a business uses to receive, record, prioritise, assign, schedule, track and close the requests customers make for service. In a field service business, every call, message or form asking for an installation, repair, inspection or maintenance visit becomes a tracked record with an owner and a status.',
+  ),
+  p(
+    'A service request is any customer communication that asks the business to do work. These terms are often mixed up, so it helps to separate them:',
+  ),
+  {
+    type: 'table',
+    caption: 'Customer inquiry, complaint, service request and work order compared',
+    head: ['Term', 'What it is', 'Example', 'What usually happens next'],
+    rows: [
+      ['Customer inquiry', 'A question or request for information, with no commitment to service yet', 'A homeowner asks what an annual AC service costs', 'Answer, send a quotation or log it as a lead'],
+      ['Customer complaint', 'A report of dissatisfaction with earlier service', 'A CCTV camera failed again two weeks after a repair', 'Record, assign an owner, investigate and respond'],
+      ['Service request', 'A customer’s request for work to be done', 'A clinic reports a cassette AC blowing warm air', 'Record, prioritise, assign and schedule a visit'],
+      ['Work order', 'The internal job record created to carry out accepted work', 'A job with address, technician, checklist and parts', 'Execute the job, update status and close it'],
+    ],
+  },
+  p(
+    'The boundaries are not always sharp. A complaint can contain a service request (“please send someone back”), and an inquiry becomes a request once the customer agrees to a visit. Good request management does not argue over labels; it records everything in one place and tags it so the right person acts. For the job record itself, see our guide to [field service work order management](/blog/field-service-work-order-management).',
+  ),
+  p(
+    'Structure matters because service businesses sell reliability. Customers judge whether someone answered, whether the visit time was kept and whether they had to call twice, and all of that is decided before a technician leaves the office.',
+  ),
+  h2('Why Field Service Businesses Need an Efficient Customer Service Request Management Process'),
+  p(
+    'An efficient request process matters because field work happens away from the office, across many customers and sites, so the office, the technicians and the customer can each hold a different version of what was promised. These problems appear in almost every growing team:',
+  ),
+  ul(
+    'Missed customer requests: a request noted on a sticky note or sent to one person’s WhatsApp may never reach the dispatcher, especially during an AC company’s summer peak.',
+    'Delayed service responses: with no owner for the queue, a CCTV outage at a shop can wait behind a routine visit.',
+    'Poor communication: the customer is not told the arrival time, or a changed appointment reaches only the technician.',
+    'Duplicate service bookings: a customer who calls twice, or messages two staff members, can end up with two technicians at one site.',
+    'Technician coordination problems: a solar technician is sent to a rooftop without the inverter model or fault history.',
+    'Lack of request status visibility: the owner cannot tell which requests are new, assigned or completed without ringing around.',
+    'Customer dissatisfaction: repeated follow-up calls and forgotten promises lower trust, even when the repair is done well.',
+    'Difficulty managing multiple service locations: with several branches or customer sites, nobody sees where the backlog is building.',
+  ),
+  p(
+    'None of these is a technical skills problem. They are information problems, solved by one place where every request is recorded and followed until it is closed.',
+  ),
+  h2('Common Types of Customer Service Requests in Field Service Businesses'),
+  p(
+    'Field service businesses usually receive eight types of requests, and each needs slightly different handling. Classify the type at intake rather than discovering it at the customer’s door.',
+  ),
+  {
+    type: 'table',
+    caption: 'Common types of customer service requests and how to handle each',
+    head: ['Request type', 'Typical example', 'How to handle it'],
+    rows: [
+      ['New installation request', 'Three split ACs, a four-camera CCTV system or a rooftop solar plant', 'Log as an enquiry, arrange a site survey, send a quotation and convert approved work into an installation job'],
+      ['Repair and breakdown request', 'An inverter or camera has stopped working', 'Capture symptoms and equipment, check history, assign a technician with the right skills and set a visit time'],
+      ['Preventive maintenance request', 'A quarterly check of AC units or solar panels', 'Schedule against the customer’s calendar, use a standard checklist and record findings'],
+      ['AMC service request', 'A customer under an annual maintenance contract asks for a covered visit', 'Confirm the contract is active, count the visit against it and record it in the history'],
+      ['Emergency service request', 'A power failure, water leak or CCTV outage at a bank branch', 'Mark urgent at intake, assign the nearest suitable technician and keep the customer informed'],
+      ['Warranty-related request', 'A product fails inside its warranty period', 'Check coverage and installation date, decide whether the visit is chargeable and note why'],
+      ['Follow-up and inspection request', 'A recheck after a repair, or a pre-monsoon roof inspection', 'Link it to the earlier job so the technician sees what was done, then book a short visit'],
+      ['Customer complaint', 'The same fault returned, or a technician arrived late', 'Record it, assign a named owner, respond and track it until resolved'],
+    ],
+  },
+  p(
+    'Two rules apply to all eight. Always attach the request to a customer and, where possible, a specific site or piece of equipment. And treat customer complaint management as part of the same process: a complaint with an owner and a due date usually ends well, while one that lives in someone’s inbox usually does not.',
+  ),
+  h2('How to Manage Customer Service Requests Efficiently – Step-by-Step Process'),
+  p(
+    'To manage customer service requests efficiently, run every request through the same nine steps: receive, record, categorise and prioritise, assign, schedule, convert to a work order, track, update the customer, and close with feedback. This customer service workflow works with paper or spreadsheets, though software makes it easier to enforce.',
+  ),
+  h3('1. Receive Customer Service Requests'),
+  p(
+    'Requests arrive by phone, website form, email, messaging apps, walk-ins and conversations with technicians already on site. The channel matters less than the rule that every request, from every channel, is recorded in the same place straight away. Decide who covers each channel, and make sure technicians pass on problems customers mention at the site.',
+  ),
+  h3('2. Record and Organise Every Request'),
+  p(
+    'Every request becomes a record with the same fields: customer name and contact number, service address, a plain description of the issue, the equipment involved, request date and channel, priority and preferred time. Search for an existing open request before creating a new one, which helps prevent duplicate bookings.',
+  ),
+  h3('3. Categorise and Prioritise Requests'),
+  p(
+    'Classify each request by service type (installation, repair, maintenance, AMC, warranty, inspection, complaint) and by urgency. A four-level scale of emergency, urgent, normal and planned works for most teams. Write down what each level means, and factor in commitments such as AMC response times. Without written rules, the loudest caller wins.',
+  ),
+  h3('4. Assign Requests to the Right Technician'),
+  p(
+    'Assign each request to a named person, never “the team.” Weigh the skills required, the technician’s service area, current workload and availability. Technician assignment software helps most when skills and workload are visible side by side. Our guide to [technician scheduling software](/blog/technician-scheduling-software-for-service-businesses) goes deeper.',
+  ),
+  h3('5. Schedule Service Visits'),
+  p(
+    'Service request scheduling turns an assignment into an appointment with a date and time window. Check the technician’s existing jobs and travel time, keep slots free for breakdowns, avoid double-booking, confirm the time with the customer and record any change where everyone can see it.',
+  ),
+  h3('6. Convert Service Requests into Work Orders'),
+  p(
+    'Not every request needs a work order immediately; a phone check may solve it, or an installation may need a survey and quotation first. Once work is confirmed, convert the request into a work order for service job management: customer, site, description, technician, schedule, checklist, parts and completion notes. The request is what the customer asked for; the work order is how you deliver it. See our overview of [service request management for service businesses](/blog/service-request-management-for-service-businesses).',
+  ),
+  h3('7. Track Request Progress'),
+  p(
+    'Service request tracking means every request has a visible status, such as new, assigned, scheduled, in progress, completed or closed. Managers can then see pending requests, owners and running jobs without calling technicians. It only works if status is updated as work happens, so review new-but-unassigned and scheduled-but-overdue requests daily.',
+  ),
+  h3('8. Keep Customers Updated'),
+  p(
+    'Customer communication management is the step most teams neglect. Confirm the request was received, share the planned visit window, warn about delays and confirm completion. Record what was communicated and by whom, so the next person who handles the customer does not contradict it. Phone, message or email can all work, depending on your business.',
+  ),
+  h3('9. Close Requests and Collect Feedback'),
+  p(
+    'Close a request only when the work is complete and documented: confirm the problem is solved, record what was found and done, note parts used and any follow-up needed, and attach a service report if you issue one. Then ask for feedback, even briefly, to catch unhappy customers before they become repeat complaints. See our guide to the [service report format](/blog/service-report-format-ac-cctv-solar).',
+  ),
+  h2('Essential Features of Customer Service Request Management Software'),
+  p(
+    'Customer service request management software records customer requests and follows them through assignment, scheduling, work and completion. The capabilities below are general requirements, not a claim about any one product. Not every solution includes all of them, so confirm each in a demo.',
+  ),
+  ul(
+    'Centralised service request management: one searchable place for requests from calls, messages and forms.',
+    'Customer information management: contacts, sites and equipment, so each request attaches to the right record.',
+    'Request categorisation and prioritisation: types, priority levels and filters that surface urgent work.',
+    'Technician assignment: choosing by skills, area and workload, with a clear owner per request.',
+    'Service scheduling: a schedule view showing availability and avoiding conflicts.',
+    'Work order creation and tracking: turning a request into a job with checklist, notes and status.',
+    'Request status monitoring: a live view of new, assigned, in-progress and completed requests.',
+    'Customer communication records: notes on what was promised and when.',
+    'Service history: past visits for each customer, site or equipment item.',
+    'Reporting and performance tracking: open requests, completed jobs and technician workload.',
+  ),
+  h2('Benefits of Using Customer Service Request Management Software'),
+  p(
+    'The main benefit is that every request becomes a record with an owner, a status and a history, so the business runs on shared information and not on memory. No tool guarantees specific results, and outcomes depend on consistent use. The practical benefits are:',
+  ),
+  ul(
+    'Faster request handling: details are captured once, not retyped or re-asked.',
+    'Better request visibility: managers see what is new, pending and complete without phoning around.',
+    'Improved technician coordination: assignments, schedules and job details sit in one place.',
+    'Reduced manual errors: fewer lost notes, wrong addresses and duplicate bookings.',
+    'Better customer communication: staff see the latest status and history before replying.',
+    'More organised service operations: requests, work orders and customer records connect.',
+    'Improved accountability: every request has a named owner.',
+    'Better service reporting: owners can review workload and completed jobs from recorded data.',
+  ),
+  h2('Manual vs Digital Customer Service Request Management'),
+  p(
+    'Manual management uses calls, notebooks, spreadsheets and chat threads; digital management keeps the same information in one shared system. Manual methods are inexpensive and flexible for a very small team but strain as volume grows.',
+  ),
+  {
+    type: 'table',
+    caption: 'Manual compared with digital customer service request management',
+    head: ['Area', 'Manual (calls, chats, registers)', 'Digital (service management software)'],
+    rows: [
+      ['Request recording', 'Notebooks or sheets; format varies by person', 'Structured fields, so every request has the same details'],
+      ['Request assignment', 'Decided by phone or message and easily misunderstood', 'Assigned to a named technician in a shared record'],
+      ['Scheduling', 'Checked by calling technicians or personal calendars', 'Availability visible in one schedule'],
+      ['Status tracking', 'Requires asking people for updates', 'Status stored on each request and filterable'],
+      ['Customer communication', 'Depends on who remembers to call', 'Communication notes kept against the request'],
+      ['Service history', 'Scattered across notebooks and old chats', 'Stored against the customer or equipment and searchable'],
+      ['Reporting', 'Built by hand from sheets, often late', 'Can be produced from recorded data, depending on the product'],
+      ['Operational visibility', 'Owner relies on calls and personal knowledge', 'Office and management see the same live picture'],
+    ],
+  },
+  p(
+    'Digital tools take effort too: someone must set them up, the team must enter data consistently and technicians need basic training. A half-used system is no better than a notebook.',
+  ),
+  h2('Customer Service Request Management for Different Industries'),
+  p(
+    'The workflow is the same in every trade, but request types and urgency rules differ.',
+  ),
+  h3('AC and HVAC Service Businesses'),
+  p(
+    'AC companies handle repair requests, installation inquiries, breakdown calls and recurring maintenance, with demand peaking in summer. Mark a clinic’s breakdown call urgent, record which unit is affected, and book quarterly maintenance against the customer’s calendar. See [HVAC field service software](/solutions/hvac-field-service-software).',
+  ),
+  h3('CCTV Installation and Maintenance Companies'),
+  p(
+    'CCTV teams receive installation requests that need a site survey, plus camera issues such as no recording or offline devices. Troubleshooting is faster when the request links to the site’s camera list and earlier visits. See [CCTV software](/solutions/cctv-software).',
+  ),
+  h3('Solar Installation and Service Businesses'),
+  p(
+    'Solar businesses manage new installation inquiries, which are longer sales conversations, and after-sales requests such as inverter faults, low generation and panel inspections. Keeping both in one place stops enquiries being forgotten. See [solar software](/solutions/solar-software).',
+  ),
+  h3('Electrical and Plumbing Service Businesses'),
+  p(
+    'These teams get emergency calls such as a power failure or burst pipe, alongside repair requests, inspections and scheduled visits. Clear priority rules matter most, and dispatchers need to see who is free right now.',
+  ),
+  h3('Industrial Maintenance Companies'),
+  p(
+    'Industrial teams handle equipment breakdowns, inspections, preventive maintenance and plant service coordination, often under contracts with defined response times. Link requests to equipment and contract. See [industrial maintenance management](/blog/industrial-maintenance-management).',
+  ),
+  h2('Common Customer Service Request Management Challenges and Solutions'),
+  p(
+    'Most problems come from unclear ownership, scattered information and missing rules.',
+  ),
+  {
+    type: 'table',
+    caption: 'Common customer service request management challenges, causes and solutions',
+    head: ['Challenge', 'Why it happens', 'Practical solution'],
+    rows: [
+      ['Missed requests', 'Requests arrive through several channels and sit on paper or personal phones', 'Record every request in one shared place immediately and review new ones at set times'],
+      ['Delayed responses', 'No one owns the queue and priority rules are unclear', 'Name an intake owner, write priority rules and set a first-response time'],
+      ['Duplicate entries', 'Customers call more than once or contact different staff', 'Search by customer and address first and link repeats to the existing record'],
+      ['Wrong technician assignments', 'Skills, area and workload are not visible', 'Keep skills and service areas on record and check workload before assigning'],
+      ['Scheduling conflicts', 'Appointments live in separate calendars or memory', 'Use one shared schedule, allow travel time and keep emergency slots free'],
+      ['Poor communication', 'Updates depend on whoever remembers to call', 'Define when customers are updated and record each contact'],
+      ['Unresolved complaints', 'Complaints are handled informally and never tracked', 'Log them as requests with an owner and due date and close after customer confirmation'],
+    ],
+  },
+  h2('How to Choose the Right Customer Service Request Management Software'),
+  p(
+    'To choose the right software, start with how your team handles requests today, then test each product against that workflow with real examples. Features matter less than whether coordinators and technicians will use them daily. Evaluate:',
+  ),
+  ul(
+    'Ease of use: can a new coordinator record a request in a minute?',
+    'Request tracking: does every request have a status, owner and history?',
+    'Customer database: are customers, sites and equipment stored?',
+    'Technician assignment: are skills, areas and workload visible?',
+    'Scheduling capabilities: does the schedule show availability and avoid conflicts?',
+    'Work order workflow: can an accepted request become a work order with checklist, notes and parts?',
+    'Reporting: can you see open requests, completed jobs and workload without manual sheets?',
+    'Mobile accessibility: can technicians update jobs from a phone, and what happens with poor signal?',
+    'Scalability: will it still work as you add technicians, customers and locations?',
+    'Pricing and suitability for business size: is pricing clear and does the plan fit your team?',
+  ),
+  p(
+    'Ask each vendor to demonstrate your own scenarios, such as an urgent breakdown, an AMC visit and a repeat complaint, and involve the people who will use it daily. Be cautious of any product that promises exact improvements in speed or revenue.',
+  ),
+  h2('How FSMFlow Helps Field Service Businesses Manage Service Operations'),
+  p(
+    'FSMFlow is [field service management software](/) for Indian service businesses, including AC and HVAC, CCTV, solar and general service teams. Based on what the FSMFlow website describes today, these capabilities connect to the request workflow above and support day-to-day field service operations:',
+  ),
+  ul(
+    'Enquiries and follow-ups: the [sales CRM](/features/sales-crm-software) logs every enquiry with its source, owner and next step, sets follow-up reminders and converts a won deal into a quotation and a job.',
+    'Customer, site and equipment records: [asset management](/features/asset-management-software) keeps customers, sites and installed units with warranty, AMC status and service history.',
+    'Work orders: [work order management](/features/work-order-management-software) creates jobs, assigns technicians and shows live status from assigned to completed, with checklists, parts, photos and service reports.',
+    'Technician scheduling: [employee management](/features/employee-management-software) stores skills and service areas, shows a weekly schedule of who is free, and shows workload and job counts.',
+    'Field updates: the [field service app](/features/field-service-app) puts jobs, customer details, checklists, parts and sign-off on the technician’s phone, with updates visible to the office.',
+    'Warranty and AMC: [warranty and AMC management](/features/warranty-management-software) tracks coverage, contract visits and renewals.',
+    'Reporting: [reporting](/features/reporting-software) shows jobs, technician productivity, AMC renewals and pending payments.',
+  ),
+  p(
+    'To be clear about scope, FSMFlow’s website does not describe a dedicated customer request portal or automated customer notifications, so this article does not claim them. What it does describe is the chain around the request: enquiry logging, customer and equipment records, work orders, scheduling, mobile job updates and reporting. Product visuals on the site use sample data, and plans are on the [pricing page](/pricing).',
+  ),
+  callout(
+    'Want to see how a request moves from first call to closed job in FSMFlow? [Book a demo](/demo) and walk through it with your own AC, CCTV, solar or maintenance scenarios.',
+  ),
+  h2('Frequently Asked Questions About Customer Service Request Management'),
+  ...CSRM_FAQS.flatMap((f) => [h3(f.q), p(f.a)]),
+  h2('Conclusion'),
+  p(
+    'Structured customer service request management turns scattered calls and messages into a clear process: receive every request, record it properly, prioritise it, assign the right technician, schedule the visit, track progress, keep the customer informed and close the job with feedback. Each customer gets a faster, more predictable response, and the business stops depending on memory and chat threads.',
+  ),
+  p(
+    'Whether you start with a written process and a shared sheet or move to dedicated software, test the workflow with your real requests. To see how FSMFlow handles the chain from enquiry to completed work order, explore the [FSMFlow platform](/) or [request a demo](/demo).',
+  ),
+]

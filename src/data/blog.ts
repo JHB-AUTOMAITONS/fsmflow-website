@@ -1,5 +1,5 @@
 import { AirVent, ClipboardCheck, BarChart3, FileText, Briefcase, Cctv, ClipboardList, Compass, FileSignature, HardHat, Navigation, Package, ReceiptText, Route, Smartphone, SunMedium, Users, Wrench, type LucideIcon } from 'lucide-react'
-import { CCTV_ARTICLE, CONSTRUCTION_ARTICLE, HVAC_ARTICLE, SERVICE_BUSINESS_ARTICLE, SOLAR_ARTICLE, CMMS_ARTICLE, MOBILE_FSM_ARTICLE, SERVICE_CONTRACT_ARTICLE, SERVICE_REPORT_FORMAT_ARTICLE, SERVICE_REQUEST_MANAGEMENT_ARTICLE, AC_SERVICE_SOFTWARE_ARTICLE, TECHNICIAN_SCHEDULING_ARTICLE, SOLAR_SOFTWARE_BUYERS_ARTICLE, CCTV_PROJECT_MANAGEMENT_ARTICLE, INDUSTRIAL_MAINTENANCE_ARTICLE, WEB_MAINTENANCE_NIGERIA_ARTICLE, DISPATCH_SOFTWARE_ARTICLE, PREVENTIVE_MAINTENANCE_ARTICLE, WHAT_IS_FSM_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_FAQS, FIELD_WORKFORCE_ARTICLE, FIELD_WORKFORCE_FAQS, CONTRACT_MANAGEMENT_ARTICLE, CONTRACT_MANAGEMENT_FAQS, SOLAR_FSM_ARTICLE, SOLAR_FSM_FAQS, FSA_ARTICLE, FSA_FAQS, JOB_CARD_ARTICLE, JOB_CARD_FAQS, WORK_ORDER_ARTICLE, WORK_ORDER_FAQS } from './blogArticles'
+import { CCTV_ARTICLE, CONSTRUCTION_ARTICLE, HVAC_ARTICLE, SERVICE_BUSINESS_ARTICLE, SOLAR_ARTICLE, CMMS_ARTICLE, MOBILE_FSM_ARTICLE, SERVICE_CONTRACT_ARTICLE, SERVICE_REPORT_FORMAT_ARTICLE, SERVICE_REQUEST_MANAGEMENT_ARTICLE, AC_SERVICE_SOFTWARE_ARTICLE, TECHNICIAN_SCHEDULING_ARTICLE, SOLAR_SOFTWARE_BUYERS_ARTICLE, CCTV_PROJECT_MANAGEMENT_ARTICLE, INDUSTRIAL_MAINTENANCE_ARTICLE, WEB_MAINTENANCE_NIGERIA_ARTICLE, DISPATCH_SOFTWARE_ARTICLE, PREVENTIVE_MAINTENANCE_ARTICLE, WHAT_IS_FSM_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_FAQS, FIELD_WORKFORCE_ARTICLE, FIELD_WORKFORCE_FAQS, CONTRACT_MANAGEMENT_ARTICLE, CONTRACT_MANAGEMENT_FAQS, SOLAR_FSM_ARTICLE, SOLAR_FSM_FAQS, FSA_ARTICLE, FSA_FAQS, JOB_CARD_ARTICLE, JOB_CARD_FAQS, WORK_ORDER_ARTICLE, WORK_ORDER_FAQS, CSRM_ARTICLE, CSRM_FAQS } from './blogArticles'
 
 /**
  * Blog content model.
@@ -626,6 +626,31 @@ export const BLOG_POSTS: BlogPost[] = [
     supports: '/solutions/service-business-management-software',
     body: WORK_ORDER_ARTICLE,
     faqs: WORK_ORDER_FAQS,
+  },
+  {
+    slug: 'customer-service-request-management',
+    title: 'Customer Service Request Management: How to Manage Requests Efficiently in Field Service Businesses',
+    seoTitle: 'Customer Service Request Management for Field Service Businesses',
+    seoDescription:
+      'Learn how customer service request management helps field service businesses organize requests, track jobs, assign technicians and improve communication.',
+    excerpt:
+      'A practical guide to receiving, prioritising, assigning, tracking and closing customer service requests, with examples for AC, CCTV, solar, electrical, plumbing and industrial teams.',
+    category: 'Service Management',
+    readMinutes: 15,
+    status: 'published',
+    icon: ClipboardList,
+    accent: 'iris',
+    image: {
+      src: '/blog-images/customer-service-request-management-workflow.jpg',
+      alt: 'Customer service request management workflow showing nine stages: receive, record, prioritise, assign, schedule, create work order, track, update customer and close with feedback',
+    },
+    publishedAt: '2026-12-02',
+    author: 'FSMFlow Team',
+    primaryKeyword: 'Customer Service Request Management',
+    secondaryKeywords: ['Service Request Management Software', 'Field Service Request Management', 'Service Request Tracking', 'Customer Service Workflow', 'Customer Complaint Management', 'Technician Assignment Software', 'Service Request Scheduling', 'Field Service Management Software', 'Service Job Management', 'Work Order Management', 'Customer Communication Management', 'Field Service Operations'],
+    supports: '/solutions/service-business-management-software',
+    body: CSRM_ARTICLE,
+    faqs: CSRM_FAQS,
   },
   {
     slug: 'run-amc-renewals-without-spreadsheets',
