@@ -1,5 +1,5 @@
 import { AirVent, ClipboardCheck, BarChart3, FileText, Briefcase, Cctv, ClipboardList, Compass, FileSignature, HardHat, Navigation, Package, ReceiptText, Route, Smartphone, SunMedium, Users, Wrench, type LucideIcon } from 'lucide-react'
-import { CCTV_ARTICLE, CONSTRUCTION_ARTICLE, HVAC_ARTICLE, SERVICE_BUSINESS_ARTICLE, SOLAR_ARTICLE, CMMS_ARTICLE, MOBILE_FSM_ARTICLE, SERVICE_CONTRACT_ARTICLE, SERVICE_REPORT_FORMAT_ARTICLE, SERVICE_REQUEST_MANAGEMENT_ARTICLE, AC_SERVICE_SOFTWARE_ARTICLE, TECHNICIAN_SCHEDULING_ARTICLE, SOLAR_SOFTWARE_BUYERS_ARTICLE, CCTV_PROJECT_MANAGEMENT_ARTICLE, INDUSTRIAL_MAINTENANCE_ARTICLE, WEB_MAINTENANCE_NIGERIA_ARTICLE, DISPATCH_SOFTWARE_ARTICLE, PREVENTIVE_MAINTENANCE_ARTICLE, WHAT_IS_FSM_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_FAQS, FIELD_WORKFORCE_ARTICLE, FIELD_WORKFORCE_FAQS, CONTRACT_MANAGEMENT_ARTICLE, CONTRACT_MANAGEMENT_FAQS, SOLAR_FSM_ARTICLE, SOLAR_FSM_FAQS, FSA_ARTICLE, FSA_FAQS, JOB_CARD_ARTICLE, JOB_CARD_FAQS, WORK_ORDER_ARTICLE, WORK_ORDER_FAQS, CSRM_ARTICLE, CSRM_FAQS } from './blogArticles'
+import { CCTV_ARTICLE, CONSTRUCTION_ARTICLE, HVAC_ARTICLE, SERVICE_BUSINESS_ARTICLE, SOLAR_ARTICLE, CMMS_ARTICLE, MOBILE_FSM_ARTICLE, SERVICE_CONTRACT_ARTICLE, SERVICE_REPORT_FORMAT_ARTICLE, SERVICE_REQUEST_MANAGEMENT_ARTICLE, AC_SERVICE_SOFTWARE_ARTICLE, TECHNICIAN_SCHEDULING_ARTICLE, SOLAR_SOFTWARE_BUYERS_ARTICLE, CCTV_PROJECT_MANAGEMENT_ARTICLE, INDUSTRIAL_MAINTENANCE_ARTICLE, WEB_MAINTENANCE_NIGERIA_ARTICLE, DISPATCH_SOFTWARE_ARTICLE, PREVENTIVE_MAINTENANCE_ARTICLE, WHAT_IS_FSM_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_FAQS, FIELD_WORKFORCE_ARTICLE, FIELD_WORKFORCE_FAQS, CONTRACT_MANAGEMENT_ARTICLE, CONTRACT_MANAGEMENT_FAQS, SOLAR_FSM_ARTICLE, SOLAR_FSM_FAQS, FSA_ARTICLE, FSA_FAQS, JOB_CARD_ARTICLE, JOB_CARD_FAQS, WORK_ORDER_ARTICLE, WORK_ORDER_FAQS, CSRM_ARTICLE, CSRM_FAQS, AC_SRI_LANKA_ARTICLE, AC_SRI_LANKA_FAQS } from './blogArticles'
 
 /**
  * Blog content model.
@@ -651,6 +651,31 @@ export const BLOG_POSTS: BlogPost[] = [
     supports: '/solutions/service-business-management-software',
     body: CSRM_ARTICLE,
     faqs: CSRM_FAQS,
+  },
+  {
+    slug: 'ac-maintenance-management-software-sri-lanka',
+    title: 'AC Maintenance Management Software Sri Lanka: A Guide for HVAC Companies',
+    seoTitle: 'AC Maintenance Management Software Sri Lanka for HVAC Companies',
+    seoDescription:
+      'Explore how AC Maintenance Management Software Sri Lanka helps HVAC companies manage service requests, schedule technicians and track maintenance jobs.',
+    excerpt:
+      'What AC maintenance management software does, the challenges it addresses, the features to evaluate and a ten-step digital workflow for HVAC service companies in Sri Lanka.',
+    category: 'HVAC',
+    readMinutes: 13,
+    status: 'published',
+    icon: AirVent,
+    accent: 'aqua',
+    image: {
+      src: '/blog-images/ac-maintenance-management-software-sri-lanka.webp',
+      alt: 'Ten-step digital workflow diagram for AC maintenance management software Sri Lanka HVAC companies can follow, from receiving a service request to planning the next maintenance visit',
+    },
+    publishedAt: '2026-12-03',
+    author: 'FSMFlow Team',
+    primaryKeyword: 'AC Maintenance Management Software Sri Lanka',
+    secondaryKeywords: ['AC Maintenance Software Sri Lanka', 'HVAC Management Software Sri Lanka', 'AC Service Management Software', 'HVAC Service Management Software', 'Air Conditioning Maintenance Software', 'AC Maintenance Scheduling Software', 'HVAC Work Order Management', 'AC Technician Management Software', 'Preventive Maintenance Software', 'Field Service Management Software Sri Lanka', 'AMC Management Software', 'Service Business Management Software'],
+    supports: '/solutions/hvac-field-service-software',
+    body: AC_SRI_LANKA_ARTICLE,
+    faqs: AC_SRI_LANKA_FAQS,
   },
   {
     slug: 'run-amc-renewals-without-spreadsheets',

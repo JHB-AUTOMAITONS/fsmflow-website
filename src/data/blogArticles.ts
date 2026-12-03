@@ -5922,3 +5922,315 @@ export const CSRM_ARTICLE: BlogBlock[] = [
     'Whether you start with a written process and a shared sheet or move to dedicated software, test the workflow with your real requests. To see how FSMFlow handles the chain from enquiry to completed work order, explore the [FSMFlow platform](/) or [request a demo](/demo).',
   ),
 ]
+
+/* -------------------------------------------------------------------------- */
+/* AC maintenance management software — Sri Lanka                              */
+/* -------------------------------------------------------------------------- */
+
+export const AC_SRI_LANKA_FAQS: { q: string; a: string }[] = [
+  {
+    q: 'What is AC maintenance management software?',
+    a: 'AC maintenance management software is a system that records customer service requests, equipment details, technician assignments, service schedules, work orders and maintenance history for an AC or HVAC business in one place. It replaces scattered calls, notebooks and chat threads with one shared record of every job.',
+  },
+  {
+    q: 'Why do HVAC companies in Sri Lanka need service management software?',
+    a: 'HVAC companies in Sri Lanka usually handle residential, commercial and sometimes industrial customers across several towns, and each customer expects a prompt visit. Service management software gives every request an owner, a date and a status, which helps a growing team avoid missed visits, duplicate bookings and lost service history.',
+  },
+  {
+    q: 'What is the best way to manage AC maintenance jobs?',
+    a: 'Run every job through the same steps: receive the request, record customer and equipment details, set the priority, assign a technician, schedule the visit, create a work order, record updates, document the completed work and plan the next maintenance visit. AC maintenance management software Sri Lanka teams use makes that sequence easy to follow and to check.',
+  },
+  {
+    q: 'Can AC maintenance software help schedule technicians?',
+    a: 'Yes. Scheduling features show which technicians are free, what skills and service areas they have and how many jobs they already carry, so a coordinator can assign work without phoning everyone. How detailed the view is differs between products, so test it with your own daily schedule.',
+  },
+  {
+    q: 'How can HVAC companies track customer service requests?',
+    a: 'Give each request its own record with a customer, address, issue description, priority and status, and keep every record in one shared system. Managers can then filter requests that are new, assigned, in progress or completed instead of asking technicians for updates.',
+  },
+  {
+    q: 'What is the difference between HVAC management software and field service management software?',
+    a: 'HVAC management software is built around air conditioning and heating work, such as equipment types and maintenance visits. Field service management software is the wider category for any business that sends technicians to customer sites, and it covers requests, scheduling, work orders and records. Many HVAC businesses use field service software configured for their trade.',
+  },
+  {
+    q: 'Can service management software help manage preventive AC maintenance?',
+    a: 'Yes. It can store planned inspection dates against each customer and unit, turn each planned visit into a job with a checklist and keep the findings in the service history. This makes preventive maintenance something the office can see and assign early, rather than something that depends on memory.',
+  },
+  {
+    q: 'How can HVAC companies manage recurring maintenance visits?',
+    a: 'Record the visit frequency for each customer or contract, schedule the next visit when the current one is completed, and review upcoming visits every week. Software helps by listing planned visits and renewal dates together, so recurring work is assigned before it becomes overdue.',
+  },
+  {
+    q: 'What features should AC service companies look for in management software?',
+    a: 'Look for customer and request management, technician assignment, scheduling, work orders, job status tracking, preventive maintenance planning, equipment and service history, mobile access for technicians and reporting. No product is best for everyone, so confirm each feature in a demo using your real jobs.',
+  },
+  {
+    q: 'Is field service management software suitable for small AC service businesses in Sri Lanka?',
+    a: 'It can be, especially once a business has several technicians, repeat customers or maintenance contracts. A very small team with a handful of jobs a week may manage with a shared sheet, but a structured system becomes more useful as jobs, locations and records grow. Choose a tool the team will use every day.',
+  },
+]
+
+export const AC_SRI_LANKA_ARTICLE: BlogBlock[] = [
+  p(
+    'On a hot afternoon in Colombo, an office manager phones to say the air conditioning has stopped working before a client meeting. At the same time a homeowner in Kandy asks when the technician is coming for a routine service, and a hotel in Galle wants an inspection booked for next month. For AC and HVAC service companies in Sri Lanka, this mix of urgent repairs, planned visits and repeat customers is normal, and it is hard to run from notebooks, phone calls and chat threads.',
+  ),
+  p(
+    'AC maintenance management software Sri Lanka businesses can use gives every request, technician, job and service record one shared home. Digital field service management does not replace technical skill, but it helps a team stay organised as the number of customers, locations and technicians grows.',
+  ),
+  p(
+    'This guide explains what AC maintenance management software is, the challenges it addresses, the features to evaluate, a ten-step digital workflow, how needs differ between types of HVAC business, how to choose a product and how FSMFlow fits, based only on the capabilities its website describes.',
+  ),
+  h2('What Is AC Maintenance Management Software in Sri Lanka?'),
+  p(
+    'AC maintenance management software is a system that helps an AC or HVAC business record service requests, assign technicians, schedule visits, track work orders and keep maintenance history for each customer and unit. It is also called AC service management software, HVAC service management software, air conditioning maintenance software or AC maintenance scheduling software, and it is a form of field service management software. Business owners who search for AC maintenance software Sri Lanka or HVAC management software Sri Lanka are usually looking for this same type of tool.',
+  ),
+  p(
+    'General business software, such as accounting tools, spreadsheets or a shared messaging group, records information but does not follow a job through its life. Field service management software is designed around the job: a customer asks for work, the work is assigned to a technician, the technician visits a site, the visit is documented and the record is kept for next time.',
+  ),
+  p(
+    'Four records connect in this process:',
+  ),
+  ul(
+    'Service request: the customer’s report of a problem or need, such as “the AC is not cooling” or “we need a quarterly service.”',
+    'Technician assignment: the decision about who attends, based on skills, workload, availability and location.',
+    'Work order: the structured job record created from the request, with the schedule, checklist, parts and completion notes.',
+    'Maintenance record: the history of what was found and done on each customer’s equipment, which guides the next visit.',
+  ),
+  p(
+    'Sri Lanka is a warm, humid country, and AC units in homes, offices, shops and hotels are often in regular use. A business that services many units for repeat customers gains a lot from a structured digital workflow, because the value of good service is largely in follow-up and record keeping. For the wider category, see our guide to [how to choose AC service management software](/blog/how-to-choose-ac-service-management-software).',
+  ),
+  h2('Why HVAC Companies in Sri Lanka Need AC Maintenance Management Software'),
+  p(
+    'HVAC companies need this software when the volume of requests and visits is larger than one person can remember. The same operational problems appear in residential, commercial and industrial AC maintenance, and each one is an information problem rather than a technical one:',
+  ),
+  ul(
+    'High volumes of service requests: calls, messages and walk-in requests need to land in one queue, not in several personal phones.',
+    'Technicians across different locations: a team covering Colombo and its suburbs, or Kandy and nearby towns, needs a clear view of who is where.',
+    'Emergency AC repairs: a failed unit in a clinic or server room cannot wait behind routine servicing.',
+    'Preventive maintenance visits: planned inspections are easy to postpone when urgent work arrives.',
+    'Customer service histories: a technician should know what the last visit found before arriving.',
+    'Pending and completed jobs: owners need to see what is open without phoning every technician.',
+    'Duplicate bookings: a customer who calls twice can end up with two technicians at one site.',
+    'Recurring maintenance contracts: visit dates and renewal dates need to be tracked together.',
+    'Customer communication: staff need the latest status before they answer a follow-up call.',
+  ),
+  p(
+    'Consider three examples. A residential AC company receives twenty calls on a hot day and needs to separate breakdowns from servicing. A commercial contractor looks after the split and cassette units in an office building and needs a record of every unit. An industrial cooling team has scheduled inspections and wants each one documented. All three need the same basics: one record per request, a named owner, a schedule and a history.',
+  ),
+  h2('Common Challenges Faced by AC Maintenance Companies in Sri Lanka'),
+  p(
+    'The most common challenges are scattered requests, unclear technician assignment, delayed visits, forgotten preventive maintenance, poor job visibility and missing history. These challenges tend to appear together as a business grows.',
+  ),
+  h3('Managing Multiple Customer Service Requests'),
+  p(
+    'Requests arrive by phone, messaging apps, email and in person. When each person keeps their own notes, a request can be lost, answered twice or forgotten until the customer calls again. Manual records also vary from person to person, so the address, unit details or urgency may be missing when the technician needs them. Our guide to [service request management](/blog/service-request-management-for-service-businesses) covers this in more depth.',
+  ),
+  h3('Technician Scheduling and Assignment Problems'),
+  p(
+    'A good assignment considers skills, current workload, availability and service location. A technician comfortable with split units may not be the right person for a chiller inspection, and sending someone across the city for a small job while a closer colleague is free wastes the day. Without a shared schedule, these decisions are made from memory. See our guide to [technician scheduling software](/blog/technician-scheduling-software-for-service-businesses).',
+  ),
+  h3('Delayed AC Repair and Maintenance Visits'),
+  p(
+    'Delays usually come from poor scheduling and low visibility, not from lack of effort. If nobody can see which requests are unassigned or overdue, they wait. Customers experience this as a slow response, and the business only notices when someone complains.',
+  ),
+  h3('Managing Preventive Maintenance Schedules'),
+  p(
+    'Preventive maintenance depends on recurring visits at set intervals, such as every quarter or every six months. Each visit needs a date, a technician and a checklist, and the next visit should be planned when the current one ends. When the schedule lives in a notebook, visits are skipped during busy weeks. Read more in our [preventive maintenance guide for Sri Lanka](/blog/preventive-maintenance-guide-sri-lanka).',
+  ),
+  h3('Tracking AC Service Jobs'),
+  p(
+    'Owners want to know which jobs are pending, assigned, in progress or completed. If the only way to find out is to phone technicians, the office spends its day collecting updates instead of planning. A visible status on each job answers the question immediately.',
+  ),
+  h3('Maintaining Customer and Equipment Service History'),
+  p(
+    'Repeat maintenance is easier when the business knows the customer’s units, the location of each one, the faults found before and the parts replaced. When this information lives in several notebooks or phones, a new technician starts every visit without context, and recurring faults are harder to recognise.',
+  ),
+  h2('Essential Features of AC Maintenance Management Software'),
+  p(
+    'The features below are general capabilities that HVAC companies should evaluate. Not every product includes all of them, so confirm each one in a demo before you decide.',
+  ),
+  h3('Customer and Service Request Management'),
+  p(
+    'Look for centralised customer details, service address, issue description and request history, so each new request attaches to the right customer.',
+  ),
+  h3('Technician Assignment and Management'),
+  p(
+    'AC technician management software should let jobs be assigned by skills, workload, availability and area, with each job owned by a named technician.',
+  ),
+  h3('AC Maintenance Scheduling'),
+  p(
+    'A schedule view should organise planned service visits, repair appointments and recurring maintenance, and make clashes visible.',
+  ),
+  h3('Work Order Management'),
+  p(
+    'HVAC work order management means converting a service request into a structured work order and following the job through execution. Our guide to [field service work order management](/blog/field-service-work-order-management) explains what a work order should contain.',
+  ),
+  h3('Job Status Tracking'),
+  p(
+    'Pending, assigned, ongoing and completed jobs should be visible without calling technicians.',
+  ),
+  h3('Preventive Maintenance Management'),
+  p(
+    'Preventive maintenance software should make scheduled inspections and recurring maintenance activities easy to plan, assign and review.',
+  ),
+  h3('Customer and Equipment Service History'),
+  p(
+    'Service records should be stored against the customer and unit, so repeat visits start with the full picture.',
+  ),
+  h3('Service Reports and Performance Monitoring'),
+  p(
+    'Reports should show job completion, pending work and technician workload, which helps owners plan staffing and follow up delays.',
+  ),
+  h2('How AC Maintenance Management Software Improves HVAC Service Operations'),
+  p(
+    'The software improves operations by replacing memory and message threads with shared records. It does not guarantee a particular result, and outcomes depend on the team entering information consistently. The practical improvements are:',
+  ),
+  ul(
+    'Better service request organisation: every request has the same fields and an owner.',
+    'Improved technician coordination: assignments and schedules sit in one place.',
+    'More organised maintenance schedules: planned visits are listed and can be assigned early.',
+    'Better job visibility: managers see job status without phoning around.',
+    'Reduced manual recordkeeping: details are entered once and reused.',
+    'Improved customer communication: staff can see the latest status before replying.',
+    'Easier follow-up management: unassigned, overdue and repeat jobs can be found quickly.',
+    'More consistent service documentation: each visit leaves a record in the same format.',
+  ),
+  h2('How to Manage AC Maintenance Jobs Using a Digital Workflow'),
+  p(
+    'To manage AC maintenance jobs digitally, move every request through ten steps, from the first call to the next planned visit. The sequence is the same whether the customer is a household or a hotel.',
+  ),
+  h3('1. Receive the customer AC service request'),
+  p(
+    'Record every request in the same place, whether it comes by phone, message or form. Example: a shop owner in Negombo calls to say a cassette AC is leaking water, and the coordinator opens a new request at once.',
+  ),
+  h3('2. Record customer and equipment details'),
+  p(
+    'Capture the customer name, phone number, address, landmark and the AC unit involved, such as brand, type and location in the building. Search for an existing open request first to avoid duplicates.',
+  ),
+  h3('3. Categorise the issue and service priority'),
+  p(
+    'Classify the request as repair, installation, preventive maintenance or inspection, and set a priority such as emergency, urgent, normal or planned. A leaking unit in a food outlet may be urgent, while a routine service is planned.',
+  ),
+  h3('4. Assign the appropriate technician'),
+  p(
+    'Choose a named technician by skills, workload, availability and service area. A fault on a multi-split system should go to someone who knows those systems.',
+  ),
+  h3('5. Schedule the service appointment'),
+  p(
+    'Give the visit a date and time window, allow travel time and confirm it with the customer. Keep some capacity free for emergency calls.',
+  ),
+  h3('6. Create and track the work order'),
+  p(
+    'Turn the accepted request into a work order with the customer, site, issue, technician, schedule, checklist and parts. The request is what the customer asked for, and the work order is how you deliver it.',
+  ),
+  h3('7. Record technician service updates'),
+  p(
+    'The technician updates the status as the job moves, and adds notes, parts used and photos on site, so the office can see progress without a call.',
+  ),
+  h3('8. Complete the service and document the work'),
+  p(
+    'Close the job only when the work is finished and documented: what was found, what was done, which parts were used and what follow-up is needed. Our guide to the [service report format](/blog/service-report-format-ac-cctv-solar) shows what to include.',
+  ),
+  h3('9. Update the customer’s service history'),
+  p(
+    'The completed visit becomes part of the customer’s and the unit’s history, so the next technician can see it.',
+  ),
+  h3('10. Schedule the next preventive maintenance visit'),
+  p(
+    'Where the customer has a maintenance plan, plan the next visit while the current one is fresh, so recurring work is never left to memory.',
+  ),
+  h2('AC Maintenance Software for Different HVAC Business Types in Sri Lanka'),
+  p(
+    'The workflow is the same across business types, but priorities differ. The examples below are illustrations, not claims about specific companies.',
+  ),
+  h3('Residential AC Service Companies'),
+  p(
+    'Household work includes repair requests, installation visits and repeat servicing. The main needs are quick intake, clear appointment times and a record of each home’s units, so a returning customer in Kurunegala or Matara does not have to explain the history again.',
+  ),
+  h3('Commercial HVAC Contractors'),
+  p(
+    'Offices, retail spaces, hotels and other commercial buildings have many units and tighter expectations about response. Contractors need equipment lists per site, a priority system and clear job ownership, especially for customers with several floors or branches.',
+  ),
+  h3('Industrial Cooling and HVAC Maintenance'),
+  p(
+    'Industrial maintenance involves equipment coordination, scheduled inspections and documented service. The software helps by linking each inspection to the equipment, assigning the right technician and keeping a written record of each visit. See also our guide to [industrial maintenance management](/blog/industrial-maintenance-management).',
+  ),
+  h3('AC Installation and Repair Businesses'),
+  p(
+    'These businesses mix installation jobs, which are planned, with breakdown calls, which are not. Putting both on one schedule makes clashes visible and helps the coordinator decide who to send where, whether the job is in Jaffna, Anuradhapura or Batticaloa.',
+  ),
+  h3('HVAC Companies Managing Annual Maintenance Contracts'),
+  p(
+    'Annual maintenance contracts (AMC) create recurring visits that must be scheduled, performed and recorded against a contract. The business needs contract details, visit dates and customer records together. Some businesses look for AMC management software for this reason, and our guide to [service contract management software](/blog/service-contract-management-software) covers the contract side.',
+  ),
+  h2('Manual AC Maintenance Management vs Digital Software'),
+  p(
+    'Manual management uses calls, notebooks, spreadsheets and chat groups. Digital software keeps the same information in one shared system. Manual methods can work for a very small operation, but they become harder to coordinate as job volume and team size increase.',
+  ),
+  {
+    type: 'table',
+    caption: 'Manual AC maintenance management compared with digital software',
+    head: ['Area', 'Manual process', 'Digital software'],
+    rows: [
+      ['Customer request recording', 'Notebooks or chat messages; details vary by person', 'Structured fields so every request has the same details'],
+      ['Technician assignment', 'Agreed by phone or message and easy to misunderstand', 'Assigned to a named technician in a shared record'],
+      ['Service scheduling', 'Checked by phone or personal calendars', 'Availability visible in one schedule'],
+      ['Work order tracking', 'Paper job cards or notes', 'Work orders with status and notes'],
+      ['Preventive maintenance planning', 'Dates remembered or kept in a sheet', 'Planned visits listed with customers and units'],
+      ['Customer service history', 'Scattered across notebooks and old chats', 'Stored against the customer and equipment'],
+      ['Job reporting', 'Built by hand, often late', 'Produced from recorded job data, depending on the product'],
+      ['Operational visibility', 'Owner relies on calls and memory', 'Office and management see the same picture'],
+    ],
+  },
+  p(
+    'Digital tools need setup, consistent data entry and basic training. A half-used system is no better than a notebook, so choose a tool your coordinators and technicians will use daily.',
+  ),
+  h2('How to Choose the Best AC Maintenance Management Software in Sri Lanka'),
+  p(
+    'To choose the best AC maintenance management software in Sri Lanka, write down how your team handles a job today, then test each product against that workflow with real examples. The best choice is the one that fits your business, not the one with the longest feature list. Evaluate these factors:',
+  ),
+  ul(
+    'Ease of use: can a new coordinator record a request quickly?',
+    'Customer request management: does each request have a status, owner and history?',
+    'Technician management: are skills, areas and workload visible?',
+    'Job scheduling: does the schedule show availability and avoid clashes?',
+    'Work order tracking: can a request become a work order with a checklist and notes?',
+    'Preventive maintenance capabilities: can recurring visits be planned and reviewed?',
+    'Mobile accessibility: can technicians update jobs from a phone?',
+    'Customer and equipment history: are units and past visits stored?',
+    'Reporting capabilities: can you see pending and completed work without manual sheets?',
+    'Scalability: will it still work as you add technicians, customers and towns?',
+    'Pricing and overall suitability: is pricing clear and does the plan fit your team size?',
+    'Local business workflow requirements: does it support the way your team actually works, such as AMC visits or mixed residential and commercial jobs?',
+  ),
+  p(
+    'In a demo, ask the vendor to show your own scenarios: an emergency repair, a quarterly maintenance visit and a repeat complaint. Involve the people who will use the system, and be cautious of any promise of exact savings or growth. Pricing should be confirmed with each vendor, because we do not quote figures here.',
+  ),
+  h2('How FSMFlow Can Support HVAC and Field Service Businesses'),
+  p(
+    'FSMFlow is [field service management software](/) with a dedicated page for [HVAC field service software](/solutions/hvac-field-service-software). Based on what the FSMFlow website describes today, these capabilities relate to the AC maintenance workflow above:',
+  ),
+  ul(
+    'Customer, site and equipment records: [asset management](/features/asset-management-software) stores customers, sites and installed units with service history and warranty or AMC status.',
+    'Work orders: [work order management](/features/work-order-management-software) creates jobs, assigns technicians and tracks status from assigned to completed, with checklists, parts, photos and service reports.',
+    'Technician scheduling: [employee management](/features/employee-management-software) stores technician profiles, skills and service areas and shows schedule and workload.',
+    'Field updates: the [field service app](/features/field-service-app) gives technicians their jobs, customer details, checklist and sign-off on a phone, and the office sees status updates.',
+    'AMC and warranty: [warranty and AMC management](/features/warranty-management-software) schedules contract visits and shows renewal reminders.',
+    'Reporting: [reporting](/features/reporting-software) shows jobs, technician productivity and AMC renewals.',
+  ),
+  p(
+    'To be clear about scope, the FSMFlow website does not describe GPS tracking, route optimisation, a customer portal or integrations with other systems, so this article does not claim them. The website’s product visuals use sample data. FSMFlow also has a page for [field service management software Sri Lanka](/field-service-management-software-sri-lanka) and general [pricing](/pricing) information, and this article does not claim a Sri Lankan office or local customers.',
+  ),
+  callout(
+    'Want to see how a request moves from first call to completed job? [Book a demo](/demo) and walk through it with your own AC maintenance scenarios.',
+  ),
+  h2('Frequently Asked Questions About AC Maintenance Management Software in Sri Lanka'),
+  ...AC_SRI_LANKA_FAQS.flatMap((f) => [h3(f.q), p(f.a)]),
+  h2('Conclusion'),
+  p(
+    'Organised AC maintenance management helps an HVAC business answer every customer quickly, send the right technician, keep visits on schedule and remember what was done last time. Service request management, technician scheduling, work order tracking and customer service history are the four habits that make this possible, with or without software.',
+  ),
+  p(
+    'As volumes grow, AC maintenance management software Sri Lanka HVAC companies adopt can make those habits easier to keep, as long as the team uses it every day. If you want to see how FSMFlow handles requests, work orders and maintenance records, explore the [FSMFlow platform](/) or [request a demo](/demo).',
+  ),
+]
