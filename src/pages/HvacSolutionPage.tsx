@@ -9,6 +9,7 @@ import { breadcrumbSchema, faqSchema, softwareSchema, webPageSchema, type Faq } 
 import { AnimatedFlow } from '@/sections/hvac/AnimatedFlow'
 import { HVAC_FLOW } from '@/sections/hvac/flows'
 import { HvacAmc } from '@/sections/hvac/HvacAmc'
+import { HvacBuyerGuide, HvacMaintenance, HvacSegments } from '@/sections/hvac/HvacGuides'
 import { HvacHero } from '@/sections/hvac/HvacHero'
 import { HvacInventory } from '@/sections/hvac/HvacInventory'
 import { HvacProblems } from '@/sections/hvac/HvacProblems'
@@ -44,6 +45,22 @@ const FAQS: Faq[] = [
   {
     q: 'How do we get started?',
     a: 'Book a demo. We will walk through FSMFlow with examples from your own work, such as installation, repair and AMC jobs, and discuss how your team and data would move across.',
+  },
+  {
+    q: 'How do I choose HVAC field service management software?',
+    a: 'Start with how your jobs actually run. Good HVAC field service management software turns every call into a job linked to the customer and the unit, schedules technicians by skill and area, keeps service history for each unit, runs AMC visits and renewals, tracks spare parts across warehouse and vans, and gives technicians a phone app with checklists and sign-off. Ask for a demo using your own installation, repair and AMC jobs, and check that your technicians find it simple to use on site.',
+  },
+  {
+    q: 'How does FSMFlow support HVAC preventive maintenance?',
+    a: 'Scheduled AMC visits become jobs on the calendar, each with a checklist and a service report. The visit, readings, parts and notes are saved against the unit that was serviced, so preventive maintenance is recorded per unit and the contract shows visits used and visits remaining.',
+  },
+  {
+    q: 'Can FSMFlow handle both residential and commercial HVAC work?',
+    a: 'Yes. A home repair can be a single job for one unit, while a commercial site such as a clinic or office can have an AMC covering several units, with one visit, one checklist and one report across them. Both follow the same flow from request to invoice and payment.',
+  },
+  {
+    q: 'Is FSMFlow suitable for a small HVAC service business?',
+    a: 'Yes. For field service management software HVAC owners can roll out in stages, start with jobs, technicians and AMC, then add quotations, spare parts and reports as the business grows. Companies with several branches and a larger field team can use the Enterprise plan, which is set up around branches, roles and permissions.',
   },
 ]
 
@@ -94,9 +111,12 @@ export default function HvacSolutionPage() {
 
       <HvacTechApp />
       <HvacAmc />
+      <HvacMaintenance />
       <HvacInventory />
+      <HvacSegments />
       <HvacReports />
       <HvacRelated />
+      <HvacBuyerGuide />
 
       <section id="faq" aria-labelledby="hvac-faq-heading" className="relative bg-mist py-20 md:py-28">
         <Container>
