@@ -6234,3 +6234,346 @@ export const AC_SRI_LANKA_ARTICLE: BlogBlock[] = [
     'As volumes grow, AC maintenance management software Sri Lanka HVAC companies adopt can make those habits easier to keep, as long as the team uses it every day. If you want to see how FSMFlow handles requests, work orders and maintenance records, explore the [FSMFlow platform](/) or [request a demo](/demo).',
   ),
 ]
+
+/* -------------------------------------------------------------------------- */
+/* Facilities management software — Singapore                                  */
+/* -------------------------------------------------------------------------- */
+
+export const FM_SINGAPORE_FAQS: { q: string; a: string }[] = [
+  {
+    q: 'What is facilities management software?',
+    a: 'Facilities management software is a system that records maintenance requests, work orders, technician assignments, maintenance schedules and service history for buildings and facilities in one place.',
+  },
+  {
+    q: 'Why do businesses in Singapore need facilities management software?',
+    a: 'Operators and contractors often look after several buildings, tenants and recurring services at once. Facilities management software Singapore teams adopt replaces scattered calls, chat threads and spreadsheets with one record per request and job.',
+  },
+  {
+    q: 'What are the essential features of facilities management software?',
+    a: 'The core features are maintenance request management, work order management, preventive maintenance scheduling, technician and contractor management, job tracking, equipment and service records, reporting and mobile access for field teams..',
+  },
+  {
+    q: 'What is the difference between facility management and facilities management software?',
+    a: 'Facility management is the discipline of keeping buildings, equipment and services running, including maintenance, cleaning, security and space. Facilities management software is the tool that records and coordinates part of that work, such as requests, work orders, schedules and service history.',
+  },
+  {
+    q: 'How does facilities management software help manage maintenance requests?',
+    a: 'It gives each request one record with location, issue, priority, requester and status. The request is then assigned and turned into a work order, so the reporter and the repair team see the same status.',
+  },
+  {
+    q: 'Can facilities management software track work orders?',
+    a: 'Yes. A work order records the task, location, assigned technician, schedule and completion notes, and its status moves from created and assigned to in progress and completed, so managers can see pending and finished work at any time.',
+  },
+  {
+    q: 'What is the difference between facilities management software and field service management software?',
+    a: 'Facilities management software is built around buildings, tenants, equipment and recurring maintenance. Field service management software is built around sending technicians to customer sites. They overlap, and maintenance contractors often rely on field service workflows.',
+  },
+  {
+    q: 'Is facilities management software suitable for small maintenance companies?',
+    a: 'It can be, once a company has several technicians, repeat customers or recurring visits. A very small team with a few jobs a week may cope with a shared sheet, but a structured system becomes more useful as sites, technicians and jobs grow.',
+  },
+  {
+    q: 'Can maintenance software help manage technicians across multiple locations?',
+    a: 'Yes. Assignment and scheduling views show each technician’s skills, workload and booked jobs across sites, so a coordinator can allocate work without phoning everyone. Detail varies between products, so test it with your own schedule.',
+  },
+  {
+    q: 'How do I choose facilities management software in Singapore?',
+    a: 'Write down how a maintenance request travels through your business today, then test each product against that workflow using real examples, rather than comparing feature counts.',
+  },
+]
+
+export const FM_SINGAPORE_ARTICLE: BlogBlock[] = [
+  p(
+    'A tenant at a Central Area office tower reports a leaking pipe. A retail unit in Tampines needs its air conditioning serviced before the weekend, a warehouse in Tuas has an inspection due, and a condominium in Queenstown asks for a quote on a lift lobby repair. For facilities management companies and building maintenance contractors in Singapore, this mix of urgent faults, planned work and recurring service is ordinary, and it is difficult to run from phone calls, chat messages and spreadsheets.',
+  ),
+  p(
+    'Facilities management software Singapore teams can use gives every maintenance request, technician, work order and service record one shared home. It does not replace skilled technicians or good supervision, but it makes the coordination around them visible and repeatable.',
+  ),
+  p(
+    'This guide explains what the software does, why Singapore operators and contractors need a centralised system, which features to evaluate, how a maintenance workflow runs, how it compares with manual methods and field service management software, how to choose, and what FSMFlow does and does not cover.',
+  ),
+  h2('What Is Facilities Management Software in Singapore?'),
+  p(
+    'Facilities management software is a system that helps facility operators and maintenance contractors record maintenance requests, assign technicians, schedule visits, track work orders and keep service history for buildings and equipment. It is also searched for as facility management software Singapore, facilities management system Singapore, building maintenance software Singapore or maintenance management software Singapore, and the terms are often used interchangeably.',
+  ),
+  p(
+    'For a facility operator it is one place to log what is broken, planned and done. For a maintenance contractor serving several buildings, it shows which jobs are open across all clients.',
+  ),
+  h3('How is it different from general business software?'),
+  p(
+    'General business software, such as accounting tools, spreadsheets or messaging groups, stores information but does not follow a maintenance job through its life. Facilities management software is organised around the job, from request to assignment, visit and recorded result.',
+  ),
+  h3('How is it different from field service management software?'),
+  p(
+    'Facilities management software starts from the building: tenants, spaces, equipment and recurring maintenance. Field service management software starts from the technician’s visit to a customer site. The two overlap heavily, and a later section compares them in detail.',
+  ),
+  h3('How do the main records connect?'),
+  ul(
+    'Service request: the report of a fault or need, such as “air conditioning not cooling on level 8”.',
+    'Technician assignment: the decision about who attends, based on skills, workload and availability.',
+    'Maintenance schedule: the planned date for a reactive visit or a recurring inspection.',
+    'Work order: the job record created from the request, holding the task, location, assignee, schedule, status and completion notes.',
+    'Service history: the record of what was found and done, which informs the next visit.',
+  ),
+  p(
+    'Requirements vary with facility size and type. A single-site office manager needs request logging and a contractor list. A contractor covering dozens of sites needs scheduling across locations, workload views and a history for each site.',
+  ),
+  h2('Why Singapore Businesses Need Facilities Management Software'),
+  p(
+    'Singapore businesses need it when buildings, requests and technicians outgrow what one coordinator can remember. Each problem below is an information problem, not a technical one.',
+  ),
+  ul(
+    'Multiple buildings: a contractor may serve an office in the Central Area, a factory in Jurong and a retail site in Tampines in one week.',
+    'Maintenance requests: calls, emails and messages need to land in one queue with an owner.',
+    'Technician coordination: assignments depend on skills, availability and location.',
+    'Recurring maintenance: easy to postpone when urgent faults arrive.',
+    'Equipment history: technicians should know what the last visit found.',
+    'Pending and completed work orders: managers need status without phoning the field.',
+    'Manual records: details are lost as information passes between people.',
+    'Service delivery: clients expect a clear answer on progress.',
+  ),
+  p(
+    'Four illustrations show the pattern, not specific companies. A commercial office operator tracks tenant requests from every floor to closure. A retail property team coordinates maintenance across shop units and shared areas. An industrial facility near Tuas or Changi wants each equipment inspection recorded. A maintenance contractor serving residential estates and condominiums in Bukit Merah, Queenstown and Woodlands juggles repairs and recurring visits for several managing agents.',
+  ),
+  h2('Common Facilities Management Challenges in Singapore'),
+  p(
+    'The most common challenges are scattered requests, unclear responsibility, late visits, forgotten preventive work, poor job visibility and missing records. They tend to appear together as a portfolio grows.',
+  ),
+  h3('Managing Maintenance Requests from Multiple Locations'),
+  p(
+    'Tenants, property teams and facility users report faults by phone, email and messaging apps. When coordinators keep personal notes, requests are lost, duplicated or missing the floor or urgency. Service request management software fixes this with one shared record per request; see our guide to [service request management](/blog/service-request-management-for-service-businesses).',
+  ),
+  h3('Delayed Maintenance and Repair Work'),
+  p(
+    'Delays usually come from unclear responsibility and poor job tracking, not lack of effort. If nobody can see which requests are unassigned or overdue, they wait until the tenant complains again.',
+  ),
+  h3('Technician and Contractor Coordination'),
+  p(
+    'A good assignment considers skills, workload, availability and service location. Sending a technician from Jurong to a small job in Paya Lebar while a closer colleague is free wastes a day. Without a shared schedule, these choices are made from memory. See our guide to [technician scheduling software](/blog/technician-scheduling-software-for-service-businesses).',
+  ),
+  h3('Managing Preventive Maintenance Schedules'),
+  p(
+    'Recurring inspections need dates, owners and checklists, and the next visit should be planned when the current one closes. When the schedule sits in a spreadsheet few people open, planned visits slip whenever urgent work arrives.',
+  ),
+  h3('Lack of Work Order Visibility'),
+  p(
+    'Managers need to know which jobs are pending, assigned, in progress or completed. If the only way to find out is to ask technicians, the office spends its day collecting updates.',
+  ),
+  h3('Maintaining Equipment and Service Records'),
+  p(
+    'Accurate maintenance history shows which unit failed before, what was replaced and when the next service is due. When it lives in several notebooks and phones, each visit starts without context.',
+  ),
+  h2('Essential Features of Facilities Management Software'),
+  p(
+    'These are evaluation criteria describing what facility management systems commonly offer; not every product includes all of them. Advanced capabilities, such as sensor integration or building management system links, are typically found only in larger platforms, so confirm each item in a demo.',
+  ),
+  h3('Maintenance Request Management'),
+  p(
+    'This centralises requests and captures requester, location, issue, priority and time received. Look for a consistent form so every request carries the same information.',
+  ),
+  h3('Work Order Management'),
+  p(
+    'Work order management software creates jobs from requests, assigns them and tracks them to completion, often with checklists, notes and photos. See our guide to [field service work order management](/blog/field-service-work-order-management).',
+  ),
+  h3('Preventive Maintenance Scheduling'),
+  p(
+    'Preventive maintenance software plans recurring inspections at set intervals and turns each planned visit into a job. Maintenance scheduling software should also show upcoming visits in one list.',
+  ),
+  h3('Technician and Contractor Management'),
+  p(
+    'This coordinates assignments, availability and responsibilities. Look for technician profiles with skills and areas, a workload schedule and a way to handle external contractors. This is the core of maintenance contractor software.',
+  ),
+  h3('Maintenance Job Tracking'),
+  p(
+    'Job tracking shows progress and completion status for every job, ideally updated by the technician in the field, so “where is that job?” is answered on a screen, not a phone call.',
+  ),
+  h3('Equipment and Asset Maintenance Records'),
+  p(
+    'Where supported, the system keeps equipment details and service history against a site or unit. Asset maintenance management depth varies widely, from a simple unit list to full asset hierarchies.',
+  ),
+  h3('Service Reporting and Performance Monitoring'),
+  p(
+    'Reporting shows completed jobs, outstanding tasks and operational performance. Confirm which reports exist and that they come from recorded data, not rebuilt spreadsheets.',
+  ),
+  h3('Mobile Accessibility'),
+  p(
+    'Mobile access lets technicians view assigned jobs, update status and record completion where the work happens, keeping the office record current. See our guide to [mobile field service management software](/blog/mobile-field-service-management-software).',
+  ),
+  h2('Benefits of Facilities Management Software for Singapore Businesses'),
+  p(
+    'The main benefit is that everyone sees the same maintenance picture. These are practical effects, not guaranteed outcomes; results depend on consistent use.',
+  ),
+  ul(
+    'Better maintenance request visibility: every request has an owner, a status and a history.',
+    'More organised work order management: jobs follow one consistent path from creation to completion.',
+    'Improved technician coordination: assignments reflect skills, workload and availability.',
+    'Easier maintenance scheduling: planned and reactive work share one calendar.',
+    'Better service documentation: what was found and done is recorded at the time.',
+    'Reduced manual administration: less re-typing and chasing.',
+    'Improved accountability: each job has a named person and a visible status.',
+    'Better maintenance history: past visits inform the next one.',
+    'More organised tenant and customer communication, answered from the current status.',
+  ),
+  h2('How Facilities Management Software Works: Step-by-Step Workflow'),
+  p(
+    'A typical maintenance workflow has ten steps. The example follows a fictional air conditioning fault in a commercial building.',
+  ),
+  h3('1. Receive a maintenance request'),
+  p(
+    'A tenant reports that the air conditioning on level 8 is not cooling. The request enters a shared queue, so nothing depends on one person’s memory.',
+  ),
+  h3('2. Record the issue and location'),
+  p(
+    'The coordinator records the building, level, unit, contact person and fault description.',
+  ),
+  h3('3. Categorise and prioritise the request'),
+  p(
+    'The request is tagged as air conditioning and rated by urgency. A failed unit outranks a routine filter change.',
+  ),
+  h3('4. Assign the responsible technician or contractor'),
+  p(
+    'The coordinator picks a technician with the right skills and time, or an external contractor.',
+  ),
+  h3('5. Schedule the maintenance visit'),
+  p(
+    'The visit is booked on the shared schedule and agreed with the tenant.',
+  ),
+  h3('6. Create and manage the work order'),
+  p(
+    'The request becomes a work order holding the task, location, assignee, schedule and checklist, and it is the single record the team works from.',
+  ),
+  h3('7. Track the job progress'),
+  p(
+    'The status changes as the technician starts and finishes, so the coordinator sees progress without calling.',
+  ),
+  h3('8. Record the completed maintenance work'),
+  p(
+    'The technician notes the cause, the action taken, any parts used and anything the tenant should know.',
+  ),
+  h3('9. Update service and equipment history'),
+  p(
+    'The completed visit is stored against the unit and location, so the next technician sees what happened.',
+  ),
+  h3('10. Plan follow-up or preventive maintenance'),
+  p(
+    'A follow-up is scheduled if the fault suggests a deeper problem, and routine servicing for that unit is planned before it is overdue.',
+  ),
+  h2('Facilities Management Software Use Cases in Singapore'),
+  p(
+    'Priorities differ by property type. These are general illustrations, not case studies.',
+  ),
+  h3('Commercial Building Management'),
+  p(
+    'Office buildings in the Central Area and business parks near Changi and Paya Lebar involve shared facilities, equipment servicing and tenant requests. The key needs are a clear request queue, the right trade assigned and a service record per system.',
+  ),
+  h3('Residential Property Maintenance'),
+  p(
+    'Condominiums and residential estates involve common-area maintenance, resident repair requests and contractor coordination. A managing agent needs to see which repairs are open and which contractor has each one.',
+  ),
+  h3('Retail and Shopping Centre Maintenance'),
+  p(
+    'Retail properties combine store-level maintenance with shared facilities such as lifts and air conditioning. Tracking requests by location and scheduling around opening hours are the main concerns.',
+  ),
+  h3('Industrial and Warehouse Facilities'),
+  p(
+    'Industrial sites in Jurong, Tuas and Woodlands schedule equipment servicing and inspections around operations. Linking each inspection to its equipment and recording every visit is the core benefit.',
+  ),
+  h3('HVAC and Air Conditioning Maintenance Companies'),
+  p(
+    'AC contractors handle repair requests, recurring service visits and work orders across many sites, so they need a schedule showing who is where and a history per unit. See our page on [HVAC field service software](/solutions/hvac-field-service-software).',
+  ),
+  h3('Electrical and Plumbing Maintenance Contractors'),
+  p(
+    'These contractors handle repairs, inspections and emergency requests. An urgent leak or power fault must jump the queue and then be documented. See also our guide to [industrial maintenance management](/blog/industrial-maintenance-management).',
+  ),
+  h2('Facilities Management Software vs Manual Maintenance Management'),
+  p(
+    'Manual management uses calls, notebooks, spreadsheets and chat groups, while software keeps the same information in one shared system. Manual methods can work for a small operation, but they become harder to coordinate as locations, technicians and jobs increase.',
+  ),
+  {
+    type: 'table',
+    caption: 'Manual maintenance management compared with facilities management software',
+    head: ['Area', 'Manual process', 'With facilities management software'],
+    rows: [
+      ['Request recording', 'Notebooks, calls and chat messages; details vary by person', 'Structured request record with the same fields every time'],
+      ['Work order creation', 'Paper job sheets or typed notes', 'Work order created from the request'],
+      ['Technician assignment', 'Agreed by phone and easy to misunderstand', 'Assigned to a named technician in a shared record'],
+      ['Maintenance scheduling', 'Personal calendars and memory', 'Shared schedule showing availability'],
+      ['Job status tracking', 'Asking technicians for updates', 'Status visible on each job'],
+      ['Equipment service history', 'Scattered across notebooks and old chats', 'Stored against the site or equipment, where supported'],
+      ['Reporting', 'Built by hand in spreadsheets', 'Produced from recorded job data, depending on the product'],
+      ['Operational visibility', 'Owner relies on calls and memory', 'Office and management see the same picture'],
+    ],
+  },
+  p(
+    'Software needs setup, consistent data entry and training; a half-used system is no better than a notebook.',
+  ),
+  h2('How to Choose the Right Facilities Management Software in Singapore'),
+  p(
+    'To choose facilities management software in Singapore, write down how a request currently moves through your business, then test each product against that workflow with real examples. Evaluate by workflow fit, not by the length of the feature list. Consider:',
+  ),
+  ul(
+    'Business requirements: building operator, contractor or both?',
+    'Ease of use: can a new coordinator log a request quickly?',
+    'Maintenance request management: does each request have an owner and status?',
+    'Work order management: can a request become a tracked job?',
+    'Preventive maintenance capabilities: can recurring visits be planned and reviewed?',
+    'Technician assignment: are skills, areas and workload visible?',
+    'Scheduling and job tracking: does it avoid clashes and show progress?',
+    'Mobile accessibility: can technicians update jobs from a phone?',
+    'Reporting and service history: can you see open and completed work?',
+    'Multi-location requirements: does it handle many sites clearly?',
+    'Scalability: will it still work as technicians and sites grow?',
+    'Pricing and support: is pricing clear and support available when needed?',
+    'Integrations: if you need links to other systems, ask for specifics.',
+  ),
+  p(
+    'In a demo, ask the vendor to walk through your own scenarios: an urgent fault, a recurring inspection and a repeat complaint. Involve daily users and be cautious about promises of exact savings. This article does not rank products.',
+  ),
+  h2('Facilities Management Software vs Field Service Management Software'),
+  p(
+    'Facilities management software focuses on keeping buildings and their equipment maintained, while field service management software focuses on sending technicians to customer sites and completing jobs. Many maintenance contractors need workflows from both.',
+  ),
+  {
+    type: 'table',
+    caption: 'Facilities management software compared with field service management software',
+    head: ['Aspect', 'Facilities management software', 'Field service management software'],
+    rows: [
+      ['Typical focus', 'Buildings, tenants, spaces and equipment', 'Customer visits, technicians and jobs'],
+      ['Typical users', 'Facility operators and in-house building teams', 'Contractors and service companies with field teams'],
+      ['Core records', 'Requests, work orders, schedules, equipment records', 'Requests, work orders, schedules, customer and site records'],
+      ['Common extras', 'Space, lease or compliance tracking in larger platforms', 'Technician apps, quotations, invoices, contract visits'],
+      ['Best fit', 'Managing one or many properties', 'Running a team that serves many customers'],
+    ],
+  },
+  p(
+    'They overlap on requests, work orders, scheduling and service history. External maintenance contractors, such as AC, electrical or plumbing companies, often need field service workflows because their work is a series of customer visits. Choose based on your actual operation: building owners with in-house teams lean towards facilities tools, while contractors lean towards field service tools. See our explainer on [what field service management is](/blog/what-is-field-service-management).',
+  ),
+  h2('How FSMFlow Supports Field Service and Maintenance Businesses'),
+  p(
+    'FSMFlow is [field service management software](/) for businesses that send technicians to customer sites. It suits maintenance contractors and field service teams more than it suits in-house building management. Based on what the FSMFlow website describes today, these capabilities relate to the workflow above:',
+  ),
+  ul(
+    'Jobs and work orders: [work order management](/features/work-order-management-software) creates jobs with the customer, job type, problem, priority and preferred time, assigns a technician and tracks status from assigned to completed, with checklists, parts, photos and service reports.',
+    'Technician scheduling: [employee management](/features/employee-management-software) stores technician profiles, skills and service areas and shows a weekly schedule, availability and workload.',
+    'Field updates: the [field service app](/features/field-service-app) gives technicians their jobs, customer details, checklist and sign-off on a phone, and the office sees updates as they happen.',
+    'Customer, site and equipment records: [asset management](/features/asset-management-software) keeps customers, sites and installed units with service history and warranty or AMC status.',
+    'Recurring maintenance: [warranty and AMC management](/features/warranty-management-software) schedules contract visits and shows renewal reminders.',
+    'Reporting: [reporting software](/features/reporting-software) shows jobs, technician productivity and AMC renewals from the data your team records.',
+  ),
+  p(
+    'To be clear about scope, FSMFlow is a field service management platform and not a complete enterprise facilities management or building asset management platform. The FSMFlow website does not describe building management system or sensor connections, a tenant portal, GPS tracking, route optimisation or integrations, so this article does not claim them. FSMFlow has a page on [field service management software in Singapore](/field-service-management-software-singapore), which does not claim a Singapore office or local customers, and general [pricing](/pricing) information.',
+  ),
+  callout(
+    'Want to see how a request moves from first call to completed work order? [Book a demo](/demo) and walk through it with your own maintenance scenarios.',
+  ),
+  h2('Frequently Asked Questions About Facilities Management Software in Singapore'),
+  ...FM_SINGAPORE_FAQS.flatMap((f) => [h3(f.q), p(f.a)]),
+  h2('Conclusion'),
+  p(
+    'Well-organised maintenance operations come down to a few habits: log every request, assign a named owner, schedule the visit, track the work order and keep the history. Facilities management software Singapore operators and contractors choose should make those habits easier to keep, as long as the team uses it every day and it fits the way the business really works.',
+  ),
+  p(
+    'If you are a maintenance contractor or service business looking at field service workflows, you can see how FSMFlow handles requests, technician assignment, work orders and scheduling by exploring the [FSMFlow platform](/) or requesting a [demo](/demo).',
+  ),
+]

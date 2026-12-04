@@ -1,5 +1,5 @@
 import { AirVent, ClipboardCheck, BarChart3, FileText, Briefcase, Cctv, ClipboardList, Compass, FileSignature, HardHat, Navigation, Package, ReceiptText, Route, Smartphone, SunMedium, Users, Wrench, type LucideIcon } from 'lucide-react'
-import { CCTV_ARTICLE, CONSTRUCTION_ARTICLE, HVAC_ARTICLE, SERVICE_BUSINESS_ARTICLE, SOLAR_ARTICLE, CMMS_ARTICLE, MOBILE_FSM_ARTICLE, SERVICE_CONTRACT_ARTICLE, SERVICE_REPORT_FORMAT_ARTICLE, SERVICE_REQUEST_MANAGEMENT_ARTICLE, AC_SERVICE_SOFTWARE_ARTICLE, TECHNICIAN_SCHEDULING_ARTICLE, SOLAR_SOFTWARE_BUYERS_ARTICLE, CCTV_PROJECT_MANAGEMENT_ARTICLE, INDUSTRIAL_MAINTENANCE_ARTICLE, WEB_MAINTENANCE_NIGERIA_ARTICLE, DISPATCH_SOFTWARE_ARTICLE, PREVENTIVE_MAINTENANCE_ARTICLE, WHAT_IS_FSM_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_FAQS, FIELD_WORKFORCE_ARTICLE, FIELD_WORKFORCE_FAQS, CONTRACT_MANAGEMENT_ARTICLE, CONTRACT_MANAGEMENT_FAQS, SOLAR_FSM_ARTICLE, SOLAR_FSM_FAQS, FSA_ARTICLE, FSA_FAQS, JOB_CARD_ARTICLE, JOB_CARD_FAQS, WORK_ORDER_ARTICLE, WORK_ORDER_FAQS, CSRM_ARTICLE, CSRM_FAQS, AC_SRI_LANKA_ARTICLE, AC_SRI_LANKA_FAQS } from './blogArticles'
+import { CCTV_ARTICLE, CONSTRUCTION_ARTICLE, HVAC_ARTICLE, SERVICE_BUSINESS_ARTICLE, SOLAR_ARTICLE, CMMS_ARTICLE, MOBILE_FSM_ARTICLE, SERVICE_CONTRACT_ARTICLE, SERVICE_REPORT_FORMAT_ARTICLE, SERVICE_REQUEST_MANAGEMENT_ARTICLE, AC_SERVICE_SOFTWARE_ARTICLE, TECHNICIAN_SCHEDULING_ARTICLE, SOLAR_SOFTWARE_BUYERS_ARTICLE, CCTV_PROJECT_MANAGEMENT_ARTICLE, INDUSTRIAL_MAINTENANCE_ARTICLE, WEB_MAINTENANCE_NIGERIA_ARTICLE, DISPATCH_SOFTWARE_ARTICLE, PREVENTIVE_MAINTENANCE_ARTICLE, WHAT_IS_FSM_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_FAQS, FIELD_WORKFORCE_ARTICLE, FIELD_WORKFORCE_FAQS, CONTRACT_MANAGEMENT_ARTICLE, CONTRACT_MANAGEMENT_FAQS, SOLAR_FSM_ARTICLE, SOLAR_FSM_FAQS, FSA_ARTICLE, FSA_FAQS, JOB_CARD_ARTICLE, JOB_CARD_FAQS, WORK_ORDER_ARTICLE, WORK_ORDER_FAQS, CSRM_ARTICLE, CSRM_FAQS, AC_SRI_LANKA_ARTICLE, AC_SRI_LANKA_FAQS, FM_SINGAPORE_ARTICLE, FM_SINGAPORE_FAQS } from './blogArticles'
 
 /**
  * Blog content model.
@@ -676,6 +676,31 @@ export const BLOG_POSTS: BlogPost[] = [
     supports: '/solutions/hvac-field-service-software',
     body: AC_SRI_LANKA_ARTICLE,
     faqs: AC_SRI_LANKA_FAQS,
+  },
+  {
+    slug: 'facilities-management-software-singapore',
+    title: 'Facilities Management Software Singapore: Features, Benefits and Use Cases',
+    seoTitle: 'Facilities Management Software Singapore: Features & Benefits',
+    seoDescription:
+      'Discover how facilities management software Singapore businesses use to manage maintenance requests, work orders, technicians and building service operations.',
+    excerpt:
+      'What facilities management software does, the challenges it addresses, the features to evaluate and a ten-step maintenance workflow for facility teams and maintenance contractors in Singapore.',
+    category: 'Service Management',
+    readMinutes: 16,
+    status: 'published',
+    icon: ClipboardCheck,
+    accent: 'brand',
+    image: {
+      src: '/blog-images/facilities-management-software-singapore.webp',
+      alt: 'Ten-step maintenance workflow diagram for facilities management software Singapore teams can follow, from receiving a maintenance request to planning preventive maintenance',
+    },
+    publishedAt: '2026-12-04',
+    author: 'FSMFlow Team',
+    primaryKeyword: 'Facilities Management Software Singapore',
+    secondaryKeywords: ['Facility Management Software Singapore', 'Facilities Management System Singapore', 'Building Maintenance Software Singapore', 'Maintenance Management Software Singapore', 'Work Order Management Software', 'Preventive Maintenance Software', 'Maintenance Scheduling Software', 'Service Request Management Software', 'Technician Scheduling Software', 'Field Service Management Software', 'Asset Maintenance Management', 'Maintenance Contractor Software'],
+    supports: '/solutions/service-business-management-software',
+    body: FM_SINGAPORE_ARTICLE,
+    faqs: FM_SINGAPORE_FAQS,
   },
   {
     slug: 'run-amc-renewals-without-spreadsheets',
