@@ -60,7 +60,7 @@ const FAQS: Faq[] = [
   },
   {
     q: 'Is FSMFlow suitable for a small HVAC service business?',
-    a: 'Yes. For field service management software HVAC owners can roll out in stages, start with jobs, technicians and AMC, then add quotations, spare parts and reports as the business grows. Companies with several branches and a larger field team can use the Enterprise plan, which is set up around branches, roles and permissions.',
+    a: 'Yes. A small team does not have to switch everything on at once. Start with jobs, technicians and AMC, then add quotations, spare parts and reports as the business grows. Companies with several branches and a larger field team can use the Enterprise plan, which is set up around branches, roles and permissions.',
   },
 ]
 

@@ -71,6 +71,7 @@ export function HvacMaintenance() {
         <Reveal className="mt-10 flex flex-col gap-3 sm:flex-row sm:gap-8">
           <TextLink href="/features/asset-management-software">Explore equipment and asset tracking</TextLink>
           <TextLink href="/features/work-order-management-software">Explore HVAC work order management</TextLink>
+          <TextLink href="/features/warranty-management-software">See how AMC visits are scheduled</TextLink>
         </Reveal>
       </Container>
     </section>
@@ -157,6 +158,11 @@ export function HvacSegments() {
             </p>
           </Reveal>
         </div>
+
+        <Reveal className="mt-10 flex flex-col gap-3 sm:flex-row sm:gap-8">
+          <TextLink href="/features/field-service-app">See the technician sign-off and service report</TextLink>
+          <TextLink href="/features/quotation-software">Send quotations and invoices from the job</TextLink>
+        </Reveal>
       </Container>
     </section>
   )
@@ -165,33 +171,33 @@ export function HvacSegments() {
 const COMPARISON: { area: string; manual: string; software: string }[] = [
   {
     area: 'Service requests',
-    manual: 'Calls and messages spread across phones and chats; some never become a job.',
-    software: 'Every request is logged with an owner, a due time and the customer’s unit.',
+    manual: 'Requests sit in call logs and chat threads, so follow-up depends on who remembers.',
+    software: 'Each request becomes a job record tied to the customer, site and unit.',
   },
   {
     area: 'Technician scheduling',
-    manual: 'One dispatcher holds the day in their head; double bookings show up on the day.',
-    software: 'Skills, service area, leave and workload sit on one schedule.',
+    manual: 'The plan lives on a whiteboard or one phone, so clashes surface on the day.',
+    software: 'Technician skills, area, leave and workload are visible on a single weekly schedule.',
   },
   {
     area: 'Equipment history',
-    manual: 'Which AC is where, and what was replaced, depends on memory or old job cards.',
-    software: 'Each unit has its own record of visits, parts and notes.',
+    manual: 'Past repairs mean searching old job cards and chats.',
+    software: 'Every unit carries its own history of visits, parts and notes.',
   },
   {
     area: 'AMC and renewals',
-    manual: 'Contracts expire unnoticed; scheduled visits get skipped.',
-    software: 'Contracts create their own visits and remind you before renewal.',
+    manual: 'Renewal dates sit in a notebook or sheet and are easy to miss.',
+    software: 'Contract visits are generated for you and renewals are flagged ahead of time.',
   },
   {
     area: 'Spare parts',
-    manual: 'Nobody knows what is on which van until a job is waiting.',
-    software: 'Warehouse and van stock with low-stock alerts, linked to the jobs that used the parts.',
+    manual: 'Stock is checked by phone call or a trip to the store, usually after a job has stalled.',
+    software: 'Warehouse and van stock is visible with low-stock alerts, and parts are tied to the job.',
   },
   {
     area: 'Payments',
-    manual: 'Dues are chased from memory and noticed at month end.',
-    software: 'Invoices come from completed jobs; pending payments are visible by age.',
+    manual: 'Outstanding amounts are rebuilt from messages at month end.',
+    software: 'Invoices are raised from completed jobs, with pending payments listed by age.',
   },
 ]
 
@@ -245,6 +251,12 @@ export function HvacBuyerGuide() {
           </Reveal>
         </div>
 
+        <Reveal className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-x-8">
+          <TextLink href="/features/employee-management-software">How technician skills and workload are scheduled</TextLink>
+          <TextLink href="/features/inventory-management-software">How spare parts and van stock are tracked</TextLink>
+          <TextLink href="/features/reporting-software">Reports on jobs, revenue and renewals</TextLink>
+        </Reveal>
+
         <Reveal className="mt-14 md:mt-16">
           <h3 className="text-h3 font-semibold text-ink-900">Manual HVAC service management versus software</h3>
           <p className="mt-4 max-w-3xl text-[1.0625rem] leading-relaxed text-ink-600">
@@ -294,6 +306,9 @@ export function HvacBuyerGuide() {
               'Can you walk through it using our own installation, repair and AMC jobs?',
             ]}
           />
+          <div className="mt-6">
+            <TextLink href="/demo?industry=hvac">Book a demo with your own HVAC jobs</TextLink>
+          </div>
         </Reveal>
       </Container>
     </section>
