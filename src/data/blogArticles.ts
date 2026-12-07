@@ -6577,3 +6577,316 @@ export const FM_SINGAPORE_ARTICLE: BlogBlock[] = [
     'If you are a maintenance contractor or service business looking at field service workflows, you can see how FSMFlow handles requests, technician assignment, work orders and scheduling by exploring the [FSMFlow platform](/) or requesting a [demo](/demo).',
   ),
 ]
+
+/* -------------------------------------------------------------------------- */
+/* HVAC spare parts inventory management (India)                               */
+/* -------------------------------------------------------------------------- */
+
+export const HVAC_INVENTORY_FAQS: { q: string; a: string }[] = [
+  {
+    q: 'What is HVAC spare parts inventory management?',
+    a: 'HVAC spare parts inventory management is the practice of recording, storing, issuing and replenishing the components an AC or HVAC service business uses, such as capacitors, contactors, fan motors, sensors and PCBs. It shows what is in stock, where it is held and which job used it.',
+  },
+  {
+    q: 'Why is inventory management important for AC service companies?',
+    a: 'Most AC repairs depend on a specific part. When it is missing, the customer waits and the day’s schedule slips. Organised records help a company see shortages early, avoid duplicate purchases and trace where stock has gone.',
+  },
+  {
+    q: 'What are the common spare parts used in AC maintenance?',
+    a: 'Common items include capacitors, contactors, fan motors, filters, thermostats, copper pipes, drain pumps, PCBs, sensors, relays, insulation materials and refrigerant-related components. What a business stocks depends on the equipment it services and the manufacturer specifications for each model.',
+  },
+  {
+    q: 'How do HVAC companies track spare parts inventory?',
+    a: 'They keep a central list of parts with item codes, then record every receipt, issue, transfer and use against a location such as the warehouse or a technician’s vehicle. Inventory software or field service software keeps counts current; spreadsheets depend on people updating them every time.',
+  },
+  {
+    q: 'How can AC service businesses avoid spare parts shortages?',
+    a: 'Set a minimum level for each fast-moving part based on past usage and supplier lead time, check stock against those levels weekly and review usage before busy seasons. Good HVAC spare parts inventory management also shows which technician carries which part, so stock can be moved before a job is delayed.',
+  },
+  {
+    q: 'What is technician van stock management?',
+    a: 'Technician van stock management means recording which spare parts each technician or vehicle carries, issuing parts, recording parts used on jobs and reconciling what is left. It shows what a technician can fix without returning to the warehouse.',
+  },
+  {
+    q: 'How can HVAC businesses manage inventory across multiple locations?',
+    a: 'Treat each warehouse, branch store and vehicle as a separate stock location and record every transfer between them. With one shared record, managers see the total stock of a part and where it sits.',
+  },
+  {
+    q: 'What features should HVAC inventory management software have?',
+    a: 'Look for a central parts list, stock by location, receipt and issue records and a movement history. Useful additions include minimum-level alerts, van stock, stock transfers, links between parts and jobs, reports and access control. Not every product offers all of these, so check each in a demo.',
+  },
+  {
+    q: 'How often should AC service companies conduct stock audits?',
+    a: 'There is no single rule. A common approach is a monthly count of fast-moving parts and vehicles and a full physical count once or twice a year, more often if discrepancies are frequent. Choose a schedule your team can keep.',
+  },
+  {
+    q: 'Can field service management software help track HVAC spare parts?',
+    a: 'Yes, where the product includes inventory features. It can keep parts against warehouse and van locations and link parts used to the job that consumed them. Capabilities differ, so confirm how stock is recorded, transferred and reported.',
+  },
+]
+
+export const HVAC_INVENTORY_ARTICLE: BlogBlock[] = [
+  p(
+    'A technician reaches a flat in Chennai on a hot afternoon, finds a failed running capacitor and realises the van does not carry the right rating. The customer waits, the technician drives to a parts dealer, and the next appointment slips. This is not a skill problem. It is a stock problem, and it is one of the most common causes of repeat visits in AC service.',
+  ),
+  p(
+    'HVAC spare parts inventory management is the discipline of knowing which components you hold, where they are, who is carrying them and which job used them. This guide is written for AC service businesses, HVAC contractors and maintenance teams in India, from a small shop in Coimbatore to a multi-branch contractor serving offices in Bengaluru and Mumbai.',
+  ),
+  p(
+    'It covers the parts and problems you will meet, a nine-step process, how to evaluate software and what FSMFlow does and does not offer, based only on what its website describes.',
+  ),
+  h2('What Is HVAC Spare Parts Inventory Management?'),
+  p(
+    'HVAC spare parts inventory management is the process of recording, storing, issuing and replenishing the parts an AC or HVAC service business uses to repair and maintain equipment, so that the right part is available when a job needs it. It is also called HVAC spare parts management, HVAC parts tracking or HVAC stock management, and it is a specialised form of field service inventory management.',
+  ),
+  p(
+    'An HVAC spare part is any replaceable component or consumable used to repair, service or install air conditioning and refrigeration equipment. That includes electrical parts such as capacitors and contactors, mechanical parts such as fan motors, consumables such as filters and insulation, and electronic parts such as PCBs and sensors.',
+  ),
+  p(
+    'General inventory management tracks goods for sale or production. HVAC spare parts management has extra layers that general stock tools rarely handle well:',
+  ),
+  ul(
+    'Compatibility: a part is only useful if it fits the equipment model and meets the manufacturer’s specification.',
+    'Mobile stock: parts sit in a warehouse and also in technicians’ vehicles, so one total number hides where the part really is.',
+    'Job linkage: every part used belongs to a service request, work order or AMC visit, and often to a specific customer unit.',
+    'Unpredictable demand: breakdown calls rise sharply in hot months, so usage is uneven across the year.',
+  ),
+  p(
+    'In practice, a service request becomes a work order, the work order is assigned to a technician, and the technician fits a part from the vehicle. For example, a fan motor for a split AC repair is issued from the branch store to the technician’s vehicle, fitted on the job, and the vehicle’s count falls by one. A manager can later see when it left the store, who fitted it and for which customer.',
+  ),
+  h2('Why HVAC Spare Parts Inventory Management Matters for AC Service Businesses in India'),
+  p(
+    'A missing part turns a one-visit repair into two visits, and idle stock ties up money. For AC service businesses in India, where demand peaks in the hottest months and customers expect quick restoration, parts availability shapes service quality. The main benefits are:',
+  ),
+  ul(
+    'Avoiding spare parts shortages: known quantities let you reorder before the shelf is empty.',
+    'Reducing delays in repair jobs: the office can assign the right job to a technician who carries the part.',
+    'Managing multiple technicians: each technician’s parts are recorded, so responsibility is clear.',
+    'Tracking frequently used components: usage shows which capacitors, relays or filters move every week.',
+    'Maintaining stock visibility: managers see current stock without phoning stores or technicians.',
+    'Avoiding unnecessary purchases: you do not buy a part already sitting in another branch or vehicle.',
+    'Supporting recurring maintenance: planned AMC visits need filters or sensors ready before the visit date.',
+    'Keeping accurate records: a movement history makes mismatches traceable instead of arguable.',
+  ),
+  p(
+    'Consider three typical situations. A residential contractor in Hyderabad handles many split AC breakdowns and relies on a few common parts. A commercial maintenance company in Pune serves offices and showrooms under annual contracts and needs sensors and filters ready for scheduled visits. An industrial team in Ahmedabad maintains cooling equipment at factories, where a delayed part can stall a work area. The question is the same: is the right component in the right place before the visit?',
+  ),
+  h2('Common HVAC Spare Parts Used by AC Service Companies'),
+  p(
+    'AC service companies typically stock a mix of electrical, mechanical, electronic and consumable parts. The table below lists common categories and what they are used for. It is a general guide, not a stocking recommendation. Together they make up the AC repair parts inventory most service teams manage.',
+  ),
+  {
+    type: 'table',
+    caption: 'Common HVAC spare parts and their typical use in AC service',
+    head: ['Spare part', 'Common use'],
+    rows: [
+      ['Capacitors', 'Electrical support in AC systems'],
+      ['Contactors', 'Electrical switching'],
+      ['Fan motors', 'Air circulation'],
+      ['Filters', 'Air filtration'],
+      ['Thermostats', 'Temperature control'],
+      ['Copper pipes', 'Refrigerant piping'],
+      ['Refrigerant-related components', 'Cooling system servicing'],
+      ['Drain pumps', 'Condensate water handling'],
+      ['PCBs', 'Electronic control'],
+      ['Sensors', 'Monitoring and control'],
+      ['Relays', 'Electrical control'],
+      ['Insulation materials', 'Refrigerant pipe insulation'],
+    ],
+  },
+  p(
+    'Part compatibility depends on the equipment model and the manufacturer’s specifications, so record compatible models and ratings against each item instead of relying on memory. Work on electrical components and refrigerants should be done only by qualified technicians following manufacturer instructions and applicable safety practice. This article is about tracking parts, not about how to repair equipment.',
+  ),
+  h2('Common Inventory Management Challenges Faced by HVAC Businesses'),
+  p(
+    'Growing AC service companies tend to meet the same six inventory problems. Recognising them helps you decide what to fix first.',
+  ),
+  h3('Difficulty Tracking Spare Parts Stock'),
+  p(
+    'When stock lives in notebooks, spreadsheets and individual memories, the numbers disagree. Disconnected records make it slow to answer a simple question such as how many 35 µF capacitors the business holds.',
+  ),
+  h3('Unexpected Spare Parts Shortages'),
+  p(
+    'Shortages usually appear on the day a job needs the part. The repair cannot be completed and someone has to arrange an urgent purchase, which costs time, travel and customer goodwill.',
+  ),
+  h3('Overstocking Slow-Moving Components'),
+  p(
+    'The opposite problem is buying too much of a part that rarely moves. Excess stock takes up space, may become obsolete when equipment models change and ties up working capital that could fund faster-moving parts.',
+  ),
+  h3('Managing Spare Parts Across Multiple Locations'),
+  p(
+    'A business with a central warehouse, branch stores in cities such as Kochi or Kolkata and a fleet of vehicles has stock in many places. Without a shared record, one branch may run out of a part while another holds surplus.',
+  ),
+  h3('Lack of Technician-Level Inventory Visibility'),
+  p(
+    'Technicians carry some of the most important stock, yet it is often the least visible. If the office does not know what each technician has, it cannot assign jobs sensibly.',
+  ),
+  h3('Missing Purchase and Stock Movement Records'),
+  p(
+    'Stock enters and leaves through supplier receipts, issues to technicians, transfers and count adjustments. If any is not recorded, balances drift, and a complete movement history is what lets you investigate a discrepancy.',
+  ),
+  h2('How to Manage HVAC Spare Parts Inventory Efficiently: Step-by-Step'),
+  p(
+    'To manage HVAC spare parts inventory efficiently, build one central parts list, then record every movement of stock, from supplier receipt to technician use, against a location and a job. The nine steps below work with spreadsheets or with software, although software makes the discipline easier to keep.',
+  ),
+  h3('1. Create a Centralized Spare Parts List'),
+  p(
+    'Record each part once, with a name, SKU or item code, unit, category and compatible equipment. A single list stops the same capacitor being entered three different ways.',
+  ),
+  h3('2. Categorize Spare Parts'),
+  p(
+    'Group parts by component type, usage and equipment fit, and mark priority: parts whose absence stops a repair deserve closer attention than rarely used accessories.',
+  ),
+  h3('3. Record Stock Receipts'),
+  p(
+    'When parts arrive from a supplier, record the item, quantity and date against the right location. Skipped receipts cause permanent mismatches later.',
+  ),
+  h3('4. Track Parts Issued to Technicians'),
+  p(
+    'Record each part handed to a technician or loaded into a service vehicle, with the date and quantity. This turns a vehicle into a defined stock location with a known balance.',
+  ),
+  h3('5. Monitor Spare Parts Used in Service Jobs'),
+  p(
+    'Link parts used to the repair or maintenance work order where your system supports it. Job-level records show the true cost of each visit and keep technician stock balances honest.',
+  ),
+  h3('6. Track Stock Transfers'),
+  p(
+    'Record movements between the warehouse, branch stores and vehicles as transfers rather than as separate deductions and additions. A transfer shows the part left one place and arrived at another.',
+  ),
+  h3('7. Set Reorder Levels'),
+  p(
+    'For each part that matters, set a minimum quantity based on actual usage and supplier lead time. If a supplier takes a week to deliver and you use ten filters a week, a minimum of ten leaves no safety margin. Review levels as demand changes.',
+  ),
+  h3('8. Conduct Regular Stock Audits'),
+  p(
+    'Count physical stock, compare it with the records, investigate differences and record adjustments with a reason. Counting fast-moving parts and vehicles more often than slow-moving items keeps the effort manageable.',
+  ),
+  h3('9. Review Inventory Reports'),
+  p(
+    'Look at stock movement, consumption by part and slow-moving items on a regular schedule. These reports show what to reorder, what to stop buying and which technicians use unusual quantities.',
+  ),
+  h2('Essential Features of HVAC Inventory Management Software'),
+  p(
+    'HVAC inventory management software is a system that records spare parts, stock quantities and stock movements for an AC or HVAC business, ideally connected to service jobs and technicians. Use the lists below as general evaluation criteria. No product is guaranteed to offer every item.',
+  ),
+  h3('Basic Inventory Features'),
+  ul(
+    'Centralized spare parts database: one record per part.',
+    'Stock quantity tracking: balance per part and location.',
+    'Item categorization: grouping parts by type or priority.',
+    'Stock receipt and issue records: what came in and went out.',
+    'HVAC warehouse management: balances for stores and branches.',
+    'Inventory reports: stock levels and movement summaries.',
+  ),
+  h3('Advanced Capabilities'),
+  ul(
+    'Technician or van stock management: balances per vehicle.',
+    'Stock transfer tracking: movements between locations.',
+    'Minimum stock level monitoring: flags low stock.',
+    'Purchase and supplier records: orders and received quantities.',
+    'Service job-related parts usage: parts recorded against the work order.',
+    'Role-based inventory access: different permissions per role.',
+  ),
+  p(
+    'Basic features suit a single store with one or two technicians. Advanced capabilities matter once several vehicles, branches and AMC visits share the same stock.',
+  ),
+  h2('How Technician Van Stock Management Helps AC Service Businesses'),
+  p(
+    'Technician van stock management gives each service vehicle its own recorded balance of spare parts, so the office knows what a technician can fix on the first visit. Technicians need quick access to frequently used parts, and recording them avoids return trips to the warehouse.',
+  ),
+  p(
+    'The workflow is simple. Parts are issued from the warehouse to a technician’s vehicle and recorded as a transfer. When a part is used, the technician records it against the job and the vehicle balance drops. At the end of a day or week, any returned or unused parts are checked against the record and differences are investigated. Managers can compare balances across vehicles and move parts from one to another.',
+  ),
+  p(
+    'Take an illustrative AC service company in Mumbai with six technicians working across homes, shops and offices. Vehicles are loaded with a standard set of capacitors, relays and filters. One technician uses two relays on a repair in Andheri, and the record shows two fewer on that vehicle. When another technician reports a similar fault, the coordinator checks which vehicle still holds relays and sends the nearest suitable technician. At the weekly check, the store manager sees another vehicle is down to one capacitor and tops it up before it affects a job.',
+  ),
+  h2('HVAC Spare Parts Inventory Management Best Practices'),
+  p(
+    'These ten practices help AC service companies keep stock accurate without adding excessive paperwork.',
+  ),
+  ul(
+    'Maintain accurate item codes: one code per part, used everywhere.',
+    'Standardize spare parts categories: agreed names keep reports comparable.',
+    'Record every stock movement: receipts, issues, transfers and adjustments.',
+    'Monitor fast-moving and slow-moving parts: protect fast movers, review slow movers before reordering.',
+    'Define suitable reorder levels: spare parts reordering should follow real usage and supplier lead time, not guesses.',
+    'Conduct periodic physical stock checks: compare counts with records.',
+    'Track technician-level inventory: know what each vehicle carries.',
+    'Review supplier lead times: a long lead time needs a higher safety level.',
+    'Maintain equipment compatibility details: record models and ratings.',
+    'Analyze inventory usage regularly: plan purchases before busy seasons.',
+  ),
+  h2('Manual Inventory Management vs Digital HVAC Inventory Management'),
+  p(
+    'Manual methods such as registers and spreadsheets can work for a small team, while digital AC service inventory management keeps stock, technicians and jobs in one shared record. The comparison below is general; actual results depend on how consistently each method is used.',
+  ),
+  {
+    type: 'table',
+    caption: 'Manual inventory management compared with digital HVAC inventory management',
+    head: ['Area', 'Manual process', 'Digital inventory management'],
+    rows: [
+      ['Stock recording', 'Entries made by hand in registers or sheets; accuracy depends on discipline', 'Entries recorded in a shared system with a history, still requiring consistent data entry'],
+      ['Spare parts issue tracking', 'Paper slips or messages that can be lost', 'Issues recorded against a technician or location'],
+      ['Technician van stock', 'Technicians report from memory or a personal list', 'Balance per vehicle or technician, where the product supports it'],
+      ['Stock transfer management', 'Phone calls and notes between branches', 'Transfers recorded with source and destination, where supported'],
+      ['Reorder monitoring', 'Someone notices a shelf is low', 'Minimum levels can flag low stock, depending on the product'],
+      ['Inventory reporting', 'Built manually from several sheets', 'Reports generated from recorded movements'],
+      ['Stock visibility', 'Owner phones the store or technician', 'Managers see current balances in one place'],
+      ['Service job parts records', 'Parts written on job cards, later re-typed', 'Parts linked to the job when the system connects stock and work orders'],
+    ],
+  },
+  p(
+    'Software does not fix poor habits: if parts are not recorded when they move, digital records will be as wrong as paper ones.',
+  ),
+  h2('How to Choose HVAC Spare Parts Inventory Management Software in India'),
+  p(
+    'To choose HVAC spare parts inventory management software, list how stock moves in your business today, then test each product against those real flows. Do not choose by feature count. Consider these criteria:',
+  ),
+  ul(
+    'Ease of use: can a storekeeper or technician record a movement quickly?',
+    'Inventory tracking: accurate balances with a clear history.',
+    'Multi-location stock visibility: warehouse, branches and vehicles together.',
+    'Technician-level stock management: a balance per technician or vehicle.',
+    'Stock transfer records: movements logged between locations.',
+    'Purchase management: supplier purchases and receipts.',
+    'Reporting: consumption, low stock and slow-moving parts.',
+    'Mobile accessibility: technicians can record parts from a phone on site.',
+    'Work order integration: parts used attach to the job.',
+    'Scalability: room for more technicians, vehicles and branches.',
+    'Pricing and support: clear pricing and help when the team needs it.',
+    'Suitability for small and growing AC service companies: practical for your size today and next year.',
+  ),
+  p(
+    'In a demo, bring a real parts list, a typical vehicle and a recent job, and ask the vendor to show the path from receipt to use. Involve daily users and treat claims of exact savings with caution. This article does not rank products. For a wider buying framework, see our guide on [how to choose AC service management software](/blog/how-to-choose-ac-service-management-software).',
+  ),
+  h2('How FSMFlow Can Help Field Service Businesses Manage Inventory'),
+  p(
+    'FSMFlow is [field service management software](/) for businesses that send technicians to customer sites, and it includes an [inventory management module](/features/inventory-management-software). Based on what the FSMFlow website describes today, the inventory features relevant to AC and HVAC work are:',
+  ),
+  ul(
+    'Warehouse and van stock in one view: it shows what is in the main store and what each technician carries, and parts can be moved from store to van with both counts changing.',
+    'Minimum levels and low-stock flags: you set a minimum for each part, and the part is flagged when stock falls below it.',
+    'A parts catalogue: each part has an SKU, unit and price, so quotations and invoices use the same figures.',
+    'Parts linked to jobs: technicians record parts used from their phone, stock goes down and the job cost reflects what was fitted.',
+    'A stock history: additions, transfers and use are recorded, so a mismatch can be traced to a job or handover.',
+    'Usage insight: the site describes seeing which parts are used most and which sit idle.',
+  ),
+  p(
+    'These connect to other modules: [work order management](/features/work-order-management-software) holds the job where parts are recorded, the [field service app](/features/field-service-app) is where technicians log them, and [employee management](/features/employee-management-software) covers technician profiles and scheduling. [Asset management](/features/asset-management-software) keeps installed units, and [warranty and AMC management](/features/warranty-management-software) handles recurring contract visits. See [HVAC field service software](/solutions/hvac-field-service-software) for how these fit an AC business, and our guide to [HVAC technician management](/blog/hvac-technician-management-amc-renewals) for the people side.',
+  ),
+  p(
+    'To be clear about scope, FSMFlow is a field service management platform, not a full ERP or warehouse management system. The website does not describe purchase orders, supplier records, barcode scanning, automated reordering, supplier integrations or a formal stock audit workflow, so this article does not claim them. If you need any of those, ask in a demo. The pricing page lists inventory with warehouse and van stock under the Growth plan; see [pricing](/pricing) for current details.',
+  ),
+  callout(
+    'Want to see warehouse stock, van stock and parts used on a job with your own spare parts list? [Book a demo](/demo) and ask about the inventory workflow.',
+  ),
+  h2('Frequently Asked Questions About HVAC Spare Parts Inventory Management'),
+  ...HVAC_INVENTORY_FAQS.flatMap((f) => [h3(f.q), p(f.a)]),
+  h2('Conclusion'),
+  p(
+    'Organised HVAC spare parts inventory management comes down to a few habits: keep one clean parts list, record every stock movement, know what each technician carries, set reorder levels from real usage and count stock regularly. Done consistently, these habits reduce delays, avoid needless purchases and give owners a clear picture of stock across warehouses and vehicles.',
+  ),
+  p(
+    'If you want to see how FSMFlow handles warehouse stock, van stock, low-stock flags and parts used on jobs, you can explore its [inventory management software](/features/inventory-management-software) page or request a [demo](/demo).',
+  ),
+]

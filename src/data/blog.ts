@@ -1,5 +1,5 @@
 import { AirVent, ClipboardCheck, BarChart3, FileText, Briefcase, Cctv, ClipboardList, Compass, FileSignature, HardHat, Navigation, Package, ReceiptText, Route, Smartphone, SunMedium, Users, Wrench, type LucideIcon } from 'lucide-react'
-import { CCTV_ARTICLE, CONSTRUCTION_ARTICLE, HVAC_ARTICLE, SERVICE_BUSINESS_ARTICLE, SOLAR_ARTICLE, CMMS_ARTICLE, MOBILE_FSM_ARTICLE, SERVICE_CONTRACT_ARTICLE, SERVICE_REPORT_FORMAT_ARTICLE, SERVICE_REQUEST_MANAGEMENT_ARTICLE, AC_SERVICE_SOFTWARE_ARTICLE, TECHNICIAN_SCHEDULING_ARTICLE, SOLAR_SOFTWARE_BUYERS_ARTICLE, CCTV_PROJECT_MANAGEMENT_ARTICLE, INDUSTRIAL_MAINTENANCE_ARTICLE, WEB_MAINTENANCE_NIGERIA_ARTICLE, DISPATCH_SOFTWARE_ARTICLE, PREVENTIVE_MAINTENANCE_ARTICLE, WHAT_IS_FSM_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_FAQS, FIELD_WORKFORCE_ARTICLE, FIELD_WORKFORCE_FAQS, CONTRACT_MANAGEMENT_ARTICLE, CONTRACT_MANAGEMENT_FAQS, SOLAR_FSM_ARTICLE, SOLAR_FSM_FAQS, FSA_ARTICLE, FSA_FAQS, JOB_CARD_ARTICLE, JOB_CARD_FAQS, WORK_ORDER_ARTICLE, WORK_ORDER_FAQS, CSRM_ARTICLE, CSRM_FAQS, AC_SRI_LANKA_ARTICLE, AC_SRI_LANKA_FAQS, FM_SINGAPORE_ARTICLE, FM_SINGAPORE_FAQS } from './blogArticles'
+import { CCTV_ARTICLE, CONSTRUCTION_ARTICLE, HVAC_ARTICLE, SERVICE_BUSINESS_ARTICLE, SOLAR_ARTICLE, CMMS_ARTICLE, MOBILE_FSM_ARTICLE, SERVICE_CONTRACT_ARTICLE, SERVICE_REPORT_FORMAT_ARTICLE, SERVICE_REQUEST_MANAGEMENT_ARTICLE, AC_SERVICE_SOFTWARE_ARTICLE, TECHNICIAN_SCHEDULING_ARTICLE, SOLAR_SOFTWARE_BUYERS_ARTICLE, CCTV_PROJECT_MANAGEMENT_ARTICLE, INDUSTRIAL_MAINTENANCE_ARTICLE, WEB_MAINTENANCE_NIGERIA_ARTICLE, DISPATCH_SOFTWARE_ARTICLE, PREVENTIVE_MAINTENANCE_ARTICLE, WHAT_IS_FSM_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_FAQS, FIELD_WORKFORCE_ARTICLE, FIELD_WORKFORCE_FAQS, CONTRACT_MANAGEMENT_ARTICLE, CONTRACT_MANAGEMENT_FAQS, SOLAR_FSM_ARTICLE, SOLAR_FSM_FAQS, FSA_ARTICLE, FSA_FAQS, JOB_CARD_ARTICLE, JOB_CARD_FAQS, WORK_ORDER_ARTICLE, WORK_ORDER_FAQS, CSRM_ARTICLE, CSRM_FAQS, AC_SRI_LANKA_ARTICLE, AC_SRI_LANKA_FAQS, FM_SINGAPORE_ARTICLE, FM_SINGAPORE_FAQS, HVAC_INVENTORY_ARTICLE, HVAC_INVENTORY_FAQS } from './blogArticles'
 
 /**
  * Blog content model.
@@ -701,6 +701,31 @@ export const BLOG_POSTS: BlogPost[] = [
     supports: '/solutions/service-business-management-software',
     body: FM_SINGAPORE_ARTICLE,
     faqs: FM_SINGAPORE_FAQS,
+  },
+  {
+    slug: 'hvac-spare-parts-inventory-management',
+    title: 'HVAC Spare Parts Inventory Management: A Guide for AC Service Businesses in India',
+    seoTitle: 'HVAC Spare Parts Inventory Management: A Guide for India',
+    seoDescription:
+      'Learn HVAC spare parts inventory management best practices for AC service businesses in India. Track stock, manage technician parts and improve service operations.',
+    excerpt:
+      'What HVAC spare parts inventory management involves, the common parts and problems, a nine-step process, van stock, software criteria and how FSMFlow fits, for AC service businesses in India.',
+    category: 'HVAC',
+    readMinutes: 14,
+    status: 'published',
+    icon: Package,
+    accent: 'aqua',
+    image: {
+      src: '/blog-images/hvac-spare-parts-inventory-management.webp',
+      alt: 'Nine-step diagram of HVAC spare parts inventory management for AC service businesses in India, from a central parts list and stock receipts to technician van stock, reorder levels and inventory reports',
+    },
+    publishedAt: '2026-12-07',
+    author: 'FSMFlow Team',
+    primaryKeyword: 'HVAC Spare Parts Inventory Management',
+    secondaryKeywords: ['HVAC Inventory Management', 'HVAC Spare Parts Management', 'AC Spare Parts Inventory Management', 'HVAC Inventory Management Software', 'AC Service Inventory Management', 'HVAC Parts Tracking', 'HVAC Stock Management', 'Technician Van Stock Management', 'Field Service Inventory Management', 'Spare Parts Reordering', 'Field Service Management Software', 'HVAC Warehouse Management'],
+    supports: '/solutions/hvac-field-service-software',
+    body: HVAC_INVENTORY_ARTICLE,
+    faqs: HVAC_INVENTORY_FAQS,
   },
   {
     slug: 'run-amc-renewals-without-spreadsheets',
