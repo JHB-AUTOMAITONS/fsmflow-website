@@ -1,5 +1,5 @@
 import { AirVent, ClipboardCheck, BarChart3, FileText, Briefcase, Cctv, ClipboardList, Compass, FileSignature, HardHat, Navigation, Package, ReceiptText, Route, Smartphone, SunMedium, Users, Wrench, type LucideIcon } from 'lucide-react'
-import { CCTV_ARTICLE, CONSTRUCTION_ARTICLE, HVAC_ARTICLE, SERVICE_BUSINESS_ARTICLE, SOLAR_ARTICLE, CMMS_ARTICLE, MOBILE_FSM_ARTICLE, SERVICE_CONTRACT_ARTICLE, SERVICE_REPORT_FORMAT_ARTICLE, SERVICE_REQUEST_MANAGEMENT_ARTICLE, AC_SERVICE_SOFTWARE_ARTICLE, TECHNICIAN_SCHEDULING_ARTICLE, SOLAR_SOFTWARE_BUYERS_ARTICLE, CCTV_PROJECT_MANAGEMENT_ARTICLE, INDUSTRIAL_MAINTENANCE_ARTICLE, WEB_MAINTENANCE_NIGERIA_ARTICLE, DISPATCH_SOFTWARE_ARTICLE, PREVENTIVE_MAINTENANCE_ARTICLE, WHAT_IS_FSM_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_FAQS, FIELD_WORKFORCE_ARTICLE, FIELD_WORKFORCE_FAQS, CONTRACT_MANAGEMENT_ARTICLE, CONTRACT_MANAGEMENT_FAQS, SOLAR_FSM_ARTICLE, SOLAR_FSM_FAQS, FSA_ARTICLE, FSA_FAQS, JOB_CARD_ARTICLE, JOB_CARD_FAQS, WORK_ORDER_ARTICLE, WORK_ORDER_FAQS, CSRM_ARTICLE, CSRM_FAQS, AC_SRI_LANKA_ARTICLE, AC_SRI_LANKA_FAQS, FM_SINGAPORE_ARTICLE, FM_SINGAPORE_FAQS, HVAC_INVENTORY_ARTICLE, HVAC_INVENTORY_FAQS } from './blogArticles'
+import { CCTV_ARTICLE, CONSTRUCTION_ARTICLE, HVAC_ARTICLE, SERVICE_BUSINESS_ARTICLE, SOLAR_ARTICLE, CMMS_ARTICLE, MOBILE_FSM_ARTICLE, SERVICE_CONTRACT_ARTICLE, SERVICE_REPORT_FORMAT_ARTICLE, SERVICE_REQUEST_MANAGEMENT_ARTICLE, AC_SERVICE_SOFTWARE_ARTICLE, TECHNICIAN_SCHEDULING_ARTICLE, SOLAR_SOFTWARE_BUYERS_ARTICLE, CCTV_PROJECT_MANAGEMENT_ARTICLE, INDUSTRIAL_MAINTENANCE_ARTICLE, WEB_MAINTENANCE_NIGERIA_ARTICLE, DISPATCH_SOFTWARE_ARTICLE, PREVENTIVE_MAINTENANCE_ARTICLE, WHAT_IS_FSM_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_FAQS, FIELD_WORKFORCE_ARTICLE, FIELD_WORKFORCE_FAQS, CONTRACT_MANAGEMENT_ARTICLE, CONTRACT_MANAGEMENT_FAQS, SOLAR_FSM_ARTICLE, SOLAR_FSM_FAQS, FSA_ARTICLE, FSA_FAQS, JOB_CARD_ARTICLE, JOB_CARD_FAQS, WORK_ORDER_ARTICLE, WORK_ORDER_FAQS, CSRM_ARTICLE, CSRM_FAQS, AC_SRI_LANKA_ARTICLE, AC_SRI_LANKA_FAQS, FM_SINGAPORE_ARTICLE, FM_SINGAPORE_FAQS, HVAC_INVENTORY_ARTICLE, HVAC_INVENTORY_FAQS, SOLAR_ASM_ARTICLE, SOLAR_ASM_FAQS } from './blogArticles'
 
 /**
  * Blog content model.
@@ -726,6 +726,31 @@ export const BLOG_POSTS: BlogPost[] = [
     supports: '/solutions/hvac-field-service-software',
     body: HVAC_INVENTORY_ARTICLE,
     faqs: HVAC_INVENTORY_FAQS,
+  },
+  {
+    slug: 'solar-after-sales-service-management',
+    title: 'Solar After Sales Service Management: A Complete Guide for Solar Companies in India',
+    seoTitle: 'Solar After Sales Service Management: India Guide | FSMFlow',
+    seoDescription:
+      'Learn how solar after sales service management helps Indian solar companies handle maintenance requests, technician visits, service jobs and customer support.',
+    excerpt:
+      'How solar installers, EPC firms and O&M teams in India can manage service requests, technician visits, maintenance and service history after commissioning, with a seven-step process and software buying criteria.',
+    category: 'Solar',
+    readMinutes: 13,
+    status: 'published',
+    icon: SunMedium,
+    accent: 'heat',
+    image: {
+      src: '/blog-images/solar-after-sales-service-management-india.webp',
+      alt: 'Solar after sales service management for solar companies in India: a technician in a hard hat reviews a maintenance job checklist on a tablet beside rooftop solar panels',
+    },
+    publishedAt: '2026-12-08',
+    author: 'FSMFlow Team',
+    primaryKeyword: 'Solar After Sales Service Management',
+    secondaryKeywords: ['Solar After Sales Service', 'Solar Service Management Software', 'Solar Maintenance Management', 'Solar O&M', 'Solar Operations and Maintenance', 'Solar Technician Management', 'Solar Work Order Management', 'Solar Service Request Management', 'Solar EPC', 'Solar AMC Management', 'Solar Customer Support Management'],
+    supports: '/solutions/solar-software',
+    body: SOLAR_ASM_ARTICLE,
+    faqs: SOLAR_ASM_FAQS,
   },
   {
     slug: 'run-amc-renewals-without-spreadsheets',

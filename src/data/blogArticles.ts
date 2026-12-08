@@ -6890,3 +6890,317 @@ export const HVAC_INVENTORY_ARTICLE: BlogBlock[] = [
     'If you want to see how FSMFlow handles warehouse stock, van stock, low-stock flags and parts used on jobs, you can explore its [inventory management software](/features/inventory-management-software) page or request a [demo](/demo).',
   ),
 ]
+
+/* -------------------------------------------------------------------------- */
+/* Solar after-sales service management (India)                                */
+/* -------------------------------------------------------------------------- */
+
+export const SOLAR_ASM_FAQS: { q: string; a: string }[] = [
+  {
+    q: 'What is Solar After Sales Service Management?',
+    a: 'Solar After Sales Service Management is the process of recording, assigning, tracking and closing every service request, maintenance visit and repair on a solar system once it has been commissioned. It keeps customer details, equipment records, technician visits and service history in one place.',
+  },
+  {
+    q: 'Why is after-sales service important for solar companies?',
+    a: 'Because the customer relationship continues for years after commissioning. Prompt, well-recorded service protects customer trust, keeps warranty and maintenance commitments visible, and gives a solar company a better chance of referrals and repeat business.',
+  },
+  {
+    q: 'What services are included in solar after-sales support?',
+    a: 'Typical services are panel inspection and cleaning, inverter troubleshooting, electrical connection checks, preventive maintenance visits, warranty coordination, fault investigation and corrective work. Battery servicing applies only where storage is installed. The exact scope depends on the system, manufacturer and customer agreement.',
+  },
+  {
+    q: 'How do solar companies manage customer service requests?',
+    a: 'They record every complaint in one place with the customer, site, issue, priority and date, then assign it to a technician and track it until closure. Calls, messages and emails are all logged against the same request so none is missed or duplicated.',
+  },
+  {
+    q: 'What is solar operations and maintenance management?',
+    a: 'Solar operations and maintenance (O&M) management is the planning and tracking of routine upkeep, inspections and repairs that keep a solar plant running. It covers recurring visit schedules, inspection records, fault follow-up and reporting, mostly for commercial, industrial and utility-scale plants.',
+  },
+  {
+    q: 'How can solar companies track technician visits?',
+    a: 'Create a job for every visit, assign it to a named technician with a date and then record status, work done, observations and customer confirmation. Reviewing jobs by status shows what is scheduled, in progress, completed or overdue.',
+  },
+  {
+    q: 'What is the difference between solar maintenance and after-sales service?',
+    a: 'Solar maintenance is the technical upkeep of the system, such as cleaning and inspection. After-sales service is wider: it includes maintenance plus complaint handling, warranty coordination, customer communication and service records. Maintenance is one part of after-sales service.',
+  },
+  {
+    q: 'How does software help manage solar service operations?',
+    a: 'Software replaces scattered calls, notes and spreadsheets with structured records. It can hold customer and installation details, log service requests, assign technicians, schedule visits and keep service history searchable. Specific capabilities vary by product, so verify each one in a demo.',
+  },
+  {
+    q: 'How can solar companies manage multiple service locations?',
+    a: 'Keep one shared record of every customer site, assign jobs by technician location and skill, and review job status across all sites in one view. Standard visit reports make work at a Pune rooftop and an Ahmedabad factory directly comparable.',
+  },
+  {
+    q: 'What should companies look for in Solar After Sales Service Management Software?',
+    a: 'Look for customer and installation records, service request tracking, technician assignment and scheduling, job status, service history and reporting. Check that a mobile app suits field staff, that the product scales with your team and that pricing and support are clear.',
+  },
+]
+
+export const SOLAR_ASM_ARTICLE: BlogBlock[] = [
+  p(
+    'A rooftop solar system is commissioned on a Friday and the installation team moves on to the next site. By Monday the customer has a question about the inverter display, and three weeks later a panel string needs inspection. This is where a solar business is judged. Solar After Sales Service Management is the practice of handling that work in an organised way: recording every request, sending the right technician and keeping a clear service history.',
+  ),
+  p(
+    'For many Indian solar installers and EPC (engineering, procurement and construction) companies, post-installation support is still run through phone calls, WhatsApp messages and spreadsheets. It works for a few sites and breaks as the customer base grows. This guide explains how to structure after-sales service, what to look for in software and where a field service platform such as FSMFlow may fit.',
+  ),
+  h2('What Is Solar After Sales Service Management?'),
+  p(
+    'Solar After Sales Service Management is the process of handling everything that happens after a solar system is commissioned: customer complaints, maintenance requests, technician visits, repairs, warranty coordination and service records. Its goal is that every request is logged, owned by a named person and closed with a record.',
+  ),
+  p(
+    'Installation and post-installation service are different kinds of work. Installation is a project with a start, an end and a handover. After-sales service is continuous and reactive, driven by customer calls, scheduled maintenance and equipment issues. Installation teams think in project stages; service teams think in tickets, visits and history.',
+  ),
+  p(
+    'Managing this well matters because the service record becomes the memory of the relationship. When a customer calls about a system installed two years ago, the team should see the system details, earlier complaints and parts replaced without searching through chats. That continuity is what supports long-term customer relationships.',
+  ),
+  h2('Why After-Sales Service Is Important for Solar Companies in India'),
+  p(
+    'A solar system is a long-term asset, so customers judge a company by how it responds after installation. The points below explain why structured service matters. They describe operations, not market statistics.',
+  ),
+  ul(
+    'Customer satisfaction and trust: a household in Chennai or a factory in Coimbatore remembers who answered a complaint quickly.',
+    'Performance-related complaints: customers notice when generation looks lower than expected, and each query needs a recorded, investigated response.',
+    'Service commitments: free service visits or maintenance agreements promised at the time of sale need to be tracked, not remembered.',
+    'Technician response time: delays often come from slow assignment, not from the repair itself.',
+    'Different customer types: a residential customer, a commercial rooftop owner and an industrial plant operator have different expectations and urgency.',
+    'Referrals and repeat business: satisfied customers recommend installers and may return for additions, which is why service quality is also a sales issue.',
+    'Multi-location operations: a company serving Bengaluru, Hyderabad and Kochi needs the same process at every location.',
+  ),
+  callout(
+    'Warranty terms, service entitlements and any regulatory requirements differ by manufacturer, contract and state. This guide does not state them. Confirm them from your own agreements and the relevant official sources.',
+  ),
+  h2('Common After-Sales Service Challenges Faced by Solar Companies'),
+  p(
+    'Most solar service problems come from scattered information rather than lack of effort. These ten challenges appear repeatedly as a company grows.',
+  ),
+  ul(
+    'Complaints arrive through many channels: calls, WhatsApp, email and dealers, so no single list exists.',
+    'Pending service requests are hard to track, and old ones quietly age.',
+    'Technician assignment is delayed because nobody has a clear view of availability.',
+    'Office staff and field teams coordinate by phone, so status is unclear.',
+    'Service history is missing, and technicians repeat earlier troubleshooting.',
+    'Warranty-related complaints are hard to separate from chargeable work.',
+    'Maintenance schedules depend on individual memory.',
+    'Customers have to follow up repeatedly for updates.',
+    'Technician visit reports are incomplete or never submitted.',
+    'Service across multiple sites in different cities is difficult to oversee.',
+  ),
+  {
+    type: 'table',
+    caption: 'Common solar after-sales service challenges, their business impact and a recommended management approach',
+    head: ['Common challenge', 'Business impact', 'Recommended management approach'],
+    rows: [
+      ['Untracked service requests', 'Delayed responses', 'Centralised request tracking'],
+      ['Technician scheduling issues', 'Missed visits', 'Structured job assignment'],
+      ['Missing service history', 'Repeated troubleshooting', 'Maintain customer and equipment records'],
+      ['Poor field communication', 'Operational confusion', 'Centralised job updates'],
+      ['No visit documentation', 'Incomplete service records', 'Standardised service reports'],
+      ['Warranty complaints mixed with paid work', 'Disputes over what is covered', 'Record warranty details against each installation'],
+    ],
+  },
+  h2('Types of After-Sales Services in the Solar Industry'),
+  p(
+    'After-sales work in solar covers several service categories. Which ones apply depends on the system type, the manufacturer, warranty terms and the customer agreement.',
+  ),
+  ul(
+    'Solar panel inspection and cleaning: visual checks and cleaning visits, with frequency depending on site conditions and agreement.',
+    'Inverter troubleshooting and servicing: investigating error indications, checking operation and coordinating manufacturer support where needed.',
+    'Electrical connection inspections: checking cabling, connectors and protection devices, carried out only by qualified personnel.',
+    'Performance-related customer complaints: recording a customer’s concern and the checks done to investigate it.',
+    'Preventive maintenance visits: scheduled inspections to catch problems before they become failures.',
+    'Warranty-related service coordination: identifying whether an issue falls under manufacturer or installer warranty and routing it.',
+    'System monitoring and fault investigation: following up alerts or reported faults where a monitoring platform exists.',
+    'Installation-related corrective work: fixing snags traced to the original installation.',
+    'Battery and storage system servicing, where applicable: only for sites that have storage.',
+    'Commercial solar plant maintenance: structured, recurring work for larger rooftop and ground-mounted plants.',
+  ),
+  h2('How to Build an Effective Solar After-Sales Service Management Process'),
+  p(
+    'An effective solar after-sales service management process follows seven steps: register the installation, record each request, assign a technician, track the visit, keep records, plan preventive maintenance and close the job with follow-up. The steps work with a spreadsheet and with software.',
+  ),
+  h3('Step 1: Register Customer and Solar Installation Details'),
+  ul(
+    'Customer contact information and installation address.',
+    'System capacity and configuration.',
+    'Installation and commissioning date.',
+    'Equipment and component details.',
+    'Relevant warranty information.',
+  ),
+  h3('Step 2: Record Every Service Request'),
+  p('Solar service request management starts with one log of every complaint, whichever channel it came from.'),
+  ul(
+    'The customer complaint in the customer’s own words.',
+    'Service category, priority and request date.',
+    'Site location.',
+    'Supporting photos or documents, if available.',
+  ),
+  h3('Step 3: Assign the Right Technician'),
+  p('Solar technician management means matching each job to the person best placed to do it.'),
+  ul(
+    'Technician availability and technical skills.',
+    'Location and travel requirements.',
+    'Job priority and the scheduled visit date.',
+  ),
+  h3('Step 4: Track Technician Visits'),
+  ul(
+    'Assigned job status and visit progress.',
+    'Work performed and observations.',
+    'Customer confirmation, where applicable.',
+  ),
+  h3('Step 5: Maintain Service and Repair Records'),
+  ul(
+    'Previous complaints and inspection history.',
+    'Components serviced or replaced.',
+    'Technician notes and follow-up requirements.',
+  ),
+  h3('Step 6: Manage Preventive Maintenance'),
+  p('Good solar maintenance management turns routine visits into a calendar instead of a memory.'),
+  ul(
+    'Schedule recurring maintenance based on customer agreements and equipment requirements.',
+    'Track upcoming and completed visits.',
+    'Record inspection findings.',
+  ),
+  h3('Step 7: Close Jobs and Follow Up'),
+  ul(
+    'Verify the completed work and record job closure details.',
+    'Communicate service completion to the customer.',
+    'Track unresolved issues until they are closed.',
+  ),
+  {
+    type: 'table',
+    caption: 'Stages of a solar after-sales service workflow with the activity and expected outcome at each stage',
+    head: ['Stage', 'Activity', 'Expected outcome'],
+    rows: [
+      ['Request', 'Register customer complaint', 'Recorded service request'],
+      ['Planning', 'Review and prioritise', 'Planned service job'],
+      ['Assignment', 'Allocate technician', 'Clear job ownership'],
+      ['Execution', 'Perform site visit', 'Completed service work'],
+      ['Documentation', 'Record findings', 'Updated service history'],
+      ['Closure', 'Verify and close', 'Clear service status'],
+    ],
+  },
+  h2('Essential Features of Solar After-Sales Service Management Software'),
+  p(
+    'Solar service management software is a system that records customers, installations, service requests, technician jobs and service history. Treat the list below as evaluation criteria for any product; it is not a list of what any one vendor provides.',
+  ),
+  ul(
+    'Customer and installation records: one profile per site avoids searching through old messages.',
+    'Service request management: every complaint is logged, prioritised and visible.',
+    'Technician assignment: clear ownership means fewer dropped jobs.',
+    'Job scheduling: planned visits reduce clashes and missed appointments.',
+    'Work order tracking: in solar work order management, each visit is a job with a start, an end and a record.',
+    'Service history: earlier faults and replaced parts shorten diagnosis.',
+    'Maintenance visit tracking: upcoming and completed preventive visits are easy to review.',
+    'Field team coordination: updates from site reach the office without phone calls.',
+    'Job status monitoring: managers see what is open, in progress or overdue.',
+    'Service reporting: standard reports document the work done.',
+    'Customer communication records: a log of what was told to the customer, if the product offers one.',
+    'Operational reporting and visibility: counts of jobs, delays and recurring problems guide decisions.',
+  ),
+  h2('Solar After-Sales Service Management for Different Business Types'),
+  p(
+    'The workflow is the same, but priorities change with the type of customer and the scale of operations.',
+  ),
+  h3('Residential Rooftop Solar Companies'),
+  p(
+    'Residential service means many small jobs: household complaints, inverter display issues and routine cleaning visits. A Pune installer with hundreds of homes needs fast logging, sensible visit scheduling by area and polite, regular updates to families who are not technical.',
+  ),
+  h3('Commercial Solar Installation Companies'),
+  p(
+    'Commercial customers often have several sites. A company serving retail outlets in Mumbai and Delhi needs to coordinate maintenance schedules across locations, allocate technicians by region and give each customer a service report that a facilities manager can file.',
+  ),
+  h3('Solar EPC Companies'),
+  p(
+    'EPC firms hand over projects to customers and often to an in-house service team. A clean handover passes installation details, commitments and open snags into the service record, so corrective jobs are traced back to the project. Our guide to [solar installation project management](/blog/solar-installation-project-management) covers the project side.',
+  ),
+  h3('Industrial Solar Plant Operators'),
+  p(
+    'Industrial plants in places such as Ahmedabad or Jaipur need inspection records, quick handling of faults and clear field team schedules. Downtime has a direct production cost, so priority levels and response tracking matter most.',
+  ),
+  h3('Solar O&M Service Providers'),
+  p(
+    'O&M (operations and maintenance) providers run recurring work for plants they did not build. Their business is scheduled visits, history per plant and reporting to the owner, so a reliable maintenance calendar and visit records are the core of the operation.',
+  ),
+  h2('Manual vs Digital Solar After-Sales Service Management'),
+  p(
+    'Manual methods can work for a small customer base. As volumes grow, structured digital records tend to be easier to search and share. Capabilities depend on the product and on how consistently the team enters data.',
+  ),
+  {
+    type: 'table',
+    caption: 'Manual compared with digital solar after-sales service management by operational area',
+    head: ['Operational area', 'Manual management', 'Digital management'],
+    rows: [
+      ['Customer records', 'Scattered files', 'Centralised records'],
+      ['Service requests', 'Calls and spreadsheets', 'Structured request tracking'],
+      ['Technician allocation', 'Manual coordination', 'Digital job assignment, where supported'],
+      ['Job status', 'Phone follow-ups', 'Centralised status visibility'],
+      ['Service history', 'Paper-based records', 'Searchable service records'],
+      ['Maintenance planning', 'Manual reminders', 'Scheduled maintenance tracking, where supported'],
+      ['Reporting', 'Manual compilation', 'Digital operational reports, where supported'],
+    ],
+  },
+  h2('Best Practices to Improve Solar After-Sales Service Operations'),
+  ul(
+    'Maintain accurate installation and customer records from the day of commissioning.',
+    'Record every customer complaint, even those received by phone.',
+    'Set clear service priorities, such as a plant that has stopped versus a routine query.',
+    'Assign technicians based on skills and availability, not whoever is nearest to the phone.',
+    'Standardise service visit reports so every visit documents the same information.',
+    'Maintain equipment and warranty information next to the customer record.',
+    'Track pending and completed service jobs and review the overdue ones daily.',
+    'Review recurring problems monthly to find patterns by equipment, site or installer.',
+    'Strengthen solar customer support management by keeping customers informed at assignment, visit and closure.',
+    'Use software suited to your actual operational requirements, not the longest feature list.',
+  ),
+  h2('How to Choose the Right Solar After-Sales Service Management Software'),
+  p(
+    'Start from your own workflow: list how a complaint travels today, from first call to closure, and test each product against it. A feature checklist alone does not show whether your team will use the tool.',
+  ),
+  ul(
+    'Ease of use: can a technician and a coordinator learn it quickly?',
+    'Customer record management: can you store installations, equipment and warranty details?',
+    'Service request tracking: is every request visible with priority and status?',
+    'Technician assignment and job scheduling: can you see availability and plan visits?',
+    'Mobile accessibility: can field staff update jobs from site?',
+    'Service history and reporting: can you search past visits and review operations?',
+    'Scalability: will it handle more technicians, sites and cities?',
+    'Pricing and support: are costs and help clearly stated?',
+    'Integration requirements, if any: confirm any integration you need directly with the vendor.',
+  ),
+  p(
+    'Run a trial using real examples, such as an unresolved complaint, a scheduled cleaning visit and a warranty query. Ask daily users to try it, and judge the software by how those cases are handled. See also our guide to [service request management](/blog/service-request-management-for-service-businesses).',
+  ),
+  h2('How FSMFlow Helps Manage Field Service Operations for Solar Companies'),
+  p(
+    'FSMFlow is [field service management software](/) for businesses that send technicians to customer sites. Its website lists solar installation and EPC teams among the businesses it is built for, and describes the capabilities below. Each is described on the FSMFlow website; confirm the details for your workflow in a demo.',
+  ),
+  ul(
+    'Customer and asset records: installed units can be recorded with model, serial number, install date and location, with service history and warranty or AMC (annual maintenance contract) status against each unit.',
+    'Service requests: the website describes calls, walk-ins and enquiries being recorded as service requests linked to the customer and unit, with a priority.',
+    'Technician assignment and scheduling: technician profiles, skills, availability and a weekly schedule help match jobs to people.',
+    'Job tracking and work orders: jobs move through assigned, en route, in progress and completed, with checklists, photos, parts and notes. See [work order management](/features/work-order-management-software).',
+    'Field team coordination: technicians use a phone app to see the job, update status, complete checklists, add photos and take customer sign-off.',
+    'Service reporting: a service report is generated from the checklist, parts and photos on the job, and dashboards show jobs, technician workload and AMC renewals.',
+    'Warranty and AMC: coverage dates, scheduled visits and renewal reminders, useful for solar AMC management, are described under [warranty and AMC management](/features/warranty-management-software).',
+  ),
+  p(
+    'For solar specifically, the [solar software](/solutions/solar-software) page describes recording panel and inverter warranty and AMC for each plant and scheduling cleaning and inspection visits.',
+  ),
+  p(
+    'To be clear about scope: FSMFlow is a general field service platform, not a solar monitoring tool. The website does not describe inverter or IoT monitoring, automatic fault detection or solar performance analytics, and says that it does not design systems or calculate generation. This article therefore makes no such claims. If you need a feature that is not described, ask about it in a demo.',
+  ),
+  callout(
+    'Looking to organise your solar field service operations more efficiently? Explore [FSMFlow](/) to understand how field service management software can support technician coordination, service tracking and day-to-day service workflows.',
+  ),
+  h2('Frequently Asked Questions About Solar After Sales Service Management'),
+  ...SOLAR_ASM_FAQS.flatMap((f) => [h3(f.q), p(f.a)]),
+  h2('Conclusion'),
+  p(
+    'Strong Solar After Sales Service Management rests on a few habits: record every request, keep customer and equipment records current, assign technicians deliberately, plan preventive maintenance and keep a service history that anyone on the team can read. These habits protect customer trust long after the installation crew has left.',
+  ),
+  p(
+    'Digital field service workflows make those habits easier to sustain as the business grows across cities. If you want to see whether that fits your operations, explore [FSMFlow](/) and compare it against the evaluation criteria in this guide.',
+  ),
+]
