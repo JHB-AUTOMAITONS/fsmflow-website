@@ -7204,3 +7204,365 @@ export const SOLAR_ASM_ARTICLE: BlogBlock[] = [
     'Digital field service workflows make those habits easier to sustain as the business grows across cities. If you want to see whether that fits your operations, explore [FSMFlow](/) and compare it against the evaluation criteria in this guide.',
   ),
 ]
+
+/* -------------------------------------------------------------------------- */
+/* Computerized Maintenance Management Software (CMMS) — India guide           */
+/* -------------------------------------------------------------------------- */
+
+export const CMMS_INDIA_FAQS: { q: string; a: string }[] = [
+  {
+    q: 'What is Computerized Maintenance Management Software?',
+    a: 'Computerized Maintenance Management Software is a software tool that stores equipment records and manages maintenance work in one place. It is used to log requests, create and assign work orders, schedule preventive maintenance and review service history, so maintenance is planned and visible instead of handled from memory.',
+  },
+  {
+    q: 'What does CMMS stand for?',
+    a: 'CMMS stands for Computerised (or Computerized) Maintenance Management System. Both spellings are used, and the terms CMMS software, CMMS system and computerized maintenance management software all describe the same kind of tool. Indian English commonly uses “computerised”, while many vendors and global sources use “computerized”.',
+  },
+  {
+    q: 'How does CMMS software work?',
+    a: 'Teams first register equipment, then log maintenance requests. Each request becomes a work order assigned to a technician, and recurring tasks are scheduled in advance. The technician records the work done, and the equipment history updates automatically. Managers then review reports on completed, pending and overdue jobs.',
+  },
+  {
+    q: 'What are the main features of CMMS software?',
+    a: 'Common features are equipment records, maintenance requests, work order management, preventive maintenance scheduling, a maintenance calendar, technician assignment, maintenance history, reports, mobile access, spare parts tracking, multi-location support and cost tracking. Availability varies by product, so confirm each feature in a demo.',
+  },
+  {
+    q: 'What are the benefits of using CMMS?',
+    a: 'A CMMS gives better maintenance planning, clearer work order visibility, organised equipment records, less manual administration and easier reporting. It also makes recurring faults visible and keeps service documentation consistent. Results depend on how consistently the team enters data, so no fixed saving or downtime reduction can be promised.',
+  },
+  {
+    q: 'Which industries use CMMS software?',
+    a: 'Manufacturing plants, facility management companies, hospitals, HVAC and air conditioning businesses, solar operations and maintenance companies, construction and infrastructure firms, and warehouses commonly use CMMS software. Any business that maintains equipment across one or more sites and needs service records can benefit from one.',
+  },
+  {
+    q: 'What is the difference between CMMS and EAM?',
+    a: 'A CMMS focuses on maintenance work: work orders, preventive schedules and equipment history. Enterprise Asset Management (EAM) is broader and manages the whole asset lifecycle, including acquisition, depreciation, performance and disposal, often across many sites. Many businesses start with a CMMS and move to EAM as complexity grows.',
+  },
+  {
+    q: 'What is the difference between CMMS and ERP?',
+    a: 'ERP (Enterprise Resource Planning) manages core business processes such as finance, HR, procurement, sales and manufacturing. A CMMS manages maintenance specifically. ERP may include a maintenance module, but a dedicated CMMS usually goes deeper on work orders, scheduling and equipment history. Some businesses use both.',
+  },
+  {
+    q: 'What is the difference between CMMS and Field Service Management Software?',
+    a: 'A CMMS centres on maintaining equipment, often owned by the business itself. Field Service Management Software centres on sending technicians to customer sites, handling service requests, scheduling and job tracking. A CMMS looks after the asset; field service software looks after the visit. Some products combine both.',
+  },
+  {
+    q: 'Is CMMS suitable for small businesses?',
+    a: 'Yes, where the software is simple enough for the team to use and priced for your size. A small team can start with one site and core features such as equipment records, work orders and a maintenance calendar, then add more as the business grows.',
+  },
+  {
+    q: 'Can CMMS software manage preventive maintenance?',
+    a: 'Yes. Preventive maintenance scheduling is one of the core purposes of a CMMS. You define recurring tasks by date or usage, the system generates work orders when they fall due, and completed tasks are recorded in the equipment history. This helps reduce missed schedules.',
+  },
+  {
+    q: 'How do I choose the right CMMS software in India?',
+    a: 'List your equipment, sites and maintenance workflow first, then shortlist products against those needs. Test equipment records, work orders, scheduling, mobile access and reports with your own jobs. Check multi-location support, integrations, pricing in rupees, onboarding and local support before committing. Start with one site.',
+  },
+]
+
+export const CMMS_INDIA_ARTICLE: BlogBlock[] = [
+  p(
+    'A chiller trips on a Monday morning in a Chennai office tower. The maintenance supervisor finds that the last service date is in a notebook nobody can locate, the work order was a WhatsApp message, and the spare part was never ordered. Equipment breakdowns, missed maintenance schedules, manual work orders and incomplete service records are common problems in Indian factories, buildings and service companies alike.',
+  ),
+  p(
+    'Computerized Maintenance Management Software (CMMS) is built to fix this. It keeps equipment records, maintenance requests, work orders and schedules in one shared system. This guide explains what a CMMS is, how it works, which features and maintenance types matter, how it differs from EAM, ERP and field service management software, and how to choose and implement one in India.',
+  ),
+  h2('What Is Computerized Maintenance Management Software (CMMS)?'),
+  callout(
+    'Definition: Computerized Maintenance Management Software (CMMS) is software that stores equipment records and manages maintenance work, including requests, work orders and preventive maintenance schedules, so teams can plan, assign, track and report on maintenance from one system.',
+  ),
+  p(
+    'CMMS stands for Computerised Maintenance Management System, spelt Computerized Maintenance Management System in US English. IBM describes it as [a software solution that helps organizations automate and enhance their core maintenance operations, document activity and improve workflows](https://www.ibm.com/think/topics/what-is-a-cmms). The terms CMMS software, CMMS system and maintenance management software are used interchangeably in practice.',
+  ),
+  h3('Purpose of a CMMS'),
+  p(
+    'The purpose is to make maintenance planned and traceable. A supervisor opens the equipment record instead of asking who last serviced a pump, and a manager sees which work orders are open or overdue without chasing technicians.',
+  ),
+  h3('How businesses use it'),
+  p(
+    'Businesses register equipment, log faults, create work orders, schedule recurring service and review reports. A Pune plant may use it for production machines, while a Mumbai facility management company uses it for lifts, pumps and air conditioning across buildings.',
+  ),
+  h3('Manual vs digital maintenance management'),
+  p('Spreadsheets and paper can work for a handful of machines. The gaps appear as equipment, sites and people grow.'),
+  {
+    type: 'table',
+    caption: 'Manual maintenance management compared with a CMMS',
+    head: ['Area', 'Manual (paper, spreadsheets, chat)', 'CMMS'],
+    rows: [
+      ['Maintenance requests', 'Calls and messages that can be missed', 'Logged centrally with status'],
+      ['Work orders', 'Handwritten or typed separately', 'Created, assigned and tracked in one system'],
+      ['Preventive schedules', 'Depend on someone remembering', 'Scheduled with due dates and reminders'],
+      ['Equipment history', 'Scattered across files', 'Held against each asset'],
+      ['Reporting', 'Compiled by hand each month', 'Generated from recorded work'],
+    ],
+  },
+  h3('Who needs CMMS software'),
+  p(
+    'Any organisation that maintains equipment and needs to prove or plan the work can benefit: plant and maintenance managers, operations managers, facility management companies, HVAC, electrical and solar O&M (operations and maintenance) businesses, construction firms and property maintenance teams.',
+  ),
+  p(
+    'Depending on the focus, you may see the same category described as preventive maintenance software, equipment maintenance software, asset maintenance management software, industrial maintenance software or facility maintenance software. Labels such as maintenance scheduling software, maintenance tracking software and maintenance planning software point to individual functions, which together support maintenance operations management.',
+  ),
+  h2('Why Do Indian Businesses Need CMMS Software?'),
+  ul(
+    'Unplanned equipment breakdowns. Faults handled only as they occur mean no planned work prevents them. A packaging line in Coimbatore that stops without warning delays orders.',
+    'Missed preventive maintenance. Filter changes, lubrication and inspections slip when due dates live in people’s heads or in scattered files.',
+    'Manual work order tracking. Paper job cards get lost, and nobody knows whether a request was started or closed.',
+    'Poor equipment service records. A new technician cannot see what was repaired last time, so the same diagnosis is repeated.',
+    'Maintenance team coordination. With several technicians and shifts, who is doing what becomes unclear.',
+    'Multiple facility management. A company managing buildings in Bengaluru, Hyderabad and Delhi needs one view of work across locations.',
+    'Lack of maintenance reporting. Without recorded data, managers cannot see which equipment fails repeatedly or which jobs are overdue.',
+  ),
+  h2('How Does Computerized Maintenance Management Software Work?'),
+  p(
+    'In simple terms, Computerized Maintenance Management Software connects equipment to work. Follow the six stages below to see how a typical job moves through the system.',
+  ),
+  h3('Equipment and Asset Registration'),
+  p(
+    'Every machine, system or unit is added as an asset with its name, model, serial number, location, installation date and warranty details. This is the foundation, because every later job is linked to an asset.',
+  ),
+  h3('Maintenance Request Creation'),
+  p(
+    'A fault is logged as a maintenance request with the equipment, description, priority and reporter, replacing calls and chat messages that can be forgotten.',
+  ),
+  h3('Work Order Creation'),
+  p(
+    'The request is converted into a work order: the instruction to carry out a specific task. It states the equipment, the work required, the person responsible and the due date, and moves through statuses such as open, assigned, in progress and completed.',
+  ),
+  h3('Preventive Maintenance Scheduling'),
+  p(
+    'Recurring tasks are set up by time interval or usage. When a task falls due, the system creates a work order automatically or prompts the team, so routine inspections happen on schedule.',
+  ),
+  h3('Maintenance Job Execution'),
+  p(
+    'The technician carries out the job, then records the work done, observations, parts used and completion status. Mobile access, where offered, lets this happen on site.',
+  ),
+  h3('Maintenance History and Reporting'),
+  p(
+    'The job is added to the equipment history, and managers review reports on open, overdue and completed work.',
+  ),
+  {
+    type: 'table',
+    caption: 'CMMS workflow stages and the purpose of each',
+    head: ['Stage', 'What happens', 'Purpose'],
+    rows: [
+      ['1. Asset registration', 'Equipment details recorded', 'Creates a reliable equipment register'],
+      ['2. Maintenance request', 'Fault or need logged', 'Ensures no request is missed'],
+      ['3. Work order creation', 'Task defined and assigned', 'Gives each job an owner and due date'],
+      ['4. Preventive scheduling', 'Recurring tasks planned', 'Reduces missed routine maintenance'],
+      ['5. Job execution', 'Work done and recorded', 'Captures what was actually performed'],
+      ['6. History and reporting', 'Records stored and reviewed', 'Supports decisions and audits'],
+    ],
+  },
+  h2('Essential Features of CMMS Software'),
+  p(
+    'Feature availability varies between products, so treat this as a checklist to verify rather than a promise from any vendor.',
+  ),
+  ul(
+    'Equipment and asset management: a register of equipment with details, location and warranty information.',
+    'Maintenance request management: logging, prioritising and tracking faults.',
+    'Work order management: creation, assignment, status tracking and closure. This is the heart of any [work order management software](/features/work-order-management-software).',
+    'Preventive maintenance scheduling: recurring tasks generated or prompted automatically.',
+    'Maintenance calendar: a view of planned and overdue work by day, week or month.',
+    'Technician assignment: matching jobs to people by skill and availability.',
+    'Equipment maintenance history: past repairs and inspections stored against the asset.',
+    'Maintenance reporting: jobs summarised by status, equipment or technician.',
+    'Mobile access: updates from site through a phone or tablet.',
+    'Inventory and spare parts tracking: stock levels and parts linked to jobs.',
+    'Multi-location management: several plants, buildings or branches in one system.',
+    'Maintenance cost tracking: labour and parts cost recorded against jobs.',
+  ),
+  h2('Benefits of Computerized Maintenance Management Software'),
+  p(
+    'These benefits depend on consistent use, so no specific cost saving or downtime reduction is promised.',
+  ),
+  ul(
+    'Better maintenance planning: scheduled work is visible in advance, so effort moves from emergency repairs towards planned tasks.',
+    'Improved work order visibility: everyone sees which jobs are open, assigned or overdue.',
+    'Organised equipment records: details, warranty and history are in one searchable place.',
+    'Reduced manual administration: notes, parts and completion details are recorded once.',
+    'Better team coordination: managers and technicians work from the same job list.',
+    'Improved preventive maintenance tracking: due and missed tasks can be seen and followed up.',
+    'Easier reporting: figures come from recorded work, not manual compilation.',
+    'Better visibility into recurring problems: repeat faults on the same equipment become obvious.',
+    'Consistent service documentation: every job is recorded in the same format.',
+    'Better operational decision-making: managers can see where time and effort are going.',
+  ),
+  h2('Types of Maintenance Managed Through CMMS'),
+  h3('Preventive Maintenance'),
+  p(
+    'Planned work done at set intervals to reduce the chance of failure, such as monthly inspections or quarterly filter cleaning. This is where scheduling features matter most. Our guide to [preventive maintenance](/blog/preventive-maintenance-guide-sri-lanka) explains how to build a schedule and checklist.',
+  ),
+  h3('Corrective Maintenance'),
+  p(
+    'Work done to repair a fault found earlier, often during an inspection, so equipment returns to normal operation.',
+  ),
+  h3('Breakdown Maintenance'),
+  p(
+    'Urgent repair after equipment has stopped working. It is unplanned, so priority, quick assignment and a record of the cause matter most.',
+  ),
+  h3('Predictive Maintenance'),
+  p(
+    'Maintenance triggered by the measured condition of equipment, such as vibration or temperature readings, rather than by a calendar. It usually needs sensors or monitoring tools and is supported only by some CMMS products, often through integration.',
+  ),
+  h3('Routine and Inspection-Based Maintenance'),
+  p(
+    'Regular checks and basic upkeep, such as daily rounds, safety checks and readings, recorded against a checklist.',
+  ),
+  {
+    type: 'table',
+    caption: 'Types of maintenance with definitions and practical examples',
+    head: ['Type', 'Definition', 'Practical example'],
+    rows: [
+      ['Preventive', 'Planned work at set intervals to avoid failures', 'Quarterly servicing of air handling units in a Hyderabad office'],
+      ['Corrective', 'Repair of a fault that has been identified', 'Replacing a worn conveyor belt found during inspection'],
+      ['Breakdown', 'Urgent repair after equipment stops', 'Restoring a stopped pump at a Kochi plant'],
+      ['Predictive', 'Work triggered by measured equipment condition', 'Acting on rising motor temperature readings'],
+      ['Routine and inspection-based', 'Regular checks recorded against a checklist', 'Daily generator and fire-panel checks in a building'],
+    ],
+  },
+  h2('Industries That Use CMMS Software in India'),
+  h3('Manufacturing and Industrial Facilities'),
+  p(
+    'Plants use a CMMS for machine records, scheduled lubrication and inspections, and breakdown work orders. Our guide to [industrial maintenance management](/blog/industrial-maintenance-management) goes deeper. A CMMS does not replace specialised industrial compliance or safety systems.',
+  ),
+  h3('Facility Management Companies'),
+  p(
+    'Facility teams manage lifts, pumps, electrical panels, HVAC and fire equipment across buildings. A CMMS supports request logging, scheduled rounds, technician assignment and reports per client site.',
+  ),
+  h3('Hospitals and Healthcare Facilities'),
+  p(
+    'Hospitals maintain building services such as air conditioning, generators and utilities. A CMMS can organise maintenance schedules and records, but it does not replace specialised healthcare compliance, biomedical or quality systems, which have their own requirements.',
+  ),
+  h3('HVAC and Air Conditioning Businesses'),
+  p(
+    'HVAC firms manage installed units, AMC (annual maintenance contract) visits, repairs and warranty cover. Maintenance records per unit and recurring service schedules are central. See our [HVAC field service software](/solutions/hvac-field-service-software) page for this workflow.',
+  ),
+  h3('Solar Energy Businesses'),
+  p(
+    'Solar O&M companies in places such as Ahmedabad and Jaipur schedule cleaning and inspection visits, record faults and keep a history for each plant. Our guide to [solar after sales service management](/blog/solar-after-sales-service-management) covers the service side.',
+  ),
+  h3('Construction and Infrastructure'),
+  p(
+    'Construction firms maintain heavy equipment and site utilities across changing sites. A CMMS helps track servicing and breakdown repairs between projects.',
+  ),
+  h3('Warehouses and Logistics Facilities'),
+  p(
+    'Warehouses depend on material handling equipment, docks, cold storage and power systems. Scheduled inspections and quick breakdown response keep operations moving.',
+  ),
+  h2('CMMS vs EAM: What Is the Difference?'),
+  p(
+    'A CMMS manages maintenance work. Enterprise Asset Management (EAM) manages assets across their entire lifecycle, which includes maintenance but also planning, acquisition, performance, depreciation and disposal. [IBM describes EAM as](https://www.ibm.com/think/topics/enterprise-asset-management) the management of physical assets across their lifecycle, and publishes a separate [comparison of CMMS and EAM](https://www.ibm.com/think/topics/cmms-vs-eam).',
+  ),
+  {
+    type: 'table',
+    caption: 'CMMS compared with EAM',
+    head: ['Area', 'CMMS', 'EAM'],
+    rows: [
+      ['Primary purpose', 'Manage and record maintenance work', 'Manage assets across their whole lifecycle'],
+      ['Work orders', 'Core function', 'Included, usually alongside wider asset processes'],
+      ['Preventive maintenance', 'Core function', 'Included, often with broader planning'],
+      ['Asset records', 'Equipment details and service history', 'Detailed records including cost, performance and compliance data'],
+      ['Asset lifecycle management', 'Limited or not covered', 'Core function, from acquisition to disposal'],
+      ['Suitable business types', 'Small to large teams focused on maintenance', 'Asset-heavy enterprises with several sites'],
+    ],
+  },
+  h2('CMMS vs Field Service Management Software'),
+  p(
+    'The two overlap but start from different questions. A CMMS asks, “What maintenance does this equipment need?” Field service management software asks, “Which technician should visit which customer, and what happened on the visit?” A business maintaining its own plant leans towards a CMMS, while a business serving customers at their premises leans towards field service software.',
+  ),
+  {
+    type: 'table',
+    caption: 'CMMS compared with field service management software',
+    head: ['Area', 'CMMS', 'Field service management software'],
+    rows: [
+      ['Main focus', 'Maintaining equipment', 'Managing technician visits to customer sites'],
+      ['Asset maintenance', 'Central function', 'Supported through equipment records and service history'],
+      ['Customer requests', 'Usually internal requests', 'Core function, from calls and enquiries'],
+      ['Technician assignment', 'Supported', 'Core function, with scheduling by skill and availability'],
+      ['Work orders', 'Core function', 'Core function, often called jobs'],
+      ['Preventive maintenance', 'Core function', 'Supported through recurring AMC or service visits'],
+      ['Customer management', 'Limited', 'Core function'],
+      ['Field job tracking', 'Varies by product', 'Core function, with live job status'],
+    ],
+  },
+  p(
+    'Some products combine both capabilities. If you want a fuller view of the field service side, read our guide on [what field service management is](/blog/what-is-field-service-management).',
+  ),
+  h3('CMMS vs ERP'),
+  p(
+    'ERP (Enterprise Resource Planning) is a different category. [SAP describes ERP as](https://www.sap.com/india/resources/what-is-erp) software that helps organisations manage core business processes such as finance, HR, manufacturing, supply chain, sales and procurement. A CMMS manages maintenance specifically, and some ERP systems include a maintenance module. In short: CMMS for maintenance, EAM for asset lifecycle, ERP for the whole business.',
+  ),
+  h2('How to Choose the Right CMMS Software for Your Business'),
+  p('Start from your own workflow, then test each product against it.'),
+  ul(
+    'Business requirements: write down how a request travels today.',
+    'Equipment records: can you store the details, warranty and history you need?',
+    'Work orders: can you create, assign, prioritise and close them easily?',
+    'Maintenance scheduling: does it handle recurring tasks and a calendar view?',
+    'Mobile access: can technicians update jobs from site, and how does it behave with a weak signal?',
+    'Technician coordination: can you see who is free and who has the right skills?',
+    'Reporting: which reports are standard?',
+    'Multi-location support: can several sites be managed under one account?',
+    'Integration requirements: confirm any needed integration directly with the vendor.',
+    'Scalability: will it cope as equipment, sites and users increase?',
+    'Pricing: understand per-user cost, setup and add-ons in rupees.',
+    'Customer support: check onboarding, training and support availability.',
+  ),
+  h3('Software evaluation checklist'),
+  {
+    type: 'table',
+    caption: 'Practical CMMS evaluation checklist',
+    head: ['Check', 'What to verify', 'Done'],
+    rows: [
+      ['Real-job trial', 'Run your own equipment and jobs, not sample data', '☐'],
+      ['Ease of use', 'A technician can update a job without long training', '☐'],
+      ['Preventive scheduling', 'A recurring task generates work orders as expected', '☐'],
+      ['Reports', 'The reports you need are available on your plan', '☐'],
+      ['Support and training', 'Onboarding help is clear and contactable', '☐'],
+      ['Pricing clarity', 'All costs are stated in writing', '☐'],
+    ],
+  },
+  p(
+    'Our guides to [service request management](/blog/service-request-management-for-service-businesses) and [technician scheduling](/blog/technician-scheduling-software-for-service-businesses) can help you test requests and scheduling.',
+  ),
+  h2('Common Mistakes to Avoid When Implementing CMMS'),
+  ul(
+    'Incomplete equipment data. Solution: start with critical equipment, record the essentials properly and add the rest in stages.',
+    'Poor maintenance workflows. Solution: map request, approval, assignment and closure before configuring the software.',
+    'Lack of employee training. Solution: train technicians and supervisors on real jobs and keep a short guide on hand.',
+    'Unclear work order ownership. Solution: name one responsible person for every work order and review unassigned ones daily.',
+    'Incomplete maintenance records. Solution: make completion notes and parts used mandatory before a job can be closed.',
+    'Choosing software without evaluating requirements. Solution: score two or three products against a written requirement list.',
+    'Not reviewing maintenance reports. Solution: set a weekly review of overdue jobs and a monthly review of recurring faults.',
+  ),
+  h2('How FSMFlow Supports Field Service Management Workflows'),
+  p(
+    'FSMFlow is [field service management software](/) for businesses that send technicians to customer sites. It is built primarily for AC and HVAC service businesses and is relevant to CCTV, solar, construction and other service teams. It is not a complete CMMS or EAM platform, so it suits some maintenance operations better than others.',
+  ),
+  p('Based on the FSMFlow website, these capabilities are relevant to maintenance and service work. Confirm details for your own workflow in a demo, because some reports and features depend on the plan.'),
+  ul(
+    'Service requests: calls, walk-ins and enquiries are logged as service requests linked to the customer and unit.',
+    'Technician assignment: jobs can be assigned by skills, availability and workload.',
+    'Job tracking: jobs move through assigned, en route, in progress and completed, visible to the office without phone calls.',
+    'Work orders: [work order management](/features/work-order-management-software) with priorities, checklists, parts used, photos and notes.',
+    'Equipment records: [asset records](/features/asset-management-software) with model, serial number, location and service history, plus warranty and AMC status.',
+    'Mobile app for technicians: the [field service app](/features/field-service-app) shows the day’s jobs and captures checklists, photos and customer sign-off on site.',
+    'Service reporting: a service report is generated from the job record, and dashboards show jobs, technician productivity and AMC renewals.',
+  ),
+  p(
+    'To be clear about scope, the FSMFlow website does not describe predictive maintenance, IoT equipment monitoring, automatic fault detection, asset lifecycle management, purchase order automation or maintenance cost analytics, so this article makes no such claims. If you need those capabilities, evaluate them separately.',
+  ),
+  callout(
+    'Looking to organise field service jobs, technician assignments and work orders more efficiently? Explore [FSMFlow](https://fsmflow.in/) and see how field service management software can support your service operations.',
+  ),
+  h2('Frequently Asked Questions About CMMS'),
+  ...CMMS_INDIA_FAQS.flatMap((f) => [h3(f.q), p(f.a)]),
+  h2('Conclusion'),
+  p(
+    'Computerized Maintenance Management Software gives Indian businesses an organised way to run maintenance: planned schedules, tracked work orders, reliable equipment records and preventive maintenance that does not depend on memory. Start with a clear view of your workflow, choose software that matches it, and review the reports regularly so the records lead to better decisions.',
+  ),
+  p(
+    'If your maintenance work is carried out by technicians on service jobs and scheduled visits, explore [FSMFlow](https://fsmflow.in/) to see how field service management software can support your technician assignments, work orders and service reporting.',
+  ),
+]
