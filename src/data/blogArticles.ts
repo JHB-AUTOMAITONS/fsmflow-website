@@ -7566,3 +7566,341 @@ export const CMMS_INDIA_ARTICLE: BlogBlock[] = [
     'If your maintenance work is carried out by technicians on service jobs and scheduled visits, explore [FSMFlow](https://fsmflow.in/) to see how field service management software can support your technician assignments, work orders and service reporting.',
   ),
 ]
+
+/* -------------------------------------------------------------------------- */
+/* Field Service Reporting Software — India guide                              */
+/* -------------------------------------------------------------------------- */
+
+export const FSR_FAQS: { q: string; a: string }[] = [
+  {
+    q: 'What is Field Service Reporting Software?',
+    a: 'Field Service Reporting Software records field jobs and turns them into reports. It captures job status, technician activity and completed work in one system, so managers can see which jobs are done, which are pending and how the team is performing, instead of piecing it together from calls, messages and spreadsheets.',
+  },
+  {
+    q: 'Why is reporting important for field service businesses?',
+    a: 'Field teams work away from the office, so managers cannot see progress directly. Reporting shows completed and pending jobs, technician workload and recurring faults. That helps owners assign work fairly, follow up delays early, answer customers with facts and review service performance using records rather than memory.',
+  },
+  {
+    q: 'What information should a field service report include?',
+    a: 'A useful field service report includes the customer and site, job type, assigned technician, service date, work performed, completion status and technician notes. Where your process collects them, add parts used, photos, customer sign-off or feedback. Consistent fields make reports comparable from one job and one month to the next.',
+  },
+  {
+    q: 'How can businesses track technician performance?',
+    a: 'Review assigned, completed and pending jobs per technician, along with workload, repeat visits and customer feedback where collected. Read these alongside job complexity, because a technician handling difficult installations may complete fewer jobs than one doing quick checks. Use the numbers to start a conversation, not to rank people mechanically.',
+  },
+  {
+    q: 'What KPIs should field service managers monitor?',
+    a: 'Common KPIs are job completion rate, first-time fix rate, average job completion time, pending job count, technician workload, response time and customer satisfaction. Define each one in writing, including what starts and stops the clock, so figures remain comparable. Begin with three or four that match your biggest operational problems.',
+  },
+  {
+    q: 'Can field service reporting software track completed and pending jobs?',
+    a: 'Yes. Field Service Reporting Software typically shows jobs by status, such as assigned, in progress, on hold or completed, so managers can separate finished work from the backlog. The picture is only as accurate as the status updates entered, so technicians need to update jobs promptly and consistently.',
+  },
+  {
+    q: 'How does digital reporting differ from manual reporting?',
+    a: 'Manual reporting relies on paper, spreadsheets, calls and WhatsApp messages that someone must collect and compile. Digital reporting keeps job records in one system and builds reports from them. It reduces compilation effort and scattered data, but accuracy still depends on technicians entering timely and correct updates.',
+  },
+  {
+    q: 'Can technicians submit service reports using mobile devices?',
+    a: 'In many products, yes. Mobile field reporting lets technicians update job status, add notes and attach photos from a phone. Support differs between vendors, so check whether your technicians can complete the whole job record on mobile and how the app behaves in areas with weak network coverage.',
+  },
+  {
+    q: 'How can businesses measure technician productivity?',
+    a: 'Compare completed jobs, pending jobs, workload and average completion time per technician over the same period, grouped by job type. Counting jobs alone is misleading, since installations take longer than inspections. Add quality signals such as repeat visits and customer feedback for a fairer view of technician productivity.',
+  },
+  {
+    q: 'Is field service reporting software useful for small businesses?',
+    a: 'Yes, provided it is simple enough for the team to use daily. A team of five technicians in Coimbatore or Kochi still loses time chasing updates and compiling daily reports by hand. Small businesses should start with job status and completion reports, then add more as the volume of work grows.',
+  },
+  {
+    q: 'How can reporting improve field service operations?',
+    a: 'Reports expose backlogs, unassigned jobs, uneven workload and repeat problems while there is still time to act. Reviewing them weekly helps managers rebalance work, follow up delayed jobs and fix recurring causes. Reporting does not improve operations by itself; the improvement comes from acting on what the reports show.',
+  },
+  {
+    q: 'How do I choose the right field service reporting software?',
+    a: 'List the reports you need today, then test each product with your own jobs. Check job status tracking, technician reports, mobile updates, filters, dashboards, customer history, user permissions, multi-location support and pricing. Judge by how well the software fits your actual workflow, not by the length of its feature list.',
+  },
+]
+
+export const FSR_ARTICLE: BlogBlock[] = [
+  p(
+    'It is 6 pm in Bengaluru and an AC service manager is still on the phone. Three technicians have sent job updates on WhatsApp, one has called to say a visit is incomplete, and the owner wants to know how many service requests are still pending. Nobody can answer quickly, so the manager spends an hour compiling the daily report by hand.',
+  ),
+  p(
+    'This is the problem Field Service Reporting Software solves. It records job status, technician activity and completed work in one place, so managers can see what is done, what is pending and how the team is performing. This guide covers how it works, the features and KPIs that matter, and how to choose a solution in India.',
+  ),
+  h2('What Is Field Service Reporting Software?'),
+  callout(
+    'Definition: Field Service Reporting Software is software that records field service jobs and technician activity and turns them into reports on job status, completed and pending work, workload and service performance.',
+  ),
+  p(
+    'It is closely tied to Field Service Management Software. IBM describes [field service management as](https://www.ibm.com/think/topics/field-service-management) the coordination of a company’s resources, including employees and equipment, in work activities away from company property. Reporting is one part of that coordination. Some products are dedicated reporting tools, while many field service management platforms include reporting as a module.',
+  ),
+  h3('What do field service reports contain?'),
+  p(
+    'A field service report is built from job records. Typical contents are customer and site details, job type, assigned technician, service date, work performed, status, technician notes and, where collected, photos and customer feedback. Summary reports then combine many jobs into daily, weekly or monthly views.',
+  ),
+  h3('Manual reporting vs digital reporting'),
+  p(
+    'Paper forms, Excel sheets and WhatsApp updates work for a few jobs a day. They break down when the team grows, because someone must collect every update and compile it before a manager can see anything. Digital reporting keeps job records in one system and builds the reports from them.',
+  ),
+  h3('Who uses it and why it matters'),
+  p(
+    'Field service managers, operations managers, business owners, supervisors and technicians all use it. Managers review progress, technicians record work, and owners see a consolidated view. Reporting matters because field work happens out of sight, and what cannot be seen is hard to manage.',
+  ),
+  h2('Why Do Field Service Businesses Need Reporting Software?'),
+  p('Most service businesses meet the same ten problems as they grow.'),
+  ul(
+    'No visibility of completed and pending jobs: managers ask technicians instead of checking a record.',
+    'Technician activities are hard to track: updates are spread across calls and chat groups.',
+    'Daily reporting is manual: someone retypes messages into a sheet every evening.',
+    'Service updates arrive late: the office learns a job is delayed after the customer complains.',
+    'Job records are incomplete: notes, parts and completion details are missing.',
+    'Recurring problems stay hidden: the same fault at the same site is never connected.',
+    'Performance is not measured: reviews depend on impressions.',
+    'Coordination is weak: managers and technicians work from different information.',
+    'Customer history is hard to find: previous visits sit in old messages and notebooks.',
+    'Multiple locations are difficult to compare: each branch reports in its own format.',
+  ),
+  p(
+    'Structured reporting gives the office one version of the truth and gives technicians a clear record of what they did. That improves operational visibility and accountability without extra phone calls.',
+  ),
+  h3('Examples from Indian service businesses'),
+  p('These are illustrative scenarios, not case studies.'),
+  ul(
+    'HVAC: a Chennai AC company sees every pending breakdown call before the afternoon peak instead of discovering it from an angry customer.',
+    'Solar: an Ahmedabad O&M team reviews which plants are overdue for cleaning visits.',
+    'CCTV: a Hyderabad installer checks which AMC visits are still open at month end.',
+    'Electrical: a Pune contractor sees which inspection reports have not been submitted.',
+    'Plumbing: a Mumbai plumbing business notices that one building generates repeat leakage calls.',
+    'Facility maintenance: a Delhi facility manager compares open requests across sites.',
+  ),
+  h2('How Does Field Service Reporting Software Work?'),
+  p('The workflow has six stages. Each stage adds a piece of data that later appears in a report.'),
+  h3('1. Service Job Creation'),
+  p(
+    'A job is recorded with customer details, the service request, a job description, the site location, the assigned technician and a priority. Whether it arrives by call, walk-in or enquiry, a complete job record is the foundation for every report that follows.',
+  ),
+  h3('2. Technician Assignment'),
+  p(
+    'The manager allocates the job to a technician, and the assignment is recorded. This shows who is responsible and how many jobs each technician holds, which is the basis for workload reports. Our guide to [technician scheduling software](/blog/technician-scheduling-software-for-service-businesses) covers assignment in more depth.',
+  ),
+  h3('3. Job Progress Updates'),
+  p(
+    'Technicians or authorised users update job status as work moves along. Common statuses are Assigned, In Progress, On Hold and Completed, though the names and workflow depend on the software. Define each status clearly so every user means the same thing by it.',
+  ),
+  h3('4. Work Completion Reporting'),
+  p('When the job ends, the completion report records:'),
+  ul(
+    'work performed and completion status',
+    'technician notes',
+    'service date',
+    'customer feedback, where collected',
+    'supporting photos or documents, where supported',
+  ),
+  p(
+    'For field-level templates, see our guide to [service report formats for AC, CCTV and solar businesses](/blog/service-report-format-ac-cctv-solar).',
+  ),
+  h3('5. Report Generation'),
+  p(
+    'Job records are then organised into daily, weekly and monthly reports, for example jobs completed today, pending jobs this week or jobs by technician this month. The more consistent the underlying records, the more reliable these summaries are.',
+  ),
+  h3('6. Performance Review'),
+  p(
+    'Managers use the reports to review completed work, pending jobs, workload and operational performance, and then decide what to change: reassign a backlog, follow up a delayed site or investigate a repeat fault.',
+  ),
+  {
+    type: 'table',
+    caption: 'Field service reporting workflow',
+    head: ['Stage', 'Activity', 'Reporting Value'],
+    rows: [
+      ['Job Creation', 'Record service request', 'Job information'],
+      ['Assignment', 'Allocate technician', 'Workload visibility'],
+      ['Execution', 'Update job progress', 'Status visibility'],
+      ['Completion', 'Record completed work', 'Service documentation'],
+      ['Reporting', 'Consolidate job data', 'Operational reports'],
+      ['Review', 'Analyse performance', 'Better decisions'],
+    ],
+  },
+  h2('Essential Features of Field Service Reporting Software'),
+  p(
+    'Features differ by product, so treat this as a checklist to test rather than a promise. Basic reporting lists and counts jobs. Advanced analytics adds trends, comparisons and forecasting, which many small teams do not need at the start.',
+  ),
+  h3('Job Status Reporting'),
+  p('Service job reports show assigned, pending, in-progress and completed jobs, so managers can tell finished work from the backlog.'),
+  h3('Technician Performance Reports'),
+  p(
+    'Technician performance reporting shows job assignments, completed work, pending tasks and workload distribution, and supports technician productivity tracking over time. Do not equate the number of jobs completed with performance. A technician handling complex installations will close fewer jobs than one doing quick inspections, so read the numbers alongside job complexity and quality.',
+  ),
+  h3('Daily Service Reports'),
+  p('Summarise the day’s activity and job updates, replacing the evening round of calls and messages.'),
+  h3('Work Order Reports'),
+  p('Let managers review work orders and their completion information, including what was requested and what was done.'),
+  h3('Job Completion Reports'),
+  p('Hold the service completion record and supporting documents for each job, which is useful when a customer disputes a visit.'),
+  h3('Customer Service Reports'),
+  p('Show a customer’s job history and service updates, where supported, so repeat problems are visible.'),
+  h3('Service Performance Dashboards'),
+  p('A field service dashboard presents jobs, technician activity and pending work in one consolidated view for quick daily review.'),
+  h3('Pending Job Reports'),
+  p('Highlight delayed, pending or unassigned jobs so they are handled before they become complaints.'),
+  h3('Mobile Reporting'),
+  p('Lets technicians submit job updates from a phone, where supported. Mobile field reporting shortens the gap between work happening and the office knowing.'),
+  h3('Customisable Reports and Filters'),
+  p('Allow filtering by date, technician, job status, service category or location, depending on the product. Confirm which filters exist before you buy.'),
+  h2('Important KPIs to Track in Field Service Reporting'),
+  p('Field service KPI tracking works only when each metric has a written definition. These seven are a sensible starting set.'),
+  h3('Job Completion Rate'),
+  p('Job Completion Rate = (Completed Jobs / Total Jobs Assigned) × 100. It shows work progress. It does not show quality or whether jobs were closed on time, so pair it with pending job count.'),
+  h3('First-Time Fix Rate'),
+  p('First-Time Fix Rate = (Jobs Resolved on First Visit / Total Eligible Jobs) × 100. Repeat visits cost time, fuel and customer goodwill, so a falling rate signals diagnosis, parts or skill gaps. Decide which jobs are eligible, for example excluding planned multi-visit installations.'),
+  h3('Average Job Completion Time'),
+  p('Average Job Completion Time = Total Job Completion Time / Number of Completed Jobs. Define the start and end points once, such as job creation to closure or arrival to completion, and use them consistently.'),
+  h3('Pending Job Count'),
+  p('The number of jobs still incomplete in a period. A rising count points to a backlog or a capacity problem.'),
+  h3('Technician Workload'),
+  p('The number of jobs or service hours assigned to each technician. It helps rebalance work before someone is overloaded.'),
+  h3('Response Time'),
+  p('The time between receiving a service request and the first response or action. State which event you measure, such as a call-back or technician assignment, because the choices give different numbers.'),
+  h3('Customer Satisfaction'),
+  p('Feedback or ratings that indicate service quality. Use them only when collected reliably and from enough customers to mean something.'),
+  {
+    type: 'table',
+    caption: 'Field service KPIs and how to use them',
+    head: ['KPI', 'What It Measures', 'Business Use'],
+    rows: [
+      ['Job Completion Rate', 'Completed jobs against assigned jobs', 'Work progress'],
+      ['First-Time Fix Rate', 'Jobs resolved on first visit', 'Service effectiveness'],
+      ['Average Job Completion Time', 'Average time to complete jobs', 'Operational efficiency'],
+      ['Pending Job Count', 'Incomplete jobs', 'Work backlog'],
+      ['Technician Workload', 'Assigned jobs or work hours', 'Resource planning'],
+      ['Response Time', 'Time to first response', 'Service responsiveness'],
+      ['Customer Satisfaction', 'Customer feedback', 'Service quality'],
+    ],
+  },
+  p(
+    'IBM links better first-time fix rates to assigning the right technician with the right data on one platform. [SAP’s field service overview](https://www.sap.com/india/resources/what-is-field-service-management) also lists reporting among the standard components of field service management.',
+  ),
+  h2('Benefits of Field Service Reporting Software'),
+  ul(
+    'Better visibility into service operations, since managers read records instead of chasing updates.',
+    'Easier tracking of completed and pending jobs.',
+    'Improved technician workload management.',
+    'More organised service documentation.',
+    'Less manual report preparation.',
+    'Earlier identification of bottlenecks such as unassigned or delayed jobs.',
+    'Better management decisions based on recorded work.',
+    'Better service history visibility for each customer.',
+    'Easier review of service performance.',
+    'More consistent communication between field teams and managers.',
+  ),
+  p(
+    'These are operational benefits. Results depend on how consistently the team records work, so no revenue growth or productivity gain can be guaranteed.',
+  ),
+  h2('Manual Reporting vs Digital Field Service Reporting Software'),
+  p(
+    'Paper reports are easy to start but hard to search. Excel spreadsheets are flexible but depend on one person keeping them updated. WhatsApp and phone updates are quick but scatter information across chats. Centralised digital reporting keeps job records, status and history together.',
+  ),
+  {
+    type: 'table',
+    caption: 'Manual reporting compared with digital reporting',
+    head: ['Area', 'Manual Reporting', 'Digital Reporting'],
+    rows: [
+      ['Job Updates', 'Calls, messages or paper', 'Centralised digital records'],
+      ['Report Preparation', 'Manual compilation', 'Software-supported reporting'],
+      ['Job Visibility', 'Depends on manual updates', 'Depends on recorded job status'],
+      ['Data Access', 'Often scattered', 'Centralised access'],
+      ['Performance Review', 'Manual analysis', 'Structured reporting'],
+      ['Service History', 'Separate records', 'Searchable records, if supported'],
+    ],
+  },
+  p(
+    'Digital reporting does not guarantee accurate data. If a technician forgets to close a job or enters the wrong status, the report will be wrong too. Accuracy depends on timely and correct updates.',
+  ),
+  h2('Industries That Benefit from Field Service Reporting Software'),
+  h3('HVAC and AC Maintenance Businesses'),
+  p(
+    'HVAC teams track service visits, installation jobs, maintenance work, technician updates and pending service requests, especially in peak summer months. Our [HVAC field service software](/solutions/hvac-field-service-software) page shows how this applies to AC businesses.',
+  ),
+  h3('Solar Installation and Maintenance Companies'),
+  p(
+    'Solar companies in places such as Jaipur and Ahmedabad track installation progress, site visits, maintenance jobs, technician activities and service completion across scattered plants.',
+  ),
+  h3('CCTV Installation and Maintenance Businesses'),
+  p(
+    'CCTV businesses keep installation reports, repair jobs, AMC service visits, pending maintenance tasks and job completion records, so due visits do not slip.',
+  ),
+  h3('Electrical Service Businesses'),
+  p(
+    'Electrical contractors track inspection jobs, repair requests, site visits and work completion updates, with a record of what was checked at each site.',
+  ),
+  h3('Plumbing Service Businesses'),
+  p(
+    'Plumbing businesses follow repair requests, technician visits and work completion, and use repeat service tracking to spot the same leak returning at the same address.',
+  ),
+  h3('Facility Management Companies'),
+  p(
+    'Facility teams handle many maintenance requests at once. Reporting supports field team coordination, job status review and site-wise comparison of service performance.',
+  ),
+  h2('How to Choose the Right Field Service Reporting Software'),
+  p(
+    'Start from your own workflow, then check each product against it. Twelve areas matter: job status tracking, technician reporting, work order reporting, mobile accessibility, daily and monthly reports, custom report filters, dashboard usability, customer and job history, multi-location support, data security and user permissions, ease of implementation, and pricing and scalability.',
+  ),
+  {
+    type: 'table',
+    caption: 'Software evaluation questions',
+    head: ['Evaluation Area', 'Questions to Ask'],
+    rows: [
+      ['Job Reporting', 'Can the software track job status?'],
+      ['Technician Reports', 'Can managers review technician activities?'],
+      ['Mobile Access', 'Can field teams submit updates from mobile devices?'],
+      ['Dashboards', 'Can managers view operational summaries?'],
+      ['Filters', 'Can reports be filtered by date, technician or status?'],
+      ['Customer History', 'Can users review previous service records?'],
+      ['Scalability', 'Can the platform support business growth?'],
+      ['Security', 'Are user roles and data access controlled?'],
+    ],
+  },
+  p(
+    'Test with real jobs from last month rather than choosing by feature count. A shorter feature list that fits your workflow beats a longer one your technicians will not use.',
+  ),
+  h2('Common Mistakes to Avoid in Field Service Reporting'),
+  ul(
+    'Depending entirely on manual updates. Fix: make the system the only place a job status is recorded.',
+    'Not defining job status properly. Fix: write one-line meanings for Assigned, In Progress, On Hold and Completed.',
+    'Incomplete technician reports. Fix: make notes and completion details required before closing a job.',
+    'Delayed job updates. Fix: ask technicians to update status at each stage, not at day end.',
+    'Tracking only completed jobs. Fix: report pending and overdue jobs next to completed ones.',
+    'Ignoring pending and overdue jobs. Fix: review them every morning.',
+    'Measuring performance by job count alone. Fix: add job type, repeat visits and customer feedback.',
+    'Not reviewing reports regularly. Fix: set a fixed weekly review.',
+    'Using inconsistent formats. Fix: use one template per job type.',
+    'Not training technicians. Fix: train on real jobs and keep a one-page guide.',
+  ),
+  h2('How FSMFlow Helps Manage Field Service Operations'),
+  p(
+    'FSMFlow is [field service management software](/) built mainly for AC and HVAC service businesses in India, and relevant to CCTV, solar, construction and other service teams. Based on the FSMFlow website, these capabilities support the reporting workflow described above:',
+  ),
+  ul(
+    'Job tracking: [work order management](/features/work-order-management-software) lets you create jobs, assign technicians and follow status from assigned, en route and in progress to completed.',
+    'Technician coordination: [employee management](/features/employee-management-software) holds technician profiles, skills, schedules and workload.',
+    'Mobile updates: the [field service app](/features/field-service-app) gives technicians their jobs, checklists, photos, parts and customer sign-off on a phone, and the office sees updates without calling.',
+    'Service records: a service report is generated from the job record.',
+    'Reports and dashboards: [reporting software](/features/reporting-software) shows jobs, revenue, technician productivity, workload, pending payments and AMC renewals built from recorded work.',
+  ),
+  p(
+    'The website does not describe automated report scheduling, custom dashboards, AI-generated reports, predictive insights or automatic productivity scoring, so none are claimed here. The KPIs in this article are general measures, not a list of built-in FSMFlow reports. Ask in a demo which ones you can produce from your own jobs.',
+  ),
+  callout(
+    'Want better visibility into your field service jobs and technician activities? Explore [FSMFlow](https://fsmflow.in/) to see how field service management software can help organise your service operations.',
+  ),
+  h2('Frequently Asked Questions About Field Service Reporting Software'),
+  ...FSR_FAQS.flatMap((f) => [h3(f.q), p(f.a)]),
+  h2('Conclusion'),
+  p(
+    'Field service reporting matters because work done away from the office is invisible until it is recorded. Tracking jobs by status, reviewing technician activity with context, and watching a few well-defined KPIs give managers facts to act on. Field Service Reporting Software supports this by building reports from job records, though the quality of any report still depends on timely, accurate updates from the field.',
+  ),
+  p(
+    'Start small: define your job statuses, choose three KPIs and review them weekly. If you want to see how this works for your team, explore [FSMFlow](https://fsmflow.in/) and book a demo with your own sample jobs.',
+  ),
+]
