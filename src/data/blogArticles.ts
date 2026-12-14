@@ -8290,3 +8290,297 @@ export const FSMC_ARTICLE: BlogBlock[] = [
     'Start with the one challenge that costs you the most, fix the process around it and then test software against it. When you are ready, explore [FSMFlow](https://fsmflow.in/) and see how it can help organise your service operations.',
   ),
 ]
+
+/* -------------------------------------------------------------------------- */
+/* HVAC AMC pricing guide                                                      */
+/* All rupee figures in this article are hypothetical illustrations, not market */
+/* rates or verified industry averages.                                         */
+/* -------------------------------------------------------------------------- */
+
+export const HVAC_AMC_PRICING_FAQS: { q: string; a: string }[] = [
+  {
+    q: 'What is HVAC AMC pricing?',
+    a: 'HVAC AMC pricing is how a service company decides what to charge for a year of planned maintenance on a customer’s air-conditioning equipment. A sound price covers labour, parts, travel, consumables, overhead, risk and profit, and matches a written scope of work.',
+  },
+  {
+    q: 'How do you calculate HVAC AMC costs?',
+    a: 'Estimate each cost for the contract year, add them up and then add a profit margin: HVAC AMC Price = Labour Cost + Spare Parts Allowance + Travel Cost + Consumables + Overhead + Risk Provision + Profit Margin. Labour is visits × technicians × hours × hourly cost.',
+  },
+  {
+    q: 'What factors affect AC AMC pricing in India?',
+    a: 'Unit count and type, capacity and condition, visits per year, technician labour cost, parts and consumables, travel, site access, breakdown support terms, contract length and your overhead. Building type and response-time expectations also change the cost of delivery.',
+  },
+  {
+    q: 'What is included in an HVAC annual maintenance contract?',
+    a: 'Usually scheduled preventive visits, cleaning and inspection of units, basic performance checks and a service report. Breakdown support, parts and consumables are included only if the contract says so. Coverage varies by contract, so list inclusions and exclusions in plain words.',
+  },
+  {
+    q: 'What is the difference between comprehensive and non-comprehensive AMC?',
+    a: 'In general, a comprehensive AMC covers labour and replacement parts within agreed limits, while a non-comprehensive AMC covers labour and visits and bills parts separately. The terms are not standardised, so the contract must state exactly what is covered and excluded.',
+  },
+  {
+    q: 'How many maintenance visits should an HVAC AMC include?',
+    a: 'There is no fixed number. Many contracts use two to four preventive visits a year, and heavy-use sites such as clinics, restaurants or server rooms may need more. Decide from equipment type, running hours, dust and usage, and the manufacturer’s guidance, then state it in the contract.',
+  },
+  {
+    q: 'Should spare parts be included in HVAC AMC pricing?',
+    a: 'Only if you can estimate parts consumption with some confidence. For newer units with service history, a capped parts allowance can work. For old or unknown units, quote labour only or exclude high-value parts such as compressors and PCBs.',
+  },
+  {
+    q: 'How can HVAC companies calculate AMC profit margins?',
+    a: 'Add all direct and overhead costs, then divide by (1 − target margin). For example, ₹21,120 of cost at a 20% margin gives ₹26,400 (a hypothetical illustration). Later, compare actual hours, parts and travel with your estimate.',
+  },
+  {
+    q: 'How do I prepare an HVAC AMC quotation?',
+    a: 'Inspect the equipment, list every unit, state visit frequency and scope, name inclusions and exclusions, set the parts and emergency support policy, show the period and a pricing breakdown, and add payment and renewal terms.',
+  },
+  {
+    q: 'How can HVAC service businesses manage annual maintenance contracts efficiently?',
+    a: 'Keep one record per contract with units, visit schedule, dates and value; turn each visit into a job for a named technician; log time and parts; and review renewals and profitability. Software such as FSMFlow can hold these records, but the pricing decision stays with you.',
+  },
+]
+
+export const HVAC_AMC_PRICING_ARTICLE: BlogBlock[] = [
+  p(
+    'HVAC AMC pricing is the process of working out how much to charge a customer for a year of planned maintenance on their air-conditioning equipment, so the fee covers labour, parts, travel and overhead and still leaves a profit. A service company in Pune that quotes ₹20,000 for ten split ACs without counting technician hours, travel and likely parts may win the contract and lose money on it all year.',
+  ),
+  p(
+    'Underprice and every visit and callout eats your margin. Overprice and a leaner competitor takes the customer. This guide shows a transparent way to estimate the annual maintenance contract cost for AC and HVAC equipment in India: the cost factors, a step-by-step formula with a worked table, pricing models, a quotation structure and the mistakes that quietly destroy AMC profitability.',
+  ),
+  callout(
+    'All rupee amounts and labour rates in this article are hypothetical illustrations of the method. They are not official market rates, verified industry averages or a standard price for AMC in India. Use your own costs.',
+  ),
+  h2('What Is an HVAC Annual Maintenance Contract?'),
+  p(
+    'An HVAC AMC (annual maintenance contract) is a written agreement under which a service company maintains a customer’s heating, ventilation and air-conditioning equipment for a fixed period, usually twelve months, for an agreed fee. The customer gets planned upkeep and a known contact; the service company gets repeat revenue. Scope is set by each contract, but common inclusions are:',
+  ),
+  ul(
+    'scheduled preventive maintenance visits',
+    'cleaning of filters, coils and drain lines',
+    'inspection of electrical connections, gas pressure and thermostat settings',
+    'a service report or job card after each visit',
+    'breakdown support, on terms the contract defines',
+  ),
+  p(
+    'Preventive maintenance is planned work on a schedule to keep equipment efficient and catch faults early. Breakdown maintenance is unplanned work after a failure. Preventive visits are predictable and easy to price; breakdown calls are uncertain and carry most of the pricing risk. Our guide to [preventive maintenance](/blog/preventive-maintenance-guide-sri-lanka) covers the planned side.',
+  ),
+  p(
+    'A residential AMC usually covers a few split ACs with simple access. A commercial contract may cover dozens of split, cassette, VRF or packaged units across floors, with access windows, safety rules and stricter response expectations. That extra planning and technician time is why commercial HVAC AMC cost is rarely a simple multiple of a home contract.',
+  ),
+  h2('Why Is Accurate HVAC AMC Pricing Important?'),
+  ul(
+    'Profitability: if the fee does not cover real costs, the contract grows revenue but shrinks profit.',
+    'No surprise expenses: a defined parts allowance and visit limit stop one bad compressor or repeated callouts from consuming the margin.',
+    'Technician utilisation: realistic hours per visit let you schedule without overload or idle days.',
+    'Customer trust: clear inclusions and exclusions prevent disputes about what was “supposed to be covered”.',
+    'Renewals: customers renew when service was reliable and the price can be explained.',
+  ),
+  p(
+    'Underpricing creates a hidden loss: the business compensates by rushing visits or avoiding the customer’s calls. Overpricing without a visible reason loses bids. The aim of good HVAC AMC pricing is a fee you can explain line by line.',
+  ),
+  h2('What Factors Affect HVAC AMC Pricing in India?'),
+  p('No two contracts cost the same to deliver. These ten factors explain most of the difference between one AC AMC pricing quote and another.'),
+  h3('1. Number and type of HVAC units'),
+  p(
+    'More units mean more cleaning and inspection time, but type matters even more: a split AC takes far less technician time than a cassette unit, a VRF system or a chiller. Price by unit type, not by a single “AC” count.',
+  ),
+  h3('2. Equipment capacity and condition'),
+  p(
+    'A 2-ton unit and a 5-ton packaged unit differ in cleaning effort, gas volume and parts cost. A well-kept five-year-old unit with history needs less than a neglected one with blocked coils, which is why you should inspect before quoting.',
+  ),
+  h3('3. Number of scheduled maintenance visits'),
+  p(
+    'Every extra visit adds labour, travel and administration. Two visits a year and four visits a year are different products and need different prices.',
+  ),
+  h3('4. Technician labour costs'),
+  p(
+    'Labour is usually the largest direct cost. Calculate HVAC labour cost from hours per visit × technicians × a fully loaded hourly cost that includes salary, statutory contributions, tools and supervision, not only the wage. Technicians for VRF or chillers cost more than those for basic split ACs.',
+  ),
+  h3('5. Spare parts and consumables'),
+  p(
+    'Consumables such as coil cleaner, drain cleaner and tape are used on every visit. Parts such as capacitors, contactors and sensors are used unpredictably. If the contract covers parts, base the annual allowance on equipment age and your own repair history. Our guide to [HVAC spare parts inventory management](/blog/hvac-spare-parts-inventory-management) shows how to track actual use.',
+  ),
+  h3('6. Travel and transportation expenses'),
+  p(
+    'Fuel, vehicle cost and travel time are real costs. A site 30 km away costs more per visit than one in the same locality, and travel time reduces the jobs a technician can finish in a day.',
+  ),
+  h3('7. Location and accessibility'),
+  p(
+    'Rooftop units needing ladders or permits, basement plant rooms, high-rises with restricted lift timings and after-hours-only access all lengthen visits.',
+  ),
+  h3('8. Emergency breakdown support'),
+  p(
+    'Unlimited callouts, same-day response and 24×7 support are valuable to customers and expensive to provide. Define the number of callouts, response time and after-hours terms, and price them explicitly.',
+  ),
+  h3('9. Contract duration'),
+  p(
+    'A one-year term is the baseline. Multi-year contracts can offer a lower annual rate for committed revenue but lock in your costs, so include a price review clause because wages and parts prices change.',
+  ),
+  h3('10. Overhead and administrative expenses'),
+  p(
+    'Rent, management time, software, insurance, vehicles and billing effort are paid from contract revenue. Overhead is easy to forget because no technician is physically doing it, yet it is part of the true cost of every contract.',
+  ),
+  h2('How to Calculate HVAC AMC Pricing Step by Step'),
+  p('Build the price from costs instead of guessing what competitors might charge:'),
+  callout(
+    'HVAC AMC Price = Labour Cost + Spare Parts Allowance + Travel Cost + Consumables + Overhead + Risk Provision + Profit Margin',
+  ),
+  ul(
+    'Labour cost: technician hours for all scheduled visits × number of technicians × loaded hourly cost.',
+    'Spare parts allowance: expected replacement-part spend for the year if parts are covered; zero if billed separately.',
+    'Travel cost: fuel, vehicle cost and transport per visit × number of visits.',
+    'Consumables: cleaning chemicals and small materials used per visit.',
+    'Overhead: your share of rent, administration, software and management time, often a percentage of direct cost.',
+    'Risk provision: a buffer for extra callouts or older equipment, often a percentage of direct cost.',
+    'Profit margin: what remains for the business after all costs.',
+  ),
+  p(
+    'Worked example: a small office has 10 AC units. After inspection you plan 4 preventive visits a year, each needing 2 technicians for 4 hours. Every figure below is a hypothetical illustration of the method.',
+  ),
+  {
+    type: 'table',
+    caption: 'Hypothetical HVAC AMC price calculation for 10 AC units (illustrative figures only)',
+    head: ['Cost component', 'How it is calculated', 'Amount (₹, hypothetical)'],
+    rows: [
+      ['Labour', '4 visits × 2 technicians × 4 hours = 32 hours × ₹250 illustrative hourly cost', '8,000'],
+      ['Spare parts allowance', 'Annual allowance for minor parts such as capacitors and sensors', '6,000'],
+      ['Travel', '4 visits × ₹400 estimated travel per visit', '1,600'],
+      ['Consumables', 'Cleaning chemicals, tape and small materials', '2,000'],
+      ['Direct cost subtotal', 'Labour + parts + travel + consumables', '17,600'],
+      ['Overhead', '15% of direct cost', '2,640'],
+      ['Risk provision', '5% of direct cost', '880'],
+      ['Total cost to serve', 'Direct cost + overhead + risk provision', '21,120'],
+      ['Price at 20% margin', '₹21,120 ÷ (1 − 0.20)', '26,400'],
+      ['Profit margin included', '₹26,400 − ₹21,120', '5,280'],
+    ],
+  },
+  p(
+    'In this illustration the annual fee before tax is ₹26,400, or ₹2,640 per unit. GST is added as applicable, so confirm the rate and treatment with your accountant. Note that a 20% margin on price is not a 20% markup on cost: a 20% markup on ₹21,120 gives ₹25,344, a margin of about 17%. Decide which one you mean before you quote.',
+  ),
+  p(
+    'Now suppose the same contract is quoted at ₹18,000 to win the bid. Against ₹21,120 of cost, that is a ₹3,120 loss before any unexpected callout. Running this calculation first shows the floor below which you should not go.',
+  ),
+  h2('HVAC AMC Pricing Models'),
+  p('The cost calculation is the same whatever the model; the model decides how you present and charge for it.'),
+  h3('Per unit pricing'),
+  p(
+    'A fixed fee per AC unit per year, often varying by type or tonnage. It is easy to understand and scales as units are added, but hides differences in access, condition and visits. Suits homes, small offices and shops with similar units.',
+  ),
+  h3('Flat annual contract pricing'),
+  p(
+    'One fee for the whole site. It simplifies invoicing and suits customers wanting one budget line, but invites scope creep, so list the units in the contract. Suits mid-size offices with stable equipment.',
+  ),
+  h3('Per visit pricing'),
+  p(
+    'The customer pays for each visit. It lowers commitment and ensures payment for every visit, but revenue is less predictable and retention weaker. Suits customers unsure about committing.',
+  ),
+  h3('Comprehensive AMC pricing'),
+  p(
+    'The fee covers labour and replacement parts within agreed terms. The customer gets cost certainty, but you carry parts risk, so allowances and exclusions must be calculated carefully. Suits newer equipment and customers who value a predictable annual cost.',
+  ),
+  h3('Non-comprehensive AMC pricing'),
+  p(
+    'The fee covers labour and scheduled visits; parts are billed separately. It is cheaper to quote and carries less risk for you, but customers may dislike unpredictable parts bills. Suits price-sensitive customers and older equipment.',
+  ),
+  h2('Comprehensive vs Non-Comprehensive HVAC AMC Pricing'),
+  p(
+    'The table shows how these types are generally understood. Coverage varies by contract and there is no universal definition, so whatever you agree must be written into the agreement.',
+  ),
+  {
+    type: 'table',
+    caption: 'Comprehensive vs non-comprehensive HVAC AMC: general comparison',
+    head: ['Area', 'Comprehensive AMC', 'Non-comprehensive AMC'],
+    rows: [
+      ['Labour coverage', 'Usually included for visits and covered repairs', 'Included for scheduled visits; repair labour varies by contract'],
+      ['Spare parts coverage', 'Replacement parts within stated limits and exclusions', 'Parts billed separately, usually after customer approval'],
+      ['Consumables', 'Often included, as defined', 'Basic cleaning materials may be included; others charged'],
+      ['Breakdown support', 'Often included, sometimes with a callout limit', 'May be included, limited or charged per call'],
+      ['Preventive maintenance', 'Scheduled visits included', 'Scheduled visits included'],
+      ['Pricing considerations', 'Higher fee; you carry parts and breakdown risk', 'Lower fee; risk shared with the customer'],
+      ['Suitable customers', 'Those wanting predictable cost, with newer equipment', 'Price-sensitive customers or older equipment'],
+    ],
+  },
+  p(
+    'Whichever you sell, list exclusions explicitly: typically compressors, PCBs, damage from power surges or misuse, units not on the list and civil or electrical work outside the AC system. For contract record-keeping, see [service contract management software](/blog/service-contract-management-software).',
+  ),
+  h2('How to Prepare an HVAC AMC Quotation'),
+  p(
+    'A clear HVAC AMC quotation protects both sides by stating what you will do, what you will not do and what the customer pays. Use this structure:',
+  ),
+  {
+    type: 'table',
+    caption: 'Practical HVAC AMC quotation structure',
+    head: ['Quotation section', 'What to write', 'Example (hypothetical)'],
+    rows: [
+      ['Customer and site', 'Name, contact, address, access notes', 'ABC Consultants, 3rd floor, weekday access'],
+      ['Equipment and units', 'Type, make, capacity, location, condition, count', '10 split ACs, 1.5 and 2 ton, good condition'],
+      ['Visit frequency', 'Number and timing of preventive visits', '4 visits a year, one per quarter'],
+      ['Scope and inclusions', 'Checklist per visit; what the fee covers', 'Filter and coil cleaning, drain, electrical and gas check'],
+      ['Exclusions', 'What the fee does not cover', 'Compressor, PCB, surge damage, unlisted units'],
+      ['Spare parts policy', 'Cap, approval process, price list', 'Minor parts up to allowance; others quoted for approval'],
+      ['Emergency support', 'Number of calls, response time', '2 breakdown calls, response within 24 working hours'],
+      ['Duration and pricing', 'Contract period, fee breakdown, taxes', '12 months, ₹26,400 + GST as applicable'],
+      ['Payment and renewal', 'Instalments, notice period, price review', 'Half at signing; renewal quoted 60 days before expiry'],
+    ],
+  },
+  p(
+    '[Quotation software](/features/quotation-software) keeps line items, approvals and invoices consistent, which helps when you must show a customer how a figure was built.',
+  ),
+  h2('Common HVAC AMC Pricing Mistakes'),
+  ul(
+    'Quoting without inspecting the equipment: you cannot price condition, access or age from a unit count alone.',
+    'Ignoring technician travel expenses: fuel and travel time add up across visits and sites.',
+    'Underestimating spare parts consumption: older units fail more often than the newer site your allowance was copied from.',
+    'Not defining service visit limits: without stated numbers, customers reasonably expect “whenever needed”.',
+    'Offering unlimited breakdown support without cost analysis: it turns a predictable contract into open-ended risk.',
+    'Ignoring overhead: the contract pays for the office, vehicles and management, not only technician wages.',
+    'Not calculating profit margins: a price that merely “covers costs” leaves nothing for a bad year.',
+    'Failing to specify exclusions: vague wording leads to disputes and unpaid work.',
+    'Not reviewing pricing at renewal: wages, parts and fuel change, so repeating last year’s price cuts your margin.',
+  ),
+  h2('How to Make HVAC AMC Contracts More Profitable'),
+  ul(
+    'Standardise maintenance packages: offer two or three defined packages priced from the same formula.',
+    'Track technician time and service costs per contract so next year’s estimate uses evidence.',
+    'Maintain equipment and service history: past faults let you price parts risk accurately.',
+    'Plan preventive visits efficiently by grouping sites by area, as covered in [HVAC technician management and AMC renewals](/blog/hvac-technician-management-amc-renewals).',
+    'Monitor spare parts consumption against the allowance each quarter.',
+    'Review contract profitability after each cycle and reprice contracts that cost more than they earn.',
+    'Track pending renewals: a renewal quoted late is often a renewal lost.',
+    'Use service management software to organise AMC operations in one place instead of separate sheets.',
+  ),
+  h2('How FSMFlow Helps HVAC Service Businesses Manage AMC Operations'),
+  p(
+    'FSMFlow is [field service management software](/) built first for AC and HVAC service businesses in India. It does not calculate AMC prices; the formula and margin decisions stay with you. What it helps with is the operational side that makes your estimates reliable. Based on the live FSMFlow website:',
+  ),
+  ul(
+    'Maintenance jobs and visits: [work order management](/features/work-order-management-software) creates jobs, assigns technicians and tracks status to completion, so scheduled AMC visits run like any other job.',
+    'Customer and equipment records: [asset management](/features/asset-management-software) keeps units, warranty and AMC status and service history together.',
+    'Contract tracking: [warranty and AMC management](/features/warranty-management-software) covers AMC contracts, scheduled visits and renewals. Confirm in a demo how reminders work for your set-up.',
+    'Quotations: you can build quotations with parts and labour lines, send them for approval and convert approved ones into jobs and invoices. The AMC amount itself is calculated by you.',
+    'Technician work: the technician app shows jobs, checklists and parts on a phone, and updates return to the office.',
+    'Performance visibility: [reporting software](/features/reporting-software) shows jobs, technician productivity, pending payments and AMC renewals.',
+  ),
+  p(
+    'Recorded visits, parts and hours are the data you need to test whether last year’s pricing was right. The website does not describe automatic price calculation, GPS tracking, route optimisation or predictive maintenance, so none are claimed here. To see it on your own contracts, [request a demo](/demo), read about [HVAC field service software](/solutions/hvac-field-service-software), or compare options in [how to choose AC service management software](/blog/how-to-choose-ac-service-management-software). Consistent visit records also help; see our [service report format guide](/blog/service-report-format-ac-cctv-solar).',
+  ),
+  h2('How to Choose the Right HVAC AMC Pricing Strategy'),
+  ul(
+    'Customer type: homes and small shops respond to simple per-unit prices; offices and facilities often prefer a flat fee with a defined unit list.',
+    'Number of units: large counts justify flat or tiered pricing; very small counts may suit per-visit pricing.',
+    'Equipment condition: older or unknown equipment points to non-comprehensive pricing or a tightly capped parts allowance.',
+    'Service frequency: heavy-use sites need more visits, and the price must show it.',
+    'Spare parts coverage: offer comprehensive only where history lets you estimate parts cost.',
+    'Emergency support: price response time and callout limits as separate items.',
+    'Expected profitability: set a minimum margin and restructure the scope for contracts that cannot meet it.',
+  ),
+  h2('Frequently Asked Questions About HVAC AMC Pricing'),
+  ...HVAC_AMC_PRICING_FAQS.flatMap((f) => [h3(f.q), p(f.a)]),
+  h2('Conclusion'),
+  p(
+    'Accurate HVAC AMC pricing comes from knowing what a contract really costs to deliver: labour, spare parts allowance, travel, consumables, overhead and a risk provision, plus a profit margin you choose deliberately. Clear coverage, written exclusions and defined visit and callout limits protect that margin, and reviewing actual hours and parts against your estimate keeps next year’s price honest.',
+  ),
+  p(
+    'Organised service records make that review possible. To keep contracts, visits, technicians and renewals in one place, explore [FSMFlow](https://fsmflow.in/) or [book a demo](/demo).',
+  ),
+]

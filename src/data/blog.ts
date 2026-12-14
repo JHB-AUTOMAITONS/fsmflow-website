@@ -1,5 +1,5 @@
-import { AirVent, ClipboardCheck, BarChart3, FileText, Briefcase, Cctv, ClipboardList, Compass, FileSignature, HardHat, Navigation, Package, ReceiptText, Route, Smartphone, SunMedium, Users, Wrench, TriangleAlert, type LucideIcon } from 'lucide-react'
-import { CCTV_ARTICLE, CONSTRUCTION_ARTICLE, HVAC_ARTICLE, SERVICE_BUSINESS_ARTICLE, SOLAR_ARTICLE, CMMS_ARTICLE, MOBILE_FSM_ARTICLE, SERVICE_CONTRACT_ARTICLE, SERVICE_REPORT_FORMAT_ARTICLE, SERVICE_REQUEST_MANAGEMENT_ARTICLE, AC_SERVICE_SOFTWARE_ARTICLE, TECHNICIAN_SCHEDULING_ARTICLE, SOLAR_SOFTWARE_BUYERS_ARTICLE, CCTV_PROJECT_MANAGEMENT_ARTICLE, INDUSTRIAL_MAINTENANCE_ARTICLE, WEB_MAINTENANCE_NIGERIA_ARTICLE, DISPATCH_SOFTWARE_ARTICLE, PREVENTIVE_MAINTENANCE_ARTICLE, WHAT_IS_FSM_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_FAQS, FIELD_WORKFORCE_ARTICLE, FIELD_WORKFORCE_FAQS, CONTRACT_MANAGEMENT_ARTICLE, CONTRACT_MANAGEMENT_FAQS, SOLAR_FSM_ARTICLE, SOLAR_FSM_FAQS, FSA_ARTICLE, FSA_FAQS, JOB_CARD_ARTICLE, JOB_CARD_FAQS, WORK_ORDER_ARTICLE, WORK_ORDER_FAQS, CSRM_ARTICLE, CSRM_FAQS, AC_SRI_LANKA_ARTICLE, AC_SRI_LANKA_FAQS, FM_SINGAPORE_ARTICLE, FM_SINGAPORE_FAQS, HVAC_INVENTORY_ARTICLE, HVAC_INVENTORY_FAQS, SOLAR_ASM_ARTICLE, SOLAR_ASM_FAQS, CMMS_INDIA_ARTICLE, CMMS_INDIA_FAQS, FSR_ARTICLE, FSR_FAQS, FSMC_ARTICLE, FSMC_FAQS } from './blogArticles'
+import { AirVent, ClipboardCheck, BarChart3, FileText, Briefcase, Cctv, ClipboardList, Compass, FileSignature, HardHat, Navigation, Package, ReceiptText, Route, Smartphone, SunMedium, Users, Wrench, TriangleAlert, Calculator, type LucideIcon } from 'lucide-react'
+import { CCTV_ARTICLE, CONSTRUCTION_ARTICLE, HVAC_ARTICLE, SERVICE_BUSINESS_ARTICLE, SOLAR_ARTICLE, CMMS_ARTICLE, MOBILE_FSM_ARTICLE, SERVICE_CONTRACT_ARTICLE, SERVICE_REPORT_FORMAT_ARTICLE, SERVICE_REQUEST_MANAGEMENT_ARTICLE, AC_SERVICE_SOFTWARE_ARTICLE, TECHNICIAN_SCHEDULING_ARTICLE, SOLAR_SOFTWARE_BUYERS_ARTICLE, CCTV_PROJECT_MANAGEMENT_ARTICLE, INDUSTRIAL_MAINTENANCE_ARTICLE, WEB_MAINTENANCE_NIGERIA_ARTICLE, DISPATCH_SOFTWARE_ARTICLE, PREVENTIVE_MAINTENANCE_ARTICLE, WHAT_IS_FSM_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_FAQS, FIELD_WORKFORCE_ARTICLE, FIELD_WORKFORCE_FAQS, CONTRACT_MANAGEMENT_ARTICLE, CONTRACT_MANAGEMENT_FAQS, SOLAR_FSM_ARTICLE, SOLAR_FSM_FAQS, FSA_ARTICLE, FSA_FAQS, JOB_CARD_ARTICLE, JOB_CARD_FAQS, WORK_ORDER_ARTICLE, WORK_ORDER_FAQS, CSRM_ARTICLE, CSRM_FAQS, AC_SRI_LANKA_ARTICLE, AC_SRI_LANKA_FAQS, FM_SINGAPORE_ARTICLE, FM_SINGAPORE_FAQS, HVAC_INVENTORY_ARTICLE, HVAC_INVENTORY_FAQS, SOLAR_ASM_ARTICLE, SOLAR_ASM_FAQS, CMMS_INDIA_ARTICLE, CMMS_INDIA_FAQS, FSR_ARTICLE, FSR_FAQS, FSMC_ARTICLE, FSMC_FAQS, HVAC_AMC_PRICING_ARTICLE, HVAC_AMC_PRICING_FAQS } from './blogArticles'
 
 /**
  * Blog content model.
@@ -826,6 +826,31 @@ export const BLOG_POSTS: BlogPost[] = [
     supports: '/solutions/service-business-management-software',
     body: FSMC_ARTICLE,
     faqs: FSMC_FAQS,
+  },
+  {
+    slug: 'hvac-amc-pricing-guide',
+    title: 'HVAC AMC Pricing: How to Calculate Annual Maintenance Contract Costs',
+    seoTitle: 'HVAC AMC Pricing: How to Calculate Contract Costs | FSMFlow',
+    seoDescription:
+      'Learn how HVAC AMC pricing works in India. Calculate labour, spare parts, service visits and overhead costs to create profitable maintenance contracts.',
+    excerpt:
+      'How to price an HVAC annual maintenance contract in India: the cost factors, a step-by-step formula with a worked example, pricing models, a quotation structure and common mistakes.',
+    category: 'HVAC',
+    readMinutes: 14,
+    status: 'published',
+    icon: Calculator,
+    accent: 'aqua',
+    image: {
+      src: '/blog-images/hvac-amc-pricing-guide.webp',
+      alt: 'HVAC AMC pricing and annual air conditioning maintenance cost calculation',
+    },
+    publishedAt: '2026-12-14',
+    author: 'FSMFlow Team',
+    primaryKeyword: 'HVAC AMC Pricing',
+    secondaryKeywords: ['HVAC AMC cost', 'AC AMC pricing', 'Annual maintenance contract cost for AC', 'Commercial HVAC AMC cost', 'HVAC AMC quotation', 'HVAC labour cost', 'AMC profit margin'],
+    supports: '/solutions/hvac-field-service-software',
+    body: HVAC_AMC_PRICING_ARTICLE,
+    faqs: HVAC_AMC_PRICING_FAQS,
   },
   {
     slug: 'run-amc-renewals-without-spreadsheets',
