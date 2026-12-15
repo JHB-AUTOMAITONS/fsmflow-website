@@ -1,5 +1,5 @@
 import { AirVent, ClipboardCheck, BarChart3, FileText, Briefcase, Cctv, ClipboardList, Compass, FileSignature, HardHat, Navigation, Package, ReceiptText, Route, Smartphone, SunMedium, Users, Wrench, TriangleAlert, Calculator, type LucideIcon } from 'lucide-react'
-import { CCTV_ARTICLE, CONSTRUCTION_ARTICLE, HVAC_ARTICLE, SERVICE_BUSINESS_ARTICLE, SOLAR_ARTICLE, CMMS_ARTICLE, MOBILE_FSM_ARTICLE, SERVICE_CONTRACT_ARTICLE, SERVICE_REPORT_FORMAT_ARTICLE, SERVICE_REQUEST_MANAGEMENT_ARTICLE, AC_SERVICE_SOFTWARE_ARTICLE, TECHNICIAN_SCHEDULING_ARTICLE, SOLAR_SOFTWARE_BUYERS_ARTICLE, CCTV_PROJECT_MANAGEMENT_ARTICLE, INDUSTRIAL_MAINTENANCE_ARTICLE, WEB_MAINTENANCE_NIGERIA_ARTICLE, DISPATCH_SOFTWARE_ARTICLE, PREVENTIVE_MAINTENANCE_ARTICLE, WHAT_IS_FSM_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_FAQS, FIELD_WORKFORCE_ARTICLE, FIELD_WORKFORCE_FAQS, CONTRACT_MANAGEMENT_ARTICLE, CONTRACT_MANAGEMENT_FAQS, SOLAR_FSM_ARTICLE, SOLAR_FSM_FAQS, FSA_ARTICLE, FSA_FAQS, JOB_CARD_ARTICLE, JOB_CARD_FAQS, WORK_ORDER_ARTICLE, WORK_ORDER_FAQS, CSRM_ARTICLE, CSRM_FAQS, AC_SRI_LANKA_ARTICLE, AC_SRI_LANKA_FAQS, FM_SINGAPORE_ARTICLE, FM_SINGAPORE_FAQS, HVAC_INVENTORY_ARTICLE, HVAC_INVENTORY_FAQS, SOLAR_ASM_ARTICLE, SOLAR_ASM_FAQS, CMMS_INDIA_ARTICLE, CMMS_INDIA_FAQS, FSR_ARTICLE, FSR_FAQS, FSMC_ARTICLE, FSMC_FAQS, HVAC_AMC_PRICING_ARTICLE, HVAC_AMC_PRICING_FAQS } from './blogArticles'
+import { CCTV_ARTICLE, CONSTRUCTION_ARTICLE, HVAC_ARTICLE, SERVICE_BUSINESS_ARTICLE, SOLAR_ARTICLE, CMMS_ARTICLE, MOBILE_FSM_ARTICLE, SERVICE_CONTRACT_ARTICLE, SERVICE_REPORT_FORMAT_ARTICLE, SERVICE_REQUEST_MANAGEMENT_ARTICLE, AC_SERVICE_SOFTWARE_ARTICLE, TECHNICIAN_SCHEDULING_ARTICLE, SOLAR_SOFTWARE_BUYERS_ARTICLE, CCTV_PROJECT_MANAGEMENT_ARTICLE, INDUSTRIAL_MAINTENANCE_ARTICLE, WEB_MAINTENANCE_NIGERIA_ARTICLE, DISPATCH_SOFTWARE_ARTICLE, PREVENTIVE_MAINTENANCE_ARTICLE, WHAT_IS_FSM_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_FAQS, FIELD_WORKFORCE_ARTICLE, FIELD_WORKFORCE_FAQS, CONTRACT_MANAGEMENT_ARTICLE, CONTRACT_MANAGEMENT_FAQS, SOLAR_FSM_ARTICLE, SOLAR_FSM_FAQS, FSA_ARTICLE, FSA_FAQS, JOB_CARD_ARTICLE, JOB_CARD_FAQS, WORK_ORDER_ARTICLE, WORK_ORDER_FAQS, CSRM_ARTICLE, CSRM_FAQS, AC_SRI_LANKA_ARTICLE, AC_SRI_LANKA_FAQS, FM_SINGAPORE_ARTICLE, FM_SINGAPORE_FAQS, HVAC_INVENTORY_ARTICLE, HVAC_INVENTORY_FAQS, SOLAR_ASM_ARTICLE, SOLAR_ASM_FAQS, CMMS_INDIA_ARTICLE, CMMS_INDIA_FAQS, FSR_ARTICLE, FSR_FAQS, FSMC_ARTICLE, FSMC_FAQS, HVAC_AMC_PRICING_ARTICLE, HVAC_AMC_PRICING_FAQS, AC_SERVICE_CHECKLIST_ARTICLE, AC_SERVICE_CHECKLIST_FAQS } from './blogArticles'
 
 /**
  * Blog content model.
@@ -851,6 +851,31 @@ export const BLOG_POSTS: BlogPost[] = [
     supports: '/solutions/hvac-field-service-software',
     body: HVAC_AMC_PRICING_ARTICLE,
     faqs: HVAC_AMC_PRICING_FAQS,
+  },
+  {
+    slug: 'ac-service-checklist',
+    title: 'AC Service Checklist: A Complete Guide for Residential and Commercial Maintenance',
+    seoTitle: 'AC Service Checklist: Residential & Commercial Guide',
+    seoDescription:
+      'Use this AC service checklist to inspect, clean and maintain residential and commercial air conditioners with practical steps for every service visit.',
+    excerpt:
+      'A practical AC service checklist for technicians and property managers: what to inspect, clean, test and record on every residential and commercial air-conditioner service visit.',
+    category: 'HVAC',
+    readMinutes: 14,
+    status: 'published',
+    icon: ClipboardCheck,
+    accent: 'aqua',
+    image: {
+      src: '/blog-images/ac-service-checklist-guide.webp',
+      alt: 'AC service checklist for residential and commercial air conditioner maintenance',
+    },
+    publishedAt: '2026-12-15',
+    author: 'FSMFlow Team',
+    primaryKeyword: 'AC Service Checklist',
+    secondaryKeywords: ['AC maintenance checklist', 'air conditioner maintenance checklist', 'split AC service checklist', 'window AC service checklist', 'commercial AC maintenance checklist', 'HVAC maintenance checklist', 'AC preventive maintenance checklist', 'AC servicing steps', 'AC technician checklist', 'AC service report'],
+    supports: '/solutions/hvac-field-service-software',
+    body: AC_SERVICE_CHECKLIST_ARTICLE,
+    faqs: AC_SERVICE_CHECKLIST_FAQS,
   },
   {
     slug: 'run-amc-renewals-without-spreadsheets',
