@@ -8988,3 +8988,374 @@ export const AC_SERVICE_CHECKLIST_ARTICLE: BlogBlock[] = [
     'Documentation turns each visit into history, and a maintenance schedule built from that history keeps units reliable. To organise customers, jobs, technicians and service history around your checklist, explore [FSMFlow](https://fsmflow.in/) or [book a demo](/demo).',
   ),
 ]
+
+/* -------------------------------------------------------------------------- */
+/* HVAC First-Time Fix Rate                                                    */
+/* -------------------------------------------------------------------------- */
+
+export const HVAC_FTFR_FAQS: { q: string; a: string }[] = [
+  {
+    q: 'What is HVAC first time fix rate?',
+    a: 'HVAC first time fix rate is the percentage of eligible service jobs fully resolved on the first visit, with no avoidable return visit. It shows how often a technician arrives prepared, diagnoses correctly and completes the repair in one trip.',
+  },
+  {
+    q: 'How do you calculate first-time fix rate?',
+    a: 'First-Time Fix Rate (%) = (Eligible Service Jobs Resolved on the First Visit ÷ Total Eligible Service Jobs) × 100. If 75 of 100 eligible jobs are resolved on the first visit, the rate is 75%. Define "eligible" and "resolved" in writing first.',
+  },
+  {
+    q: 'What is a good first-time fix rate for HVAC businesses?',
+    a: 'There is no universal benchmark. A good rate depends on service type, equipment complexity, job classification and your measurement rules. Establish your own baseline first, then set targets for each service type separately.',
+  },
+  {
+    q: 'Why do HVAC technicians need repeat service visits?',
+    a: 'Common causes are incomplete diagnosis, missing parts, poor complaint details, skipped troubleshooting, temporary fixes, missing equipment history and intermittent faults. Some repeat visits are legitimate, such as jobs awaiting approval or a specialised part.',
+  },
+  {
+    q: 'How can HVAC companies reduce repeat service calls?',
+    a: 'Capture accurate complaint details, review equipment history, assign by skill, prepare tools and parts, follow a structured troubleshooting process, use checklists, train technicians, document visits and review repeat-visit reasons monthly.',
+  },
+  {
+    q: 'Does spare parts availability affect first-time fix rate?',
+    a: 'Yes. If the likely part is not on the van or in stock, the technician can diagnose the fault but not finish the repair. Tracking parts-related repeat visits shows which components need minimum stock levels.',
+  },
+  {
+    q: 'What is the difference between first-time fix rate and callback rate?',
+    a: 'First-time fix rate measures jobs resolved on the first visit. HVAC callback rate usually measures how often a customer reports the same problem after closure. They overlap but are not interchangeable, and callback definitions vary, so document yours.',
+  },
+  {
+    q: 'How does technician training improve first-time resolution?',
+    a: 'Equipment-specific training helps technicians diagnose unfamiliar systems, choose the right tests and avoid temporary fixes. Recurring repeat-visit causes show where training is needed, such as VRF controls or inverter PCB faults.',
+  },
+  {
+    q: 'Which HVAC service KPIs should businesses track?',
+    a: 'Start with first-time fix rate, repeat visit rate, callback rate, job completion time, technician utilisation, response time, customer satisfaction, parts availability and pending job rate, each with fixed definitions.',
+  },
+  {
+    q: 'How can service management software help reduce repeat visits?',
+    a: 'Software can keep complaint details, unit history, assignments, checklists, parts used and visit notes in one job record, so technicians start with the full picture. It supports preparation and reporting but does not diagnose faults or guarantee a rate.',
+  },
+  {
+    q: 'Should follow-up maintenance visits count as failed first-time fixes?',
+    a: 'Not automatically. Planned follow-ups, multi-stage work, warranty inspections and customer-requested visits are usually excluded or tagged separately. Count only avoidable repeat visits for the same fault and write the rule down.',
+  },
+]
+
+export const HVAC_FTFR_ARTICLE: BlogBlock[] = [
+  p(
+    'A technician reaches a customer’s office in Pune, finds the cooling complaint, replaces nothing and promises to return with the right part. The customer waits two more days, the technician drives the same route again and the service company earns one invoice for two trips. This is what a low HVAC first time fix rate looks like on the ground: not a technical failure, but a visit that ended before the problem did.',
+  ),
+  p(
+    'First-time fix rate (FTFR), also called first time fix rate in field service, tells you how often a visit resolves the fault in one trip. It depends on four things you control: how well the job was described, how well the technician was prepared, whether the right parts were available and whether earlier visits were recorded. This guide explains why repeat visits happen, shows how to calculate the metric and gives a practical plan for Indian HVAC and AC service businesses.',
+  ),
+  callout(
+    'This article is about measuring and improving first-time resolution. For wider topics, see our guides to [HVAC technician management](/blog/hvac-technician-management-amc-renewals) and [technician scheduling](/blog/technician-scheduling-software-for-service-businesses).',
+  ),
+  h2('What Is HVAC First Time Fix Rate?'),
+  p(
+    'HVAC first time fix rate is the percentage of eligible service jobs that are resolved completely during the first visit, without an avoidable return visit. "Resolved" means the reported fault is fixed and the equipment is verified to be working normally before the technician leaves.',
+  ),
+  p(
+    'First-time resolution applies to both residential and commercial work. In a home, it may mean a split AC that stops cooling is repaired in a single visit. In a commercial building, it may mean an air-handling unit fault is traced, fixed and tested without a second shutdown window.',
+  ),
+  h3('The formula'),
+  callout(
+    'First-Time Fix Rate (%) = (Eligible Service Jobs Resolved on the First Visit ÷ Total Eligible Service Jobs) × 100',
+  ),
+  p(
+    'Hypothetical example for illustration only: a service team handles 100 eligible repair jobs in a month. 75 are resolved during the first visit and 25 need a return trip. First-time fix rate = (75 ÷ 100) × 100 = 75%.',
+  ),
+  h3('First-time fix rate vs job completion rate'),
+  p(
+    'Job completion rate counts jobs that were eventually closed, however many visits they took. First-time fix rate counts only those closed on the first visit. A team can complete 98% of its jobs and still have a modest FTFR if many jobs needed second trips. That gap is exactly what this metric exposes.',
+  ),
+  p(
+    'Your business must decide what counts as an eligible job (for example repair and breakdown calls) and how repeat visits are classified. Without written rules, the number cannot be trusted or compared month to month.',
+  ),
+  h2('Why Is First-Time Fix Rate Important for HVAC Businesses?'),
+  p('Resolving the issue on the first visit affects the whole operation, not just one customer:'),
+  ul(
+    'Fewer unnecessary repeat visits, which frees technician time for new jobs.',
+    'Better technician utilisation and HVAC technician productivity, since hours spent re-diagnosing a known fault are hours not spent earning.',
+    'Lower avoidable travel expense, a real cost in congested Indian cities where one cross-town trip can take hours.',
+    'Higher customer satisfaction, because customers judge service by whether the AC works afterwards.',
+    'More manageable workloads, since return visits compete with new demand in peak summer.',
+    'Better operational planning, because predictable visit counts make scheduling easier.',
+    'Visibility of recurring technical problems, such as the same PCB fault on one model.',
+    'Stronger service quality and customer confidence, which supports AMC renewals.',
+  ),
+  h2('Common Reasons for Repeat HVAC Service Visits'),
+  p(
+    'Not every repeat visit signals poor technician performance. Some jobs legitimately need a follow-up: a specialised part has to be ordered, the customer must approve a costly repair or the fault only appears under certain conditions. The goal is to remove the avoidable ones. These are the ten most common reasons.',
+  ),
+  h3('1. Incomplete initial diagnosis'),
+  p(
+    'The technician identifies a symptom but misses the underlying cause. A split AC that trips its breaker may get a new capacitor when the real fault is the compressor winding, so the complaint returns.',
+  ),
+  h3('2. Inadequate technician preparation'),
+  p(
+    'The technician arrives without job details, the right tools or basics such as the model and access restrictions. Time on site goes into learning what should have been known before leaving.',
+  ),
+  h3('3. Spare parts unavailability'),
+  p(
+    'The fault is diagnosed but the replacement is not on the van or in the store. Capacitors, contactors, sensors and PCBs are small items that cause large delays.',
+  ),
+  h3('4. Insufficient technical knowledge'),
+  p(
+    'A technician comfortable with window and split units may lack training for inverter controls, VRF systems or chillers, so the visit ends in a guess or a postponed repair.',
+  ),
+  h3('5. Poor customer complaint information'),
+  p(
+    '"AC not working" can mean no power, no cooling, leakage, error codes or noise. When the booking captures only the vague version, the technician starts from zero and may bring the wrong parts.',
+  ),
+  h3('6. Incomplete troubleshooting'),
+  p(
+    'Inspection steps are skipped under time pressure: airflow, electrical supply, drainage or control settings are not checked before a part is replaced.',
+  ),
+  h3('7. Incorrect repair or temporary fix'),
+  p(
+    'The symptom is treated, not the fault. Topping up gas without finding the leak is the classic example: cooling returns briefly, then the problem comes back.',
+  ),
+  h3('8. Lack of equipment service history'),
+  p(
+    'Previous repairs are not reviewed. A technician who does not know the same board was replaced twice in six months cannot suspect the supply behind it.',
+  ),
+  h3('9. Inadequate service documentation'),
+  p(
+    'Readings, repairs and recommendations are not recorded, or sit in a notebook only one person can read, so the next technician repeats earlier tests.',
+  ),
+  h3('10. Complex or intermittent equipment faults'),
+  p(
+    'Some faults appear only under load or after a voltage fluctuation. They may need extended testing, so a return trip can be unavoidable. Classify these separately so they do not distort your rate.',
+  ),
+  h2('How to Calculate HVAC First Time Fix Rate'),
+  p('Follow these steps each month, using the same rules every time. Doing so also lets you reduce repeat HVAC service visits on evidence instead of opinion:'),
+  ul(
+    'Define eligible jobs. Repair and breakdown calls are the usual core; decide in writing whether planned maintenance, installations and inspections are in or out.',
+    'Count total eligible service jobs closed in the period.',
+    'Count jobs resolved on the first visit with no avoidable return visit.',
+    'Count jobs that needed an avoidable repeat visit, such as a missing part, wrong diagnosis or skipped step.',
+    'Set rules for follow-ups: planned inspections, multi-stage work and customer-requested visits are normally excluded or tagged separately.',
+    'Set rules for warranty follow-ups and approvals. A visit waiting for customer or manufacturer approval is usually not an avoidable repeat.',
+    'Apply the formula and record the definitions used.',
+  ),
+  {
+    type: 'table',
+    caption: 'Sample first-time fix rate calculation (hypothetical numbers)',
+    head: ['Item', 'Jobs', 'How it is treated'],
+    rows: [
+      ['Total service jobs closed', '120', 'Starting point'],
+      ['Planned multi-stage and customer-requested visits', '10', 'Excluded as not eligible'],
+      ['Total eligible service jobs', '110', 'Denominator'],
+      ['Resolved on the first visit', '82', 'Numerator'],
+      ['Needed an avoidable repeat visit', '28', 'Tracked by reason'],
+      ['First-time fix rate', '74.5%', '(82 ÷ 110) × 100'],
+    ],
+  },
+  p(
+    'Every number above is hypothetical and shows the method only. Consistency matters: if one month excludes warranty visits and the next includes them, the trend is meaningless.',
+  ),
+  h2('10 Practical Ways to Improve HVAC First Time Fix Rate'),
+  h3('1. Collect accurate customer complaint details'),
+  ul(
+    'Ask specific questions: is the unit powering on, cooling weakly, leaking or making noise?',
+    'Capture symptoms in the customer’s words, any error code and when the issue occurs.',
+    'Identify the equipment type, brand and model before dispatch.',
+  ),
+  h3('2. Review previous service history'),
+  ul(
+    'Check previous complaints, completed repairs and parts replaced on the same unit.',
+    'Identify recurring faults that point to a deeper cause.',
+    'Read earlier technician observations before leaving the office.',
+  ),
+  p(
+    'Reviewing history is a cheap improvement, because the information usually exists already. It only needs to be findable.',
+  ),
+  h3('3. Assign technicians based on skills'),
+  ul(
+    'Match job complexity to technician experience.',
+    'Consider the equipment type and identify early when a specialist is needed.',
+    'Avoid unsupported assumptions about what a technician can handle. Base the match on recorded skills and past work, not guesswork.',
+  ),
+  h3('4. Prepare tools and equipment before the visit'),
+  ul(
+    'List the tools the likely fault requires.',
+    'Review safety requirements and prepare working testing equipment.',
+    'Verify that access, permits or building approvals are in place for commercial sites.',
+  ),
+  h3('5. Check spare parts availability'),
+  ul(
+    'Identify likely replacement components and check van and store stock.',
+    'Confirm compatibility with the exact model before fitting.',
+    'Record parts used so restocking reflects actual demand. Our [HVAC spare parts inventory guide](/blog/hvac-spare-parts-inventory-management) covers this in depth.',
+  ),
+  h3('6. Follow a structured HVAC troubleshooting process'),
+  ul(
+    'Confirm the reported issue with the customer.',
+    'Inspect the equipment, including airflow, drainage and connections.',
+    'Test relevant components instead of replacing by assumption.',
+    'Identify the underlying cause, not just the symptom.',
+    'Perform the appropriate repair.',
+    'Verify normal operation before closing the job.',
+  ),
+  h3('7. Use standardised service checklists'),
+  ul(
+    'Follow equipment-specific steps and record each completed check.',
+    'Note abnormal conditions even when they are not the reported fault.',
+    'Avoid skipping critical procedures, especially under peak-season pressure. Our [AC service checklist](/blog/ac-service-checklist) is a starting template.',
+  ),
+  h3('8. Improve technician training'),
+  ul(
+    'Provide equipment-specific training and share knowledge from difficult jobs.',
+    'Review recurring service problems in a short monthly session.',
+    'Support continuous skill development, including manufacturer training where available.',
+  ),
+  h3('9. Record every service visit'),
+  ul(
+    'Capture findings, readings, work completed and parts replaced.',
+    'Note pending actions and recommendations.',
+    'Keep the equipment service history updated. The [service report format guide](/blog/service-report-format-ac-cctv-solar) shows what a useful record contains.',
+  ),
+  h3('10. Review repeat visit data regularly'),
+  ul(
+    'Identify recurring problems by equipment type, fault and job category.',
+    'Examine parts-related delays and training needs.',
+    'Improve service processes based on what the data shows.',
+  ),
+  h2('HVAC First-Time Fix Rate vs Repeat Visit Rate vs Callback Rate'),
+  p(
+    'These three metrics are related but not interchangeable. HVAC callback rate in particular is often confused with first-time fix rate. Each answers a different question, and mixing them leads to wrong conclusions.',
+  ),
+  {
+    type: 'table',
+    caption: 'Comparison of first-time fix rate, repeat visit rate and callback rate',
+    head: ['Metric', 'Meaning', 'Calculation approach', 'What it helps measure'],
+    rows: [
+      ['First-time fix rate', 'Eligible jobs resolved on the first visit', 'First-visit resolutions ÷ eligible jobs × 100', 'Diagnosis, preparation and parts readiness'],
+      ['Repeat visit rate', 'Eligible jobs that needed another visit for the same fault', 'Jobs with avoidable repeat visits ÷ eligible jobs × 100', 'How much return-trip workload you create'],
+      ['Callback rate', 'Jobs where the customer reports the same issue again after closure', 'Callbacks within your defined window ÷ closed jobs × 100', 'Quality of the repair that was marked complete'],
+    ],
+  },
+  p(
+    'Callback rate definitions vary between businesses. One company may count a complaint within seven days, another within thirty, and some count only the same fault. Document your definition and window so the number means the same thing every month.',
+  ),
+  h2('HVAC First Time Fix Rate by Service Type'),
+  p('The same formula behaves differently across service types, so measure each separately.'),
+  h3('Residential AC repair'),
+  ul(
+    'Split AC issues: indoor and outdoor units, control faults and refrigerant circuit problems.',
+    'Cooling complaints: causes range from dirty filters to gas loss to compressor trouble, so diagnosis is the challenge.',
+    'Water leakage: blocked drains, tilt or coil icing need inspection before any part is replaced.',
+    'Electrical faults: supply, capacitor, relay and PCB issues, where site power quality matters.',
+    'Noise and airflow problems: fan, motor, mounting or ducting causes that sound alike to customers.',
+  ),
+  h3('Commercial HVAC maintenance'),
+  ul(
+    'Multiple equipment units at one site, which makes unit identification critical.',
+    'Complex access requirements, including rooftops and security procedures.',
+    'Building operating hours that limit shutdown windows.',
+    'Maintenance coordination with facility managers and other contractors.',
+    'System-level faults where the cause sits in controls or distribution rather than one unit.',
+  ),
+  h3('HVAC installation and commissioning'),
+  ul(
+    'Site readiness: power, drain, civil work and access ready before the crew arrives.',
+    'Correct equipment selection for the space and load.',
+    'Installation checks covering piping, electrical and drainage.',
+    'Testing and handover with the customer.',
+  ),
+  p(
+    'Do not mix installation work with repair jobs when measuring first-time fix performance unless your business has a consistent definition. Installations follow planned stages, and counting them with breakdown repairs makes both numbers harder to read.',
+  ),
+  h2('Important HVAC Service Performance KPIs to Track'),
+  p(
+    'First-time fix rate works best alongside a few related HVAC service performance metrics. Do not copy outside benchmarks: establish your own baseline before setting improvement targets.',
+  ),
+  {
+    type: 'table',
+    caption: 'HVAC service KPIs, what they measure and why they matter',
+    head: ['KPI', 'What it measures', 'Why it matters'],
+    rows: [
+      ['First-time fix rate', 'Share of eligible jobs resolved on the first visit', 'Shows diagnosis and preparation quality'],
+      ['Repeat visit rate', 'Share of jobs needing an avoidable return trip', 'Shows the workload created by unresolved faults'],
+      ['Callback rate', 'Share of closed jobs where the same issue returns', 'Shows repair durability'],
+      ['Average job completion time', 'Time from job start to completion', 'Helps planning, read alongside job type'],
+      ['Technician utilisation', 'Share of working time spent on productive work', 'Shows whether travel and rework crowd out billable jobs'],
+      ['Service response time', 'Time from request to technician arrival', 'Affects customer experience, especially on urgent calls'],
+      ['Customer satisfaction', 'Customer feedback on the service', 'Confirms whether the fix was felt by the customer'],
+      ['Parts availability', 'How often required parts were in stock when needed', 'Reveals parts-related repeat visits'],
+      ['Pending job rate', 'Share of jobs open beyond the planned date', 'Highlights backlog and delayed approvals'],
+    ],
+  },
+  h2('How Technology Helps Improve HVAC First Time Fix Rate'),
+  p('Technology does not repair a unit, but it helps the technician arrive with better information. In general terms, good practice includes:'),
+  ul(
+    'Digital service request capture, so complaint details are recorded in a consistent format.',
+    'Access to customer and equipment records before the visit.',
+    'Job assignment that lets the office see technician skills and workload.',
+    'Work order documentation with checklists and notes.',
+    'Parts usage records tied to each job.',
+    'Technician service updates from the site.',
+    'Performance reporting that supports monthly review.',
+  ),
+  p('These are general capabilities, not guarantees. They support better processes but do not replace diagnostic skill.'),
+  h2('How FSMFlow Helps HVAC Service Businesses Organise Service Operations'),
+  p(
+    'The points below describe what FSMFlow’s product pages document today. FSMFlow organises the information around a job; it does not diagnose faults, forecast parts or promise a specific first-time fix percentage.',
+  ),
+  ul(
+    'Job information: [work order management](/features/work-order-management-software) creates a job against a customer and unit with the problem, priority and time window, and keeps checklists, parts, photos and notes on it.',
+    'Technician assignments: [employee management](/features/employee-management-software) holds skill tags, schedules and workload so the dispatcher can choose the right person. The dispatcher decides; there is no automatic skill matching.',
+    'Service progress: the [field service app](/features/field-service-app) shows technicians their jobs, unit details and last visit, and lets them tick checklists, attach photos, record parts and get customer sign-off while the office sees status changes.',
+    'Service history: [asset management](/features/asset-management-software) logs each visit, repair and replaced part against the unit.',
+    'Parts records: [inventory management](/features/inventory-management-software) tracks warehouse and van stock with minimum levels and links parts to the jobs that use them.',
+    'Reporting: [reporting](/features/reporting-software) shows jobs by type and jobs completed per technician. First-time fix rate is not a built-in report, so calculate it with your own definitions.',
+  ),
+  p(
+    'To see how this fits an AC or HVAC business, explore [FSMFlow for HVAC field service](/solutions/hvac-field-service-software) or [book a demo](/demo). For a broader view of choosing software, read our [AC service management software guide](/blog/how-to-choose-ac-service-management-software).',
+  ),
+  h2('Common Mistakes When Trying to Improve First-Time Fix Rate'),
+  ul(
+    'Focusing only on technician speed. Rushed visits skip troubleshooting steps and create HVAC repeat service calls.',
+    'Measuring every repeat visit as a failure. Classify legitimate follow-ups instead of penalising them.',
+    'Ignoring job complexity. An intermittent chiller fault and a clogged filter are not comparable.',
+    'Not tracking parts-related delays, so stock problems hide behind "technician error".',
+    'Skipping root-cause analysis, so the same fault keeps returning.',
+    'Using inconsistent KPI definitions from month to month.',
+    'Setting unrealistic targets before a baseline exists.',
+    'Ignoring customer feedback that explains why a visit felt unresolved.',
+    'Not training technicians on the equipment you actually service.',
+  ),
+  h2('Practical HVAC First Time Fix Rate Improvement Plan'),
+  ul(
+    'Step 1: Establish the current first-time fix rate using written definitions.',
+    'Step 2: Categorise repeat visits by reason: diagnosis, parts, skills, information, approval or intermittent fault.',
+    'Step 3: Identify the most common causes and fix the biggest one first.',
+    'Step 4: Improve job information and preparation before dispatch.',
+    'Step 5: Review parts availability and technician readiness.',
+    'Step 6: Standardise service documentation and checklists.',
+    'Step 7: Review performance monthly and adjust.',
+  ),
+  {
+    type: 'table',
+    caption: 'Improvement plan with responsible role, measurement and review frequency',
+    head: ['Action', 'Responsible role', 'Measurement', 'Review frequency'],
+    rows: [
+      ['Define eligibility and repeat-visit rules', 'Service operations manager', 'Written definition in use', 'Quarterly'],
+      ['Tag every repeat visit with a reason', 'Dispatcher or coordinator', 'Share of repeat visits with a reason', 'Weekly'],
+      ['Improve complaint capture', 'Customer support lead', 'Jobs with unit model and symptoms recorded', 'Monthly'],
+      ['Check parts before dispatch', 'Store or inventory in-charge', 'Parts-related repeat visits', 'Weekly'],
+      ['Skill-based assignment', 'Field service manager', 'Repeat visits by equipment type', 'Monthly'],
+      ['Checklists and visit records', 'Senior technician', 'Jobs with completed checklist', 'Monthly'],
+      ['Training on recurring faults', 'Technical lead', 'Repeat visits for trained topics', 'Quarterly'],
+    ],
+  },
+  h2('Frequently Asked Questions'),
+  ...HVAC_FTFR_FAQS.flatMap((f) => [h3(f.q), p(f.a)]),
+  h2('Conclusion'),
+  p(
+    'HVAC first time fix rate measures how often a service visit resolves the fault in one trip. Repeat visits usually trace back to incomplete diagnosis, poor preparation, missing parts, limited equipment knowledge, vague complaint details, skipped steps, temporary fixes and weak records. Some are unavoidable, which is why classification matters.',
+  ),
+  p(
+    'Preparation, accurate diagnosis, technician training, parts readiness and consistent tracking are what move the number, and organised operations give customers a smoother experience. To bring jobs, technicians, parts and service records into one system, explore [FSMFlow](/solutions/hvac-field-service-software) or [book a demo](/demo).',
+  ),
+]
