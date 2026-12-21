@@ -3,6 +3,7 @@ import { useCallback, useEffect, useId, useRef, useState, type PointerEvent as R
 import { NavLink, useLocation } from 'react-router'
 import { Logo } from '@/components/brand/Logo'
 import { ButtonLink } from '@/components/ui/Button'
+import { isLocationPath } from '@/data/locations'
 import { HEADER_CTA, PRIMARY_NAV } from '@/data/nav'
 import { cn } from '@/lib/cn'
 import { CountriesMenu, FeaturesMenu, MegaPanel, SolutionsMenu } from './MegaMenus'
@@ -66,7 +67,11 @@ export function Header({ scrolled }: { scrolled: boolean }) {
   }
 
   const sectionActive = (id: MenuId) =>
-    id === 'countries' ? pathname.startsWith('/field-service-management-software-') : pathname.startsWith(`/${id}/`)
+    id === 'countries'
+      ? pathname.startsWith('/field-service-management-software-') && !isLocationPath(pathname)
+      : id === 'solutions'
+        ? pathname.startsWith('/solutions/') || isLocationPath(pathname)
+        : pathname.startsWith(`/${id}/`)
 
   return (
     <header className="sticky top-0 z-40 px-3 pt-3 sm:px-5">

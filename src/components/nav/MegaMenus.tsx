@@ -1,4 +1,4 @@
-import { ArrowRight, Sparkles } from 'lucide-react'
+import { ArrowRight, MapPin, Sparkles } from 'lucide-react'
 import type { ReactNode } from 'react'
 import { Link } from 'react-router'
 import { SplitAc } from '@/components/illustrations/Hvac'
@@ -6,6 +6,7 @@ import { Bezel } from '@/components/ui/Bezel'
 import { IconTile } from '@/components/ui/IconTile'
 import { COUNTRIES } from '@/data/countries'
 import { FEATURES } from '@/data/features'
+import { LOCATIONS } from '@/data/locations'
 import { HVAC_SOLUTION, SOLUTIONS } from '@/data/solutions'
 import { cn } from '@/lib/cn'
 
@@ -68,6 +69,7 @@ export function SolutionsMenu({ onNavigate }: { onNavigate: () => void }) {
         </span>
       </Link>
       <div className="col-span-7 grid grid-cols-2 gap-1.5 content-start">
+        <p className="eyebrow-mono col-span-2 px-3.5 pt-1 text-ink-500">By industry</p>
         {others.map((s) => (
           <Link
             key={s.slug}
@@ -81,6 +83,21 @@ export function SolutionsMenu({ onNavigate }: { onNavigate: () => void }) {
                 {s.h1}
               </span>
               <span className="mt-0.5 block text-[0.8125rem] leading-snug text-ink-500">{s.tagline}</span>
+            </span>
+          </Link>
+        ))}
+        <p className="eyebrow-mono col-span-2 mt-1 px-3.5 pt-2 text-ink-500">By location</p>
+        {LOCATIONS.map((l) => (
+          <Link
+            key={l.slug}
+            to={l.path}
+            onClick={onNavigate}
+            className="group/item flex items-start gap-3 rounded-2xl p-3.5 transition-colors duration-300 hover:bg-brand-50/70"
+          >
+            <IconTile icon={MapPin} tone="brand" />
+            <span className="min-w-0">
+              <span className="block font-semibold tracking-[-0.01em] text-ink-900 transition-colors group-hover/item:text-brand-700">{l.navLabel}</span>
+              <span className="mt-0.5 block text-[0.8125rem] leading-snug text-ink-500">{l.tagline}</span>
             </span>
           </Link>
         ))}

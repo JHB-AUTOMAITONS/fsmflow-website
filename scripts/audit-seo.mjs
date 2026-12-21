@@ -26,6 +26,7 @@ const keywordByPath = new Map()
 for (const s of server.SOLUTIONS) keywordByPath.set(s.path, { keyword: s.primaryKeyword, h1: s.h1 })
 for (const f of server.FEATURES) keywordByPath.set(f.path, { keyword: f.primaryKeyword, h1: f.h1 })
 for (const c of server.COUNTRIES) keywordByPath.set(c.path, { keyword: c.primaryKeyword, h1: c.h1, inKeyword: c.primaryKeyword.replace('field service management software', 'field service management software in') })
+for (const l of server.LOCATIONS) keywordByPath.set(l.path, { keyword: l.primaryKeyword, h1: l.h1 })
 keywordByPath.set('/', { keyword: 'field service management software', h1: null })
 
 const FORBIDDEN = ['/login', '/guides', '/free-templates', '/templates', '/settings', '/field-service-management', '/solutions', '/features']
@@ -170,6 +171,7 @@ const expected = [
   ...server.SOLUTIONS.map((s) => s.path),
   ...server.FEATURES.map((f) => f.path),
   ...server.COUNTRIES.map((c) => c.path),
+  ...server.LOCATIONS.map((l) => l.path),
 ]
 for (const e of expected) if (!routeSet.has(e)) errors.push(`approved page missing from build: ${e}`)
 for (const r of routes) {

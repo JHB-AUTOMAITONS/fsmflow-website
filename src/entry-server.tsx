@@ -5,6 +5,7 @@ import App from './App'
 import { SeoCollectorContext, type SeoCollector } from './components/seo/Seo'
 import { COUNTRIES } from './data/countries'
 import { FEATURES } from './data/features'
+import { LOCATIONS } from './data/locations'
 import { BLOG_POSTS } from './data/blog'
 import { getAllRoutes } from './data/routes'
 import { SOLUTIONS } from './data/solutions'
@@ -35,4 +36,4 @@ export async function render(url: string): Promise<RenderResult> {
 }
 
 // Re-exported for the prerender / audit scripts.
-export { buildHead, headToHtml, getAllRoutes, BLOG_POSTS, COUNTRIES, FEATURES, SOLUTIONS }
+export { buildHead, headToHtml, getAllRoutes, BLOG_POSTS, COUNTRIES, FEATURES, LOCATIONS, SOLUTIONS }

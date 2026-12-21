@@ -1,6 +1,7 @@
 import type { ComponentType } from 'react'
 import { matchRoutes } from 'react-router'
 import { COUNTRIES } from './data/countries'
+import { LOCATIONS } from './data/locations'
 
 /**
  * Route definitions shared by the client (lazy) and server (eager) route tables.
@@ -30,10 +31,12 @@ const BASE_DEFS = [
 /** Country landing pages share one data-driven page component; react-router ranks the static paths above '*'. */
 const COUNTRY_DEFS = COUNTRIES.map((c) => ({ path: c.path, file: 'src/pages/CountryPage.tsx' as const }))
 
-export const ROUTE_DEFS = [...BASE_DEFS, ...COUNTRY_DEFS]
+/** City landing pages (Salem …) share one data-driven page component too. */
+const LOCATION_DEFS = LOCATIONS.map((l) => ({ path: l.path, file: 'src/pages/LocationPage.tsx' as const }))
 
-export type PageFile = (typeof BASE_DEFS)[number]['file'] | 'src/pages/CountryPage.tsx'
+export const ROUTE_DEFS = [...BASE_DEFS, ...COUNTRY_DEFS, ...LOCATION_DEFS]
 
+export type PageFile = (typeof BASE_DEFS)[number]['file'] | 'src/pages/CountryPage.tsx' | 'src/pages/LocationPage.tsx'
 export type PageModule = { default: ComponentType }
 
 export interface PageRoute {

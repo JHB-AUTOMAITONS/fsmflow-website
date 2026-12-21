@@ -67,6 +67,13 @@ export function HvacRelated() {
               </span>
             ))}
           </p>
+          <p className="mt-3 text-[0.9688rem] leading-relaxed text-ink-600">
+            Running a service business in Tamil Nadu? See{' '}
+            <Link to="/field-service-management-software-salem" className="font-semibold text-brand-600 underline decoration-brand-200 underline-offset-4 hover:decoration-brand-600">
+              AC service management software for Salem businesses
+            </Link>
+            .
+          </p>
         </Reveal>
       </Container>
     </section>

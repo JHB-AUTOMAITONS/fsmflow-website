@@ -1,10 +1,11 @@
-import { ChevronDown } from 'lucide-react'
+import { ChevronDown, MapPin } from 'lucide-react'
 import { useEffect, useRef, useState, type CSSProperties } from 'react'
 import { Link } from 'react-router'
 import { ButtonLink } from '@/components/ui/Button'
 import { IconTile } from '@/components/ui/IconTile'
 import { COUNTRIES } from '@/data/countries'
 import { FEATURES } from '@/data/features'
+import { LOCATIONS } from '@/data/locations'
 import { HEADER_CTA } from '@/data/nav'
 import { SOLUTIONS } from '@/data/solutions'
 import { cn } from '@/lib/cn'
@@ -97,6 +98,7 @@ export function MobileMenu({ id, open, onClose }: Props) {
                   className={cn('grid transition-[grid-template-rows] duration-500 ease-premium', expanded ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]')}
                 >
                   <ul className="overflow-hidden">
+                    {key === 'solutions' && <li className="eyebrow-mono px-1 pt-1 pb-1 text-ink-500">By industry</li>}
                     {links.map((l) => (
                       <li key={l.slug}>
                         <Link
@@ -109,6 +111,19 @@ export function MobileMenu({ id, open, onClose }: Props) {
                         </Link>
                       </li>
                     ))}
+                    {key === 'solutions' && (
+                      <>
+                        <li className="eyebrow-mono px-1 pt-4 pb-1 text-ink-500">By location</li>
+                        {LOCATIONS.map((l) => (
+                          <li key={l.slug}>
+                            <Link to={l.path} onClick={onClose} className="flex items-center gap-3 rounded-2xl px-1 py-2.5 active:bg-brand-50">
+                              <IconTile icon={MapPin} size="sm" />
+                              <span className="text-[1.0625rem] font-medium text-ink-800">{l.navLabel}</span>
+                            </Link>
+                          </li>
+                        ))}
+                      </>
+                    )}
                     <li className="h-3" aria-hidden="true" />
                   </ul>
                 </div>

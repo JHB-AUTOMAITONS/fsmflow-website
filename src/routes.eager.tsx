@@ -8,6 +8,7 @@ import DemoPage from '@/pages/DemoPage'
 import FeaturePage from '@/pages/FeaturePage'
 import HomePage from '@/pages/HomePage'
 import HvacSolutionPage from '@/pages/HvacSolutionPage'
+import LocationPage from '@/pages/LocationPage'
 import PrivacyPolicyPage from '@/pages/legal/PrivacyPolicyPage'
 import RefundPolicyPage from '@/pages/legal/RefundPolicyPage'
 import TermsPage from '@/pages/legal/TermsPage'
@@ -29,6 +30,7 @@ const components: Record<PageFile, ComponentType> = {
   'src/pages/SolutionPage.tsx': SolutionPage,
   'src/pages/FeaturePage.tsx': FeaturePage,
   'src/pages/CountryPage.tsx': CountryPage,
+  'src/pages/LocationPage.tsx': LocationPage,
   'src/pages/PricingPage.tsx': PricingPage,
   'src/pages/BlogPage.tsx': BlogPage,
   'src/pages/BlogPostPage.tsx': BlogPostPage,
