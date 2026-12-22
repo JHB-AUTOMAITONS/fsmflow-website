@@ -9359,3 +9359,250 @@ export const HVAC_FTFR_ARTICLE: BlogBlock[] = [
     'Preparation, accurate diagnosis, technician training, parts readiness and consistent tracking are what move the number, and organised operations give customers a smoother experience. To bring jobs, technicians, parts and service records into one system, explore [FSMFlow](/solutions/hvac-field-service-software) or [book a demo](/demo).',
   ),
 ]
+
+/* -------------------------------------------------------------------------- */
+/* Quotation format for service businesses                                     */
+/* -------------------------------------------------------------------------- */
+
+export const QUOTATION_FORMAT_FAQS: { q: string; a: string }[] = [
+  {
+    q: 'What is a quotation format?',
+    a: 'A quotation format is a standard layout for a written price offer. It lists who is offering, who it is for, what work or goods are included, the price, tax, validity period and payment terms, so the customer can accept it without asking follow-up questions.',
+  },
+  {
+    q: 'What should a quotation include?',
+    a: 'A quotation should include your business details, customer details, quotation number and date, a clear scope of work, itemised quantities and rates, tax, the total, a validity period, payment terms, warranty or AMC terms, exclusions and an acceptance line.',
+  },
+  {
+    q: 'What is the difference between a quotation and an invoice?',
+    a: 'A quotation is a price offer made before work starts and can be accepted or declined. An invoice is a demand for payment issued after work is done or goods are supplied. In India, a GST tax invoice has its own mandatory fields, so confirm them with your accountant.',
+  },
+  {
+    q: 'What is the difference between a quotation and an estimate?',
+    a: 'A quotation is a firm price offer that stays valid for a stated period. An estimate is an approximate cost that may change once the actual scope is known. Many service businesses issue an estimate after inspection and a quotation once the scope is fixed.',
+  },
+  {
+    q: 'Is a quotation format in Excel better than Word?',
+    a: 'Excel is better when you need automatic totals, tax calculation and many line items. Word is better for a short letter-style offer with mostly text. PDF is the right format to send, because it keeps the layout fixed and the numbers uneditable.',
+  },
+  {
+    q: 'How long should a quotation be valid?',
+    a: 'Many service businesses use 7 to 30 days, depending on how quickly material prices change. Whatever you choose, write the exact expiry date on the quotation, not just a number of days.',
+  },
+  {
+    q: 'What is a good AC AMC quotation format?',
+    a: 'An AC AMC quotation should list the units covered with model and location, the number of service visits, whether it is comprehensive or non-comprehensive, what parts and gas are included or excluded, response time, the contract period, the price and the payment schedule.',
+  },
+  {
+    q: 'What should a CCTV quotation include?',
+    a: 'A CCTV quotation should list cameras, recorder, storage capacity, cabling, power supply, installation scope, warranty period, camera locations, exclusions such as civil work, and the price with tax. For maintenance, add an AMC section with visit count and response time.',
+  },
+  {
+    q: 'What should a solar quotation include?',
+    a: 'A solar quotation should state the system size in kW, panel and inverter make and model, structure, cabling, installation scope, net-metering or approval support if offered, warranty terms, the price with tax and the payment milestones.',
+  },
+  {
+    q: 'Does a quotation need GST details?',
+    a: 'If your business is GST-registered, it is good practice to show your GSTIN, the tax rate applied to each line and the tax amount, so the customer sees the final payable figure. A quotation is not a tax invoice, so check the exact rules for your invoice with your accountant.',
+  },
+  {
+    q: 'How can service businesses send quotations faster?',
+    a: 'Keep a standard format with fixed fields, a saved price list for common jobs and a rule for who approves discounts. Software that creates a quotation from the customer and job record removes retyping and lets the office send it the same day.',
+  },
+  {
+    q: 'Can a quotation be converted into a job and an invoice?',
+    a: 'Yes. When the customer accepts, the quotation becomes the basis for the job, with the same scope and prices, and later for the invoice. Doing this inside one system avoids typing the same details three times and reduces mismatches.',
+  },
+]
+
+export const QUOTATION_FORMAT_ARTICLE: BlogBlock[] = [
+  p(
+    'A quotation format is a standard layout for writing a price offer: who is offering, who it is for, exactly what work is included, what it costs, how long the price is valid and when payment is due. A service business that uses the same quotation format every time sends offers faster, argues less about scope and wins more of the jobs it quotes.',
+  ),
+  p(
+    'This guide is written for owners and office teams of AC, HVAC, CCTV, solar and other field service businesses in India. It explains what to include in a quotation, gives a sample quotation format you can copy into Excel or Word, shows how the fields change for AC AMC, CCTV and solar work, and lists the mistakes that cost service companies jobs.',
+  ),
+  callout(
+    'Quick answer: a good quotation has twelve parts. Business details, customer details, quotation number and date, scope of work, itemised rates, tax, total, validity, payment terms, warranty or AMC terms, exclusions and an acceptance line. The sections below show each one with a ready sample.',
+  ),
+  h2('What Is a Quotation Format?'),
+  p(
+    'A quotation, also called a price quote, is a written offer to do specific work or supply specific items at a stated price. The quotation format is the layout and the list of fields you use each time, so every quote looks the same, covers the same points and can be checked quickly.',
+  ),
+  p(
+    'For a service business the format matters more than it does for a shop selling products. A service quote describes work that has not happened yet, so the customer judges you on how clearly you describe it. A vague line such as "AC service: ₹2,000" leaves room for disputes about gas, parts and visits. A clear line prevents them.',
+  ),
+  h3('Quotation, estimate, proforma invoice and tax invoice'),
+  p('These four documents are often mixed up. They do different jobs:'),
+  {
+    type: 'table',
+    caption: 'How a quotation differs from an estimate, a proforma invoice and a tax invoice',
+    head: ['Document', 'When it is issued', 'Is the price firm?', 'Main purpose'],
+    rows: [
+      ['Estimate', 'Before or just after inspection', 'No, it is approximate', 'Give the customer a rough cost'],
+      ['Quotation', 'When the scope is defined', 'Yes, until the validity date', 'Make a firm offer the customer can accept'],
+      ['Proforma invoice', 'After acceptance, before work or supply', 'Yes', 'Request an advance or confirm the order value'],
+      ['Tax invoice', 'After supply of goods or services', 'Final', 'Demand payment and record the sale for tax'],
+    ],
+  },
+  p(
+    'A quotation is an offer, not a tax invoice. If you are GST-registered, the tax invoice you issue later must follow GST rules, so confirm its mandatory fields with your accountant.',
+  ),
+  h2('What to Include in a Service Quotation Format'),
+  p(
+    'Every service quotation format should answer six customer questions without a phone call: who is offering, what exactly will be done, how much it costs, what is not included, how long the price is valid and how to accept. The table maps each field to the question it answers.',
+  ),
+  {
+    type: 'table',
+    caption: 'Fields to include in a service quotation and why each matters',
+    head: ['Field', 'What to write', 'Why it matters'],
+    rows: [
+      ['Business details', 'Name, logo, address, phone, email, GSTIN if registered', 'Shows who is making the offer and is needed for tax'],
+      ['Customer details', 'Name, company, site address, contact person, phone', 'Prevents a quote reaching the wrong site or person'],
+      ['Quotation number and date', 'Unique number such as QT-2026-0142 and issue date', 'Lets both sides refer to one document'],
+      ['Scope of work', 'Plain description of what will be done and where', 'Sets expectations and limits disputes'],
+      ['Itemised rates', 'Item, quantity, unit, rate and line amount', 'Shows how the total was built'],
+      ['Tax', 'Tax rate and amount per line or in total', 'The customer sees the final payable figure'],
+      ['Total', 'Grand total in figures and words', 'Removes doubt about the final amount'],
+      ['Validity', 'An exact expiry date, for example "valid until 15 January 2027"', 'Protects you if material prices change'],
+      ['Payment terms', 'Advance, milestones, balance and mode of payment', 'Sets cash-flow expectations up front'],
+      ['Warranty or AMC terms', 'Warranty period, visits included, response time', 'Defines what happens after the job'],
+      ['Exclusions', 'What is not included, such as civil work, gas top-up or electrical upgrades', 'Prevents "I thought that was included"'],
+      ['Acceptance', 'Signature, date and name, or a reply-to-accept line', 'Converts the offer into an order'],
+    ],
+  },
+  h2('Sample Quotation Format (Copy-Paste Template)'),
+  p(
+    'Use this sample quotation format as a starting point. Copy the layout into Excel or Word, replace the bracketed text and delete the rows you do not need. It is a general template, not legal or tax advice.',
+  ),
+  {
+    type: 'table',
+    caption: 'Sample quotation format for a service job',
+    head: ['Section', 'Content'],
+    rows: [
+      ['Header', '[Your business name and logo] | [Address] | [Phone, email] | GSTIN: [number]'],
+      ['Title', 'QUOTATION'],
+      ['Quotation no. and date', 'QT-[year]-[number] | Date: [dd-mm-yyyy] | Valid until: [dd-mm-yyyy]'],
+      ['Quoted to', '[Customer name] | [Site address] | Contact: [name, phone]'],
+      ['Subject', '[Short job description, for example "Supply and installation of 4 split ACs"]'],
+      ['Scope of work', '[Two to five lines describing what you will do, where and when]'],
+      ['Items', 'No. | Description | Qty | Unit | Rate (₹) | Amount (₹)'],
+      ['Subtotal', '₹ [amount]'],
+      ['Tax', '[GST rate]% = ₹ [amount]'],
+      ['Grand total', '₹ [amount] ([amount in words])'],
+      ['Payment terms', '[for example 50% advance, balance on completion]'],
+      ['Warranty / AMC', '[warranty period, included visits, response time]'],
+      ['Exclusions', '[items not included]'],
+      ['Acceptance', 'Accepted by: [name] | Signature: ______ | Date: ______'],
+    ],
+  },
+  h3('Cover note: quotation format letter'),
+  p(
+    'When you email the quotation as a PDF, a short covering note works as the quotation letter format. For example: "Dear [name], thank you for the opportunity. Please find attached quotation QT-[number] for [job] at [site]. The price is valid until [date]. To go ahead, reply to this email or sign and return the last page. Please call me on [phone] if you would like to change anything. Regards, [your name, business]."',
+  ),
+  h2('Quotation Format for AC, CCTV and Solar Businesses'),
+  p(
+    'The core fields stay the same, but each trade needs a few extra lines. Adding them is what makes a quotation look like it came from a specialist.',
+  ),
+  h3('AC AMC quotation format'),
+  p(
+    'An AC AMC quotation covers a contract period, not a single job, so the customer needs to see exactly what each year buys. Our [HVAC AMC pricing guide](/blog/hvac-amc-pricing-guide) explains how to work out the price itself; this section covers how to present it.',
+  ),
+  ul(
+    'Units covered: number of units, type (split, cassette, ducted), capacity, make and location.',
+    'Contract type: comprehensive (parts included) or non-comprehensive (labour only), with the parts and gas treatment written out.',
+    'Service visits: the number of preventive visits per year and their timing.',
+    'Breakdown cover: response time and whether breakdown visits are unlimited or capped.',
+    'Contract period and renewal: start date, end date and how renewal reminders will be handled.',
+    'Price and payment: annual or per-unit price, tax and the payment schedule.',
+  ),
+  h3('CCTV quotation format'),
+  p(
+    'A CCTV quotation is mostly a bill of materials plus installation. Customers compare quotes line by line, so list specifications rather than only the number of cameras. If you also sell maintenance, see our [CCTV AMC format guide](/blog/cctv-amc-format-installation-service-renewals).',
+  ),
+  ul(
+    'Cameras: number, type (dome, bullet), resolution and indoor or outdoor use.',
+    'Recorder and storage: channels, hard-disk capacity and the retention period it supports.',
+    'Cabling, power supply and accessories, with approximate lengths.',
+    'Installation scope: mounting, configuration, remote-viewing setup and customer training.',
+    'Warranty and AMC: product warranty period and any maintenance contract offered.',
+    'Exclusions: civil work, chasing, ladders or lifts, and electrical upgrades.',
+  ),
+  h3('Solar quotation format'),
+  p(
+    'A solar quotation is a larger purchase with milestones. The customer wants the system size, the equipment and the payment stages clearly stated. For project workflow, see our guide to [solar installation project management](/blog/solar-installation-project-management).',
+  ),
+  ul(
+    'System size in kW and the type of system.',
+    'Panels and inverter: make, model, wattage and warranty period.',
+    'Mounting structure, cabling, earthing and protection devices.',
+    'Installation scope, and any approval or net-metering support you provide.',
+    'Payment milestones, such as advance, material delivery and commissioning.',
+    'Service and maintenance terms after commissioning.',
+  ),
+  h2('Quotation Format in Excel, Word and PDF: Which Should You Use?'),
+  p(
+    'Most small service businesses start with a quotation format in Excel or a quotation format in Word. Each has a place, and the PDF is what you actually send.',
+  ),
+  {
+    type: 'table',
+    caption: 'Comparing Excel, Word and PDF for quotations',
+    head: ['Format', 'Best for', 'Main drawback'],
+    rows: [
+      ['Excel', 'Many line items, automatic totals and tax calculation', 'Easy to break a formula or edit a price by accident'],
+      ['Word', 'Short, letter-style offers with mostly text', 'Manual maths and layout can shift between devices'],
+      ['PDF', 'Sending the final quotation to the customer', 'Not editable, so you create it from Excel or Word each time'],
+      ['Quotation software', 'Repeat quotes, approvals and conversion to jobs and invoices', 'Needs setup and a monthly cost'],
+    ],
+  },
+  p(
+    'Keep one master file, lock the formula cells, and save each customer copy as a PDF named with the quotation number. That single habit removes most arithmetic errors and "which version is final?" confusion.',
+  ),
+  h2('How to Write a Service Quotation Step by Step'),
+  ul(
+    'Step 1: Confirm the customer details and the site address, and note who will approve.',
+    'Step 2: Inspect or gather enough information to define the scope. If you cannot, send an estimate instead and say so.',
+    'Step 3: Write the scope in plain language, including where and when the work will happen.',
+    'Step 4: List every item with quantity, unit and rate, using your saved price list.',
+    'Step 5: Add tax and the grand total, and check the arithmetic.',
+    'Step 6: State the validity date, payment terms, warranty or AMC terms and exclusions.',
+    'Step 7: Have a second person approve any discount or unusual term.',
+    'Step 8: Send it as a PDF the same day, then follow up on a fixed date.',
+  ),
+  h2('Common Quotation Mistakes That Cost Service Jobs'),
+  ul(
+    'Vague scope, so the customer assumes more is included than you priced.',
+    'No exclusions, which leads to disputes about civil work, gas or electrical changes.',
+    'No validity date, so a price you gave in January is demanded in June.',
+    'Arithmetic and tax errors from retyping numbers by hand.',
+    'Sending days late. A customer who has already received a clear quote from a competitor rarely waits.',
+    'No follow-up date, so interested customers go quiet.',
+    'No record of which version was accepted, which causes arguments at invoice time.',
+    'Different formats for different salespeople, which makes quotes hard to compare and review.',
+  ),
+  p(
+    'If speed is a bigger problem than layout, set a same-day send rule: every inspected enquiry gets a quotation before the working day ends.',
+  ),
+  h2('How FSMFlow Helps Service Businesses Create and Track Quotations'),
+  p(
+    'The points below describe what FSMFlow documents on its product pages. FSMFlow does not decide your prices or guarantee that a customer accepts a quote.',
+  ),
+  ul(
+    'Quotations: [quotation software](/features/quotation-software) creates professional estimates, supports approvals, and carries the quotation through to jobs, invoices and payment tracking.',
+    'Jobs: an accepted quotation can lead into [work order management](/features/work-order-management-software), so the scope the customer approved is the scope the technician sees.',
+    'Contracts: [AMC and warranty tracking](/features/warranty-management-software) keeps contract dates, scheduled visits and renewals in one place.',
+    'Reports: [reporting](/features/reporting-software) helps you review jobs and activity; define your own win-rate rules if you track one.',
+  ),
+  p(
+    'To see how quotations, jobs and invoices fit together for your business, explore [FSMFlow quotation software](/features/quotation-software) or [book a demo](/demo). For help choosing a system, read our guide to [AC service management software](/blog/how-to-choose-ac-service-management-software).',
+  ),
+  h2('Frequently Asked Questions'),
+  ...QUOTATION_FORMAT_FAQS.flatMap((f) => [h3(f.q), p(f.a)]),
+  h2('Conclusion'),
+  p(
+    'A good quotation format answers the customer’s questions before they ask: who you are, what exactly you will do, what it costs, what is excluded, how long the price holds and how to accept. Start with the twelve fields and the sample above, add the extra lines your trade needs, keep one locked master file and send every quotation as a PDF on the same day.',
+  ),
+  p(
+    'When you are ready to stop retyping quotes, explore [FSMFlow quotation software](/features/quotation-software) or [book a demo](/demo).',
+  ),
+]
