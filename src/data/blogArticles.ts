@@ -9606,3 +9606,253 @@ export const QUOTATION_FORMAT_ARTICLE: BlogBlock[] = [
     'When you are ready to stop retyping quotes, explore [FSMFlow quotation software](/features/quotation-software) or [book a demo](/demo).',
   ),
 ]
+
+/* -------------------------------------------------------------------------- */
+/* Job card format for service businesses                                      */
+/* -------------------------------------------------------------------------- */
+
+export const JOB_CARD_FORMAT_FAQS: { q: string; a: string }[] = [
+  {
+    q: 'What is a job card format?',
+    a: 'A job card format is a standard layout for recording one service job from start to finish. It captures the customer, the equipment, the complaint, the work done, the parts used, the technician, the time taken and the customer’s sign-off on a single sheet or screen.',
+  },
+  {
+    q: 'What should a job card include?',
+    a: 'A job card should include a job number and date, customer and site details, equipment details, the reported complaint, the diagnosis, work performed, parts used, technician name, start and end time, remarks, and customer acceptance or signature.',
+  },
+  {
+    q: 'What is the difference between a job card and a work order?',
+    a: 'A work order is the instruction to do a job: what, where, for whom and by when. A job card is the record of that job as it was actually carried out. Some businesses use the terms interchangeably, so define them in your own process.',
+  },
+  {
+    q: 'What is the difference between a job card and a service report?',
+    a: 'A job card is the working record used during the job and kept internally. A service report is the cleaner summary given to the customer afterwards. The job card usually feeds the service report.',
+  },
+  {
+    q: 'Where can I get a sample job card format?',
+    a: 'You can copy the sample job card format in this guide into Excel or Word and edit the fields to suit your trade. Keep the core fields fixed and add only the extra lines your service needs, such as unit capacity for AC or recorder details for CCTV.',
+  },
+  {
+    q: 'Is a job card format in Excel better than a paper job card?',
+    a: 'Excel is easier to store, search and total than paper, and it avoids lost sheets. Paper still works on site where there is no signal. A mobile app that works on the job and syncs to the office gives you both.',
+  },
+  {
+    q: 'How do I make a job card format PDF?',
+    a: 'Build the job card in Excel or Word, lock the layout, then use Save as PDF. Save a blank PDF for printing and a filled PDF per job, named with the job card number. A PDF keeps the layout fixed and prevents accidental edits.',
+  },
+  {
+    q: 'What is a vehicle job card format?',
+    a: 'A vehicle job card format records a vehicle’s registration number, make and model, odometer reading, customer complaints, work carried out, parts and labour, and delivery date. Two-wheeler and bike service job cards use the same structure with fewer fields.',
+  },
+  {
+    q: 'What should an AC service job card include?',
+    a: 'An AC service job card should include the unit type, make, model, capacity and location, the complaint, readings taken, checklist items completed, parts or gas used, technician name, time on site and customer sign-off. Link it to the unit’s service history.',
+  },
+  {
+    q: 'How do job cards help service businesses?',
+    a: 'Job cards give every job a record, so billing, warranty claims and repeat-visit checks rely on facts instead of memory. They also show how long jobs take, which parts are used most and how each technician’s time is spent.',
+  },
+  {
+    q: 'Who should sign a job card?',
+    a: 'The technician should sign to confirm the work done, and the customer or site contact should sign to confirm the work was completed and the equipment handed back. Digital sign-off on a mobile app works the same way as a paper signature.',
+  },
+  {
+    q: 'How long should job cards be kept?',
+    a: 'Keep job cards at least as long as the warranty or AMC period they relate to, and as long as your accountant advises for billing records. Digital storage makes it easy to keep them without physical space.',
+  },
+]
+
+export const JOB_CARD_FORMAT_ARTICLE: BlogBlock[] = [
+  p(
+    'A job card format is a standard layout for recording one service job from the first complaint to the customer’s sign-off. It gives the technician a single place to write what was found, what was done, which parts were used and how long it took, so the office can bill correctly and the next visit starts with facts.',
+  ),
+  p(
+    'This guide is for owners, supervisors and technicians in AC, HVAC, CCTV, solar and other field service businesses in India. It explains what a job card is, lists the fields a good job card format needs, gives a sample job card format you can copy into Excel or Word, and shows how the format changes for AC, CCTV, solar and vehicle workshop jobs.',
+  ),
+  callout(
+    'Quick answer: a complete job card has twelve parts. Job number and date, customer and site, equipment details, reported complaint, diagnosis, work done, parts used, technician, time in and out, remarks, customer acceptance and billing status. The sections below give each field with a ready sample.',
+  ),
+  h2('What Is a Job Card?'),
+  p(
+    'A job card is the record of a single service job. It follows the job from the moment it is raised until it is closed. Everything about the visit goes on it: who asked for the work, what equipment was involved, what the technician found, what was repaired or replaced and whether the customer accepted the result.',
+  ),
+  p(
+    'A good job card format does three jobs at once. It tells the technician what is expected, it records what actually happened and it gives the office the facts needed for invoicing, warranty checks and performance review. Without one, the same information lives in phone calls, WhatsApp messages and memory.',
+  ),
+  h3('Job card vs work order vs service report vs invoice'),
+  p(
+    'These documents are often mixed up. In many businesses the job card sits between the work order and the report. Naming them clearly avoids confusion:',
+  ),
+  {
+    type: 'table',
+    caption: 'How a job card differs from a work order, a service report and an invoice',
+    head: ['Document', 'Purpose', 'Who uses it', 'When it is created'],
+    rows: [
+      ['Work order', 'Instruction to carry out a job', 'Office and dispatcher', 'When the job is booked'],
+      ['Job card', 'Working record of the job as performed', 'Technician and supervisor', 'During and at the end of the visit'],
+      ['Service report', 'Clean summary of the visit for the customer', 'Customer', 'After the job is closed'],
+      ['Invoice', 'Request for payment', 'Customer and accounts', 'After the job is closed and verified'],
+    ],
+  },
+  p(
+    'For the work-order side, see our [field service work order management guide](/blog/field-service-work-order-management). For the customer-facing summary, see our [service report format guide](/blog/service-report-format-ac-cctv-solar).',
+  ),
+  h2('Job Card Format: Fields Every Service Business Should Include'),
+  p(
+    'The right job card format is short enough to fill in on site and complete enough to answer billing and warranty questions later. These fields cover most service businesses. Add trade-specific fields only after the core ones are in place.',
+  ),
+  {
+    type: 'table',
+    caption: 'Core fields in a job card format and why each matters',
+    head: ['Field', 'What to record', 'Why it matters'],
+    rows: [
+      ['Job card number and date', 'A unique number such as JC-2026-0231 and the visit date', 'Lets everyone refer to the same record'],
+      ['Customer and site', 'Name, site address, contact person and phone', 'Confirms the right site and the right person to sign'],
+      ['Equipment details', 'Type, make, model, capacity, serial number, location', 'Links the job to the unit and its history'],
+      ['Reported complaint', 'The problem in the customer’s words', 'Shows what the visit was meant to fix'],
+      ['Diagnosis', 'What the technician found, with readings if relevant', 'Separates the symptom from the real cause'],
+      ['Work performed', 'Steps carried out, in plain language', 'Evidence of what was actually done'],
+      ['Parts used', 'Part name, quantity and whether chargeable or under warranty', 'Drives billing and stock control'],
+      ['Technician', 'Name and ID of the person who did the work', 'Accountability and workload tracking'],
+      ['Time in and time out', 'Arrival and departure time', 'Measures job duration and productivity'],
+      ['Remarks and follow-up', 'Open issues, recommendations, next visit needed', 'Prevents forgotten follow-ups'],
+      ['Customer acceptance', 'Name, signature and date', 'Confirms the job was completed'],
+      ['Billing status', 'Chargeable, warranty, AMC or free', 'Tells accounts how to bill the job'],
+    ],
+  },
+  h2('Sample Job Card Format (Copy-Paste Template)'),
+  p(
+    'Use this sample job card format as a starting point. Copy it into Excel or Word, replace the bracketed text and remove anything you do not need. Keep the layout the same for every job so that cards are quick to read and compare.',
+  ),
+  {
+    type: 'table',
+    caption: 'Sample job card format for a service visit',
+    head: ['Section', 'Content'],
+    rows: [
+      ['Header', '[Business name and logo] | [Address] | [Phone, email]'],
+      ['Title', 'JOB CARD'],
+      ['Job card no. and date', 'JC-[year]-[number] | Date: [dd-mm-yyyy]'],
+      ['Customer', '[Name] | [Site address] | Contact: [name, phone]'],
+      ['Equipment', '[Type] | [Make and model] | [Capacity] | [Serial no.] | [Location]'],
+      ['Job type', '[Breakdown / Preventive service / Installation / AMC visit / Warranty]'],
+      ['Reported complaint', '[Customer’s description of the problem]'],
+      ['Diagnosis', '[Technician’s findings and readings]'],
+      ['Work performed', '[Steps carried out]'],
+      ['Parts used', 'No. | Part | Qty | Chargeable (Y/N) | Warranty (Y/N)'],
+      ['Technician and time', '[Name] | In: [hh:mm] | Out: [hh:mm]'],
+      ['Remarks / follow-up', '[Open issues and recommended next action]'],
+      ['Customer acceptance', 'Name: ______ | Signature: ______ | Date: ______'],
+      ['Billing status', '[Chargeable / Warranty / AMC / Free]'],
+    ],
+  },
+  h3('Job card format in Excel, Word and PDF'),
+  p(
+    'Most small businesses begin with a job card format in Excel because it stores many cards in one workbook and can total parts and hours. A job card format in Word suits a single printed sheet. For handing a copy to the customer or sharing by email, a job card format PDF is best because the layout stays fixed.',
+  ),
+  {
+    type: 'table',
+    caption: 'Excel, Word, PDF and software for job cards',
+    head: ['Format', 'Best for', 'Main drawback'],
+    rows: [
+      ['Excel', 'Many jobs, totals and simple reports', 'Hard to fill on a phone; formulas can break'],
+      ['Word', 'A printed one-page card', 'Cards are scattered across files and hard to search'],
+      ['PDF', 'Sharing a final copy with the customer', 'Not editable; created from another format'],
+      ['Software and mobile app', 'Live updates, photos, parts and sign-off', 'Needs setup and a subscription'],
+    ],
+  },
+  p(
+    'Whichever you choose, name each file with the job card number and keep one master copy so every technician uses the same fields.',
+  ),
+  h2('Job Card Format for AC, CCTV and Solar Service'),
+  p(
+    'The core job card format stays the same across trades. Each trade needs a few extra fields so the card carries the details that matter for that equipment.',
+  ),
+  h3('AC service job card'),
+  p(
+    'For air conditioners, link the card to the unit and its checklist. Our [AC service checklist guide](/blog/ac-service-checklist) lists what to inspect on each visit, and the job card records that it was done.',
+  ),
+  ul(
+    'Unit type (split, window, cassette, ducted), make, model, capacity in tons and location.',
+    'Readings taken, such as supply voltage, current draw and temperature drop, if your process requires them.',
+    'Checklist items completed, with notes on filters, coils, drain and gas.',
+    'Parts or gas used, and whether they were covered by warranty or AMC.',
+    'Next service due date for AMC customers.',
+  ),
+  h3('CCTV service job card'),
+  p(
+    'For CCTV, record the system as well as the fault, because a visit may touch cameras, the recorder, the cabling and the power supply.',
+  ),
+  ul(
+    'Number of cameras, recorder make and model, and storage capacity.',
+    'Which cameras or channels were affected and what was done.',
+    'Cabling, connector and power supply checks.',
+    'Recording and remote-viewing test result before leaving.',
+    'Recommendations, such as a camera replacement or storage upgrade.',
+  ),
+  h3('Solar service job card'),
+  p(
+    'For solar plants, the card should point to the system and record performance observations. It also helps for after-sales visits, as covered in our [solar after-sales service guide](/blog/solar-after-sales-service-management).',
+  ),
+  ul(
+    'System size in kW, panel and inverter make and model.',
+    'Inverter status or error codes found.',
+    'Panel cleaning or inspection done, and any shading or damage noted.',
+    'Readings noted, such as inverter output or generation on the day.',
+    'Warranty status and any claim raised.',
+  ),
+  h3('Vehicle and bike service job card format'),
+  p(
+    'Garages and workshops use the same structure with different details. A vehicle job card format records the registration number, make and model, odometer reading, customer complaints, work carried out, parts and labour, and the promised delivery date. A bike service job card format or two-wheeler service job card is a shorter version of the same card, usually with a fuel level, accessories check and a damage diagram.',
+  ),
+  h2('How to Fill a Job Card Step by Step'),
+  ul(
+    'Step 1: Create the job card when the job is booked and give it a unique number.',
+    'Step 2: Fill customer, site and equipment details before the technician leaves.',
+    'Step 3: Write the complaint in the customer’s own words.',
+    'Step 4: Record the diagnosis with readings before any part is replaced.',
+    'Step 5: Describe the work performed and list every part used.',
+    'Step 6: Note the time in and time out.',
+    'Step 7: Run the final test with the customer present and record the result.',
+    'Step 8: Get the customer’s name and signature, and mark the billing status.',
+    'Step 9: Return the card to the office the same day so billing can start.',
+  ),
+  h2('Common Job Card Mistakes'),
+  ul(
+    'Filling the card at the end of the day from memory, so details are missing.',
+    'Writing "AC not working" with no diagnosis or readings.',
+    'Not listing parts, which causes billing disputes and stock mismatches.',
+    'Missing customer signatures, which weakens warranty and payment follow-up.',
+    'Using a different format for each technician.',
+    'Letting cards pile up unscanned, so history is lost when a unit is serviced again.',
+    'Leaving billing status blank, so accounts do not know whether to charge.',
+  ),
+  p(
+    'If a job card was a quotation first, keep the scope consistent. Our [quotation format guide](/blog/quotation-format-for-service-businesses) shows how the offer and the job card line up.',
+  ),
+  h2('Paper Job Cards vs Digital Job Cards'),
+  p(
+    'Paper cards are easy to start with but easy to lose. Spreadsheets are searchable but awkward on a phone. A mobile app lets the technician fill in the card at the site, attach photos and capture the signature, while the office sees progress live. The right choice depends on your team size and how many jobs you run each day. For a broader comparison, see our [job card software guide](/blog/job-card-software-south-africa), which covers what to look for in a system.',
+  ),
+  h2('How FSMFlow Helps Service Businesses Manage Job Cards'),
+  p(
+    'The points below describe what FSMFlow documents on its product pages. FSMFlow organises the job record; it does not decide how you price or diagnose jobs.',
+  ),
+  ul(
+    'Jobs: [work order management software](/features/work-order-management-software) creates, assigns and tracks each job from request to completion, with checklists, parts, photos and service reports kept on the job.',
+    'Field updates: the [field service app](/features/field-service-app) lets technicians see their jobs, tick checklists, attach photos, record parts and get customer sign-off on site.',
+    'Equipment history: [asset management](/features/asset-management-software) keeps each unit’s visits, repairs and parts against the unit.',
+    'Quotations: [quotation software](/features/quotation-software) carries an accepted quote into the job.',
+  ),
+  p(
+    'To see how this replaces paper and spreadsheet job cards, explore [FSMFlow work order management](/features/work-order-management-software) or [book a demo](/demo).',
+  ),
+  h2('Frequently Asked Questions'),
+  ...JOB_CARD_FORMAT_FAQS.flatMap((f) => [h3(f.q), p(f.a)]),
+  h2('Conclusion'),
+  p(
+    'A reliable job card format gives every service job the same record: customer, equipment, complaint, diagnosis, work done, parts, time and sign-off. Start with the twelve core fields and the sample job card format above, add the extra lines your trade needs and make sure each card is completed on site and returned the same day.',
+  ),
+  p(
+    'When paper and spreadsheet job cards start to slow you down, explore [FSMFlow work order management](/features/work-order-management-software) or [book a demo](/demo).',
+  ),
+]
