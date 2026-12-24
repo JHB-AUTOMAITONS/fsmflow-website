@@ -9856,3 +9856,269 @@ export const JOB_CARD_FORMAT_ARTICLE: BlogBlock[] = [
     'When paper and spreadsheet job cards start to slow you down, explore [FSMFlow work order management](/features/work-order-management-software) or [book a demo](/demo).',
   ),
 ]
+
+/* -------------------------------------------------------------------------- */
+/* Work order format for service businesses                                    */
+/* -------------------------------------------------------------------------- */
+
+export const WORK_ORDER_FORMAT_FAQS: { q: string; a: string }[] = [
+  {
+    q: 'What is a work order format?',
+    a: 'A work order format is a standard layout for the instruction that tells a technician or contractor what job to do, where, for whom, by when and with what priority. It keeps every job request in the same structure so nothing is missed at dispatch.',
+  },
+  {
+    q: 'What should a work order include?',
+    a: 'A work order should include a work order number and date, customer and site details, equipment, job type, a clear description of the work, priority, scheduled date and time, the assigned technician, required parts or tools, and a status. Add sign-off fields if the same sheet is used to close the job.',
+  },
+  {
+    q: 'What is the difference between a work order and a job card?',
+    a: 'A work order is the instruction to carry out a job. A job card is the record of what was actually done on the visit. Many businesses combine them on one document, but keeping the terms separate makes the process clearer.',
+  },
+  {
+    q: 'What is the difference between a work order and a purchase order?',
+    a: 'A work order requests work to be done, for example a repair or service visit. A purchase order requests goods to be supplied and defines quantity and price. Some contract work orders also carry rates and payment terms, which makes them closer to a service order.',
+  },
+  {
+    q: 'What is a maintenance work order format?',
+    a: 'A maintenance work order format is a work order layout for repair, breakdown or preventive maintenance jobs. It records the asset, the fault or task, priority, assigned technician, scheduled time, parts needed and the status until the job is closed.',
+  },
+  {
+    q: 'Where can I get a sample work order format?',
+    a: 'You can copy the sample work order format in this guide into Excel or Word and replace the bracketed text. Keep the core fields fixed and add only the extra lines your trade needs, such as unit capacity for AC or camera count for CCTV.',
+  },
+  {
+    q: 'Is a work order format in Excel or Word better?',
+    a: 'Excel suits tracking many work orders with totals and filters. Word suits a single printed sheet. For emailing to a customer or contractor, save the final copy as a PDF so the layout and numbers cannot be edited by mistake.',
+  },
+  {
+    q: 'How do I create a work order format PDF?',
+    a: 'Build the work order in Excel or Word, lock the layout, then choose Save as PDF. Keep a blank PDF for printing and save each issued work order as a PDF named with its work order number.',
+  },
+  {
+    q: 'What is a work order format for a contractor?',
+    a: 'A contractor work order format is used by a client to assign work to a contractor. It lists the parties, the scope of work, rates or quantities, the work period, payment terms and key conditions. Because it can act as an agreement, have important terms reviewed by a qualified adviser.',
+  },
+  {
+    q: 'What priority levels should a work order have?',
+    a: 'Many service businesses use three or four levels such as emergency, high, normal and low, each with a target response time. Define each level in writing so dispatchers and technicians interpret it the same way.',
+  },
+  {
+    q: 'What statuses should a work order go through?',
+    a: 'A simple flow is open, scheduled, in progress, waiting for parts or approval, completed and closed. Fixed statuses let the office see where every job stands without calling technicians.',
+  },
+  {
+    q: 'How can software help with work orders?',
+    a: 'Software can create work orders from requests, assign them to technicians, keep checklists, parts and photos on the job, and show status to the office in real time. It removes retyping and lost paper, but it does not replace a clear process.',
+  },
+]
+
+export const WORK_ORDER_FORMAT_ARTICLE: BlogBlock[] = [
+  p(
+    'A work order format is a standard layout for the instruction that sends a technician to a job: what needs doing, where, for whom, by when and how urgently. Using one format for every request means the office never forgets a detail, technicians arrive with the right information and every job can be tracked from the first call to closure.',
+  ),
+  p(
+    'This guide is for owners, dispatchers and supervisors of AC, HVAC, CCTV, solar and other maintenance and field service businesses in India. It explains what a work order is, lists the fields a good work order format needs, gives a sample work order format you can copy into Excel or Word, shows how it changes for different trades and for contractor work, and covers priorities, statuses and common mistakes.',
+  ),
+  callout(
+    'Quick answer: a complete work order has twelve parts. Work order number and date, customer and site, equipment, job type, description of work, priority, schedule, assigned technician, parts and tools, instructions or checklist, status and approval. The sections below give each field with a ready sample.',
+  ),
+  h2('What Is a Work Order?'),
+  p(
+    'A work order is a written instruction to carry out a specific piece of work. In a service business it is created when a customer reports a fault, an AMC visit falls due or an installation is booked. It stays attached to the job until the work is done and checked.',
+  ),
+  p(
+    'A well-designed work order format helps three groups at once. The office gets a single record to schedule against, the technician gets everything needed to prepare and the customer gets a clear commitment on what will be done and when. For a wider look at the whole process, see our [field service work order management guide](/blog/field-service-work-order-management).',
+  ),
+  h3('Work order vs job card vs purchase order vs invoice'),
+  p(
+    'These four documents are often mixed up. Each answers a different question, so keep them distinct in your process:',
+  ),
+  {
+    type: 'table',
+    caption: 'How a work order differs from a job card, a purchase order and an invoice',
+    head: ['Document', 'Question it answers', 'Created by', 'When'],
+    rows: [
+      ['Work order', 'What job must be done, where and by when?', 'Office or dispatcher', 'When the job is booked'],
+      ['Job card', 'What was actually done on the visit?', 'Technician', 'During and after the visit'],
+      ['Purchase order', 'What goods are being ordered, at what price?', 'Buyer', 'Before supply'],
+      ['Invoice', 'What is owed for the work or goods?', 'Accounts', 'After completion'],
+    ],
+  },
+  p(
+    'The job card is the technician’s record of the visit. Our [job card format guide](/blog/job-card-format-for-service-businesses) shows how it lines up with the work order.',
+  ),
+  h2('Work Order Format: Fields Every Service Business Should Include'),
+  p(
+    'The right work order format is quick to fill in at the time of booking and complete enough that the technician does not need to call back for details. These twelve fields cover most service and maintenance businesses.',
+  ),
+  {
+    type: 'table',
+    caption: 'Core fields in a work order format and why each matters',
+    head: ['Field', 'What to record', 'Why it matters'],
+    rows: [
+      ['Work order number and date', 'A unique number such as WO-2026-0418 and the date raised', 'One reference for every conversation about the job'],
+      ['Customer and site', 'Name, site address, contact person and phone', 'Sends the technician to the right place and person'],
+      ['Equipment', 'Type, make, model, capacity and location', 'Lets the technician prepare parts and tools'],
+      ['Job type', 'Breakdown, preventive service, installation, AMC visit or warranty', 'Drives priority, billing and checklists'],
+      ['Description of work', 'The complaint or task in clear words', 'Sets exactly what the visit is for'],
+      ['Priority', 'Emergency, high, normal or low', 'Decides who goes first and how fast'],
+      ['Schedule', 'Planned date and time window', 'Lets customer and technician plan'],
+      ['Assigned technician', 'Name and contact of the person responsible', 'Clear ownership of the job'],
+      ['Parts and tools', 'Items to carry, with quantities', 'Avoids repeat visits for missing parts'],
+      ['Instructions or checklist', 'Steps or safety notes specific to the site or equipment', 'Keeps the work consistent and safe'],
+      ['Status', 'Open, scheduled, in progress, waiting, completed, closed', 'Shows progress without phone calls'],
+      ['Approval and sign-off', 'Who authorised the work and who accepted it', 'Confirms the job was agreed and completed'],
+    ],
+  },
+  h2('Sample Work Order Format (Copy-Paste Template)'),
+  p(
+    'Use this sample work order format as a starting point. Copy it into Excel or Word, replace the bracketed text and delete anything you do not need. Keep the layout the same for every job so work orders are fast to read and compare.',
+  ),
+  {
+    type: 'table',
+    caption: 'Sample work order format for a service or maintenance job',
+    head: ['Section', 'Content'],
+    rows: [
+      ['Header', '[Business name and logo] | [Address] | [Phone, email]'],
+      ['Title', 'WORK ORDER'],
+      ['Work order no. and date', 'WO-[year]-[number] | Raised on: [dd-mm-yyyy]'],
+      ['Customer', '[Name] | [Site address] | Contact: [name, phone]'],
+      ['Equipment', '[Type] | [Make and model] | [Capacity] | [Location]'],
+      ['Job type', '[Breakdown / Preventive service / Installation / AMC visit / Warranty]'],
+      ['Description of work', '[Complaint or task in clear words]'],
+      ['Priority', '[Emergency / High / Normal / Low]'],
+      ['Scheduled for', '[Date] | [Time window]'],
+      ['Assigned to', '[Technician name] | [Phone]'],
+      ['Parts and tools needed', 'No. | Item | Qty'],
+      ['Instructions', '[Checklist, safety notes, access details]'],
+      ['Status', '[Open / Scheduled / In progress / Waiting / Completed / Closed]'],
+      ['Authorised by / accepted by', 'Authorised: [name] | Accepted by customer: ______ | Date: ______'],
+    ],
+  },
+  h3('Work order format in Excel, Word and PDF'),
+  p(
+    'A work order format in Excel is the most common starting point, because one workbook can hold many work orders and be filtered by status, technician or date. A work order format in Word suits a single printed sheet that a technician carries. A work order format PDF is what you send to a customer or contractor, since the layout stays fixed.',
+  ),
+  {
+    type: 'table',
+    caption: 'Excel, Word, PDF and software for work orders',
+    head: ['Format', 'Best for', 'Main drawback'],
+    rows: [
+      ['Excel', 'Tracking many work orders with filters and totals', 'Awkward on a phone; formulas can break'],
+      ['Word', 'A single printed work order', 'Orders are scattered across files and hard to search'],
+      ['PDF', 'Sending the final copy to a customer or contractor', 'Not editable; created from another format'],
+      ['Software and mobile app', 'Live status, assignments, photos, parts and sign-off', 'Needs setup and a subscription'],
+    ],
+  },
+  p(
+    'Whichever you use, number every work order, keep one master copy and name each saved file with the work order number.',
+  ),
+  h2('Maintenance Work Order Format for AC, CCTV and Solar'),
+  p(
+    'The core work order format stays the same across trades. Each trade needs a few extra lines so the technician arrives prepared. A maintenance work order format is simply the core format plus the equipment-specific details below.',
+  ),
+  h3('AC and HVAC work orders'),
+  ul(
+    'Unit type (split, window, cassette, ducted), make, model, capacity and exact location.',
+    'The complaint as reported: no cooling, leakage, noise, error code or tripping.',
+    'Last service date and AMC or warranty status, so billing is clear before the visit.',
+    'Likely parts and gas to carry. The [AC service checklist](/blog/ac-service-checklist) lists what to inspect on a routine visit.',
+  ),
+  h3('CCTV work orders'),
+  ul(
+    'Number of cameras, recorder make and model, and storage capacity.',
+    'Which cameras or channels are affected and since when.',
+    'Access details, such as site timings and who holds the recorder password.',
+    'Whether the visit is a fault, a scheduled maintenance visit or an extension.',
+  ),
+  h3('Solar work orders'),
+  ul(
+    'System size in kW, panel and inverter make and model.',
+    'Inverter status or error code reported by the customer.',
+    'Roof or site access and safety requirements.',
+    'Warranty status and any previous visits on the same system.',
+  ),
+  h2('Work Order Format for Contractor and Construction Work'),
+  p(
+    'In India, "work order" is also used for the document a client issues to assign work to a contractor, such as a construction work order format or a civil work order format. This is closer to a short agreement than a dispatch instruction, so it carries commercial terms.',
+  ),
+  ul(
+    'Parties: the client and the contractor, with addresses and contact details.',
+    'Scope of work: the work described clearly, with the site and any drawings or specifications referred to.',
+    'Quantities and rates: items, units, rates and the total value of the order.',
+    'Work period: start date, completion date and any milestones.',
+    'Payment terms: advance, running bills or milestone payments, with tax deductions as applicable.',
+    'Key conditions: quality requirements, defect liability, safety rules and termination terms.',
+    'Signatures: authorised signatories of both parties with date.',
+  ),
+  p(
+    'This is a general outline. Because a contractor work order can act as a legal agreement, have important terms reviewed by a qualified adviser before use.',
+  ),
+  h2('Work Order Priorities and Statuses'),
+  p(
+    'Two fields turn a work order from a document into a working tool: priority and status. Define both in writing so everyone reads them the same way.',
+  ),
+  {
+    type: 'table',
+    caption: 'Example priority levels and statuses for work orders',
+    head: ['Item', 'Value', 'Suggested meaning'],
+    rows: [
+      ['Priority', 'Emergency', 'Safety risk or total shutdown; respond first'],
+      ['Priority', 'High', 'Major loss of service; target same day'],
+      ['Priority', 'Normal', 'Standard repair or service; scheduled in turn'],
+      ['Priority', 'Low', 'Minor or cosmetic; fit in around other work'],
+      ['Status', 'Open / Scheduled', 'Raised but not started, or booked with a time'],
+      ['Status', 'In progress / Waiting', 'Technician working, or paused for parts or approval'],
+      ['Status', 'Completed / Closed', 'Work done, then checked and billed'],
+    ],
+  },
+  p(
+    'Set your own response targets for each priority. The table shows common meanings, not a standard.',
+  ),
+  h2('How to Create a Work Order Step by Step'),
+  ul(
+    'Step 1: Capture the request with customer, site, equipment and the complaint in the customer’s words.',
+    'Step 2: Choose the job type and priority.',
+    'Step 3: Check equipment history and AMC or warranty status.',
+    'Step 4: Pick a technician with the right skills and a free slot.',
+    'Step 5: Add the parts, tools and checklist the technician should carry.',
+    'Step 6: Confirm the schedule with the customer and send the details to the technician.',
+    'Step 7: Update the status as the job moves and record any delay reason.',
+    'Step 8: On completion, collect the sign-off and hand over to billing.',
+  ),
+  h2('Common Work Order Mistakes'),
+  ul(
+    'Vague descriptions such as "AC not working" with no symptoms or error code.',
+    'No priority, so urgent and routine jobs compete for the same slot.',
+    'Not recording equipment details, which sends technicians without the right parts.',
+    'Keeping work orders on scattered notes and WhatsApp messages instead of one numbered record.',
+    'Never updating the status, so the office has to phone technicians for progress.',
+    'Closing the work order without sign-off or a check of the result.',
+    'Using different formats for different dispatchers.',
+  ),
+  p(
+    'If the job began as a price offer, keep the scope consistent with the original quote. Our [quotation format guide](/blog/quotation-format-for-service-businesses) shows how to write it. When the job is done, the customer-facing summary is covered in our [service report format guide](/blog/service-report-format-ac-cctv-solar).',
+  ),
+  h2('How FSMFlow Helps Service Businesses Manage Work Orders'),
+  p(
+    'The points below describe what FSMFlow documents on its product pages. FSMFlow organises the job record; it does not diagnose faults or decide your priorities.',
+  ),
+  ul(
+    'Work orders: [work order management software](/features/work-order-management-software) creates, assigns and tracks service jobs from request to completion, with checklists, parts, photos and service reports kept on the job.',
+    'Field updates: the [field service app](/features/field-service-app) lets technicians see their assigned jobs, tick checklists, attach photos, record parts and get customer sign-off on site.',
+    'Equipment history: [asset management](/features/asset-management-software) keeps each unit’s visits, repairs and parts against the unit.',
+    'Quotations: [quotation software](/features/quotation-software) carries an approved quote into a job.',
+  ),
+  p(
+    'To see how this replaces spreadsheets and paper work orders, explore [FSMFlow work order management](/features/work-order-management-software) or [book a demo](/demo).',
+  ),
+  h2('Frequently Asked Questions'),
+  ...WORK_ORDER_FORMAT_FAQS.flatMap((f) => [h3(f.q), p(f.a)]),
+  h2('Conclusion'),
+  p(
+    'A reliable work order format gives every job the same structure: who it is for, what equipment is involved, what must be done, how urgent it is, who is assigned and what status it has reached. Start with the twelve core fields and the sample work order format above, add the lines your trade needs and define your priorities and statuses in writing.',
+  ),
+  p(
+    'When spreadsheets and paper begin to slow you down, explore [FSMFlow work order management](/features/work-order-management-software) or [book a demo](/demo).',
+  ),
+]

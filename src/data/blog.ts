@@ -1,5 +1,5 @@
 import { AirVent, ClipboardCheck, BarChart3, FileText, Briefcase, Cctv, ClipboardList, Compass, FileSignature, HardHat, Navigation, Package, ReceiptText, Route, Smartphone, SunMedium, Users, Wrench, TriangleAlert, Calculator, type LucideIcon } from 'lucide-react'
-import { CCTV_ARTICLE, CONSTRUCTION_ARTICLE, HVAC_ARTICLE, SERVICE_BUSINESS_ARTICLE, SOLAR_ARTICLE, CMMS_ARTICLE, MOBILE_FSM_ARTICLE, SERVICE_CONTRACT_ARTICLE, SERVICE_REPORT_FORMAT_ARTICLE, SERVICE_REQUEST_MANAGEMENT_ARTICLE, AC_SERVICE_SOFTWARE_ARTICLE, TECHNICIAN_SCHEDULING_ARTICLE, SOLAR_SOFTWARE_BUYERS_ARTICLE, CCTV_PROJECT_MANAGEMENT_ARTICLE, INDUSTRIAL_MAINTENANCE_ARTICLE, WEB_MAINTENANCE_NIGERIA_ARTICLE, DISPATCH_SOFTWARE_ARTICLE, PREVENTIVE_MAINTENANCE_ARTICLE, WHAT_IS_FSM_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_FAQS, FIELD_WORKFORCE_ARTICLE, FIELD_WORKFORCE_FAQS, CONTRACT_MANAGEMENT_ARTICLE, CONTRACT_MANAGEMENT_FAQS, SOLAR_FSM_ARTICLE, SOLAR_FSM_FAQS, FSA_ARTICLE, FSA_FAQS, JOB_CARD_ARTICLE, JOB_CARD_FAQS, WORK_ORDER_ARTICLE, WORK_ORDER_FAQS, CSRM_ARTICLE, CSRM_FAQS, AC_SRI_LANKA_ARTICLE, AC_SRI_LANKA_FAQS, FM_SINGAPORE_ARTICLE, FM_SINGAPORE_FAQS, HVAC_INVENTORY_ARTICLE, HVAC_INVENTORY_FAQS, SOLAR_ASM_ARTICLE, SOLAR_ASM_FAQS, CMMS_INDIA_ARTICLE, CMMS_INDIA_FAQS, FSR_ARTICLE, FSR_FAQS, FSMC_ARTICLE, FSMC_FAQS, HVAC_AMC_PRICING_ARTICLE, HVAC_AMC_PRICING_FAQS, AC_SERVICE_CHECKLIST_ARTICLE, AC_SERVICE_CHECKLIST_FAQS, HVAC_FTFR_ARTICLE, HVAC_FTFR_FAQS, QUOTATION_FORMAT_ARTICLE, QUOTATION_FORMAT_FAQS, JOB_CARD_FORMAT_ARTICLE, JOB_CARD_FORMAT_FAQS } from './blogArticles'
+import { CCTV_ARTICLE, CONSTRUCTION_ARTICLE, HVAC_ARTICLE, SERVICE_BUSINESS_ARTICLE, SOLAR_ARTICLE, CMMS_ARTICLE, MOBILE_FSM_ARTICLE, SERVICE_CONTRACT_ARTICLE, SERVICE_REPORT_FORMAT_ARTICLE, SERVICE_REQUEST_MANAGEMENT_ARTICLE, AC_SERVICE_SOFTWARE_ARTICLE, TECHNICIAN_SCHEDULING_ARTICLE, SOLAR_SOFTWARE_BUYERS_ARTICLE, CCTV_PROJECT_MANAGEMENT_ARTICLE, INDUSTRIAL_MAINTENANCE_ARTICLE, WEB_MAINTENANCE_NIGERIA_ARTICLE, DISPATCH_SOFTWARE_ARTICLE, PREVENTIVE_MAINTENANCE_ARTICLE, WHAT_IS_FSM_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_FAQS, FIELD_WORKFORCE_ARTICLE, FIELD_WORKFORCE_FAQS, CONTRACT_MANAGEMENT_ARTICLE, CONTRACT_MANAGEMENT_FAQS, SOLAR_FSM_ARTICLE, SOLAR_FSM_FAQS, FSA_ARTICLE, FSA_FAQS, JOB_CARD_ARTICLE, JOB_CARD_FAQS, WORK_ORDER_ARTICLE, WORK_ORDER_FAQS, CSRM_ARTICLE, CSRM_FAQS, AC_SRI_LANKA_ARTICLE, AC_SRI_LANKA_FAQS, FM_SINGAPORE_ARTICLE, FM_SINGAPORE_FAQS, HVAC_INVENTORY_ARTICLE, HVAC_INVENTORY_FAQS, SOLAR_ASM_ARTICLE, SOLAR_ASM_FAQS, CMMS_INDIA_ARTICLE, CMMS_INDIA_FAQS, FSR_ARTICLE, FSR_FAQS, FSMC_ARTICLE, FSMC_FAQS, HVAC_AMC_PRICING_ARTICLE, HVAC_AMC_PRICING_FAQS, AC_SERVICE_CHECKLIST_ARTICLE, AC_SERVICE_CHECKLIST_FAQS, HVAC_FTFR_ARTICLE, HVAC_FTFR_FAQS, QUOTATION_FORMAT_ARTICLE, QUOTATION_FORMAT_FAQS, JOB_CARD_FORMAT_ARTICLE, JOB_CARD_FORMAT_FAQS, WORK_ORDER_FORMAT_ARTICLE, WORK_ORDER_FORMAT_FAQS } from './blogArticles'
 
 /**
  * Blog content model.
@@ -941,6 +941,32 @@ export const BLOG_POSTS: BlogPost[] = [
     supports: '/features/work-order-management-software',
     body: JOB_CARD_FORMAT_ARTICLE,
     faqs: JOB_CARD_FORMAT_FAQS,
+  },
+  {
+    slug: 'work-order-format-for-service-businesses',
+    title: 'Work Order Format for Service Businesses: Sample, Template and Checklist',
+    seoTitle: 'Work Order Format for Service Businesses: Sample & Template',
+    seoDescription:
+      'Use this work order format for service businesses: fields to include, a copy-paste sample, and AC, CCTV, solar and contractor work order variations.',
+    excerpt:
+      'What a work order is, the fields every work order format needs, a copy-paste sample for Excel or Word, and how it changes for maintenance and contractor work.',
+    category: 'Service Management',
+    readMinutes: 13,
+    status: 'published',
+    icon: ClipboardCheck,
+    accent: 'brand',
+    image: {
+      src: '/blog-images/work-order-format-for-service-businesses.webp',
+      alt: 'Illustration of a work order sheet showing customer, site, priority, equipment, task checklist, parts used and customer sign-off',
+    },
+    publishedAt: '2026-12-24',
+    updatedAt: '2026-12-24',
+    author: 'FSMFlow Team',
+    primaryKeyword: 'Work Order Format',
+    secondaryKeywords: ['sample work order format', 'work order format in Excel', 'work order format in Word', 'work order format PDF', 'maintenance work order format', 'construction work order format', 'civil work order format', 'work order format for contractor', 'job card', 'purchase order'],
+    supports: '/features/work-order-management-software',
+    body: WORK_ORDER_FORMAT_ARTICLE,
+    faqs: WORK_ORDER_FORMAT_FAQS,
   },
   {
     slug: 'run-amc-renewals-without-spreadsheets',
