@@ -10122,3 +10122,245 @@ export const WORK_ORDER_FORMAT_ARTICLE: BlogBlock[] = [
     'When spreadsheets and paper begin to slow you down, explore [FSMFlow work order management](/features/work-order-management-software) or [book a demo](/demo).',
   ),
 ]
+
+/* -------------------------------------------------------------------------- */
+/* AMC management software                                                     */
+/* -------------------------------------------------------------------------- */
+
+export const AMC_SOFTWARE_FAQS: { q: string; a: string }[] = [
+  {
+    q: 'What is AMC management software?',
+    a: 'AMC management software is a system that records annual maintenance contracts, the units each one covers, the visits promised, the visits completed and the renewal date. It schedules visits, reminds your team before they are due and flags contracts nearing expiry so renewals are not missed.',
+  },
+  {
+    q: 'What does AMC stand for?',
+    a: 'AMC stands for annual maintenance contract. It is an agreement where a customer pays a fixed fee and the service company provides scheduled preventive visits, and sometimes breakdown support or parts, over a contract period usually of one year.',
+  },
+  {
+    q: 'Who needs AMC management software?',
+    a: 'Any business that sells recurring service contracts needs it, such as AC and HVAC companies, CCTV installers, lift and elevator service firms, solar service companies, IT hardware support and water purifier service providers. The more contracts you hold, the harder they are to track by memory or spreadsheet.',
+  },
+  {
+    q: 'What features should AMC software have?',
+    a: 'Look for a contract record with units covered, visit scheduling from the contract, reminders before visits, visit logging with checklists and reports, renewal alerts, warranty tracking, links to customers and equipment, and reports showing contracts due and visits pending.',
+  },
+  {
+    q: 'What is the difference between comprehensive and non-comprehensive AMC?',
+    a: 'A comprehensive AMC usually covers parts as well as labour, subject to the terms written in the contract. A non-comprehensive AMC covers labour and scheduled visits, while parts are charged separately. Exact inclusions vary, so the contract must state them clearly.',
+  },
+  {
+    q: 'How is AMC software different from Excel?',
+    a: 'Excel stores contract details but does not remind anyone, schedule visits or link a visit to a technician. AMC software turns each contract into scheduled jobs, shows visits used and remaining, and raises renewal alerts, so the sheet is no longer the only thing holding the process together.',
+  },
+  {
+    q: 'Can AMC management software schedule service visits automatically?',
+    a: 'It can lay out the year’s visits from the contract details, such as start date and visits per year, and show each one on the schedule. A dispatcher still assigns a technician and confirms the time with the customer.',
+  },
+  {
+    q: 'How does AMC software help with renewals?',
+    a: 'It flags contracts approaching their end date so your team can quote the renewal while the customer is still covered. Renewals are some of the most predictable revenue a service business has, and early alerts give time to follow up.',
+  },
+  {
+    q: 'Is there HVAC AMC management software?',
+    a: 'Yes. HVAC AMC management software handles contracts for split, cassette and ducted air conditioners, with units, visit counts, checklists and service history on one record. The same approach works for CCTV, lift and solar contracts.',
+  },
+  {
+    q: 'How do I choose the best AMC management software in India?',
+    a: 'List your must-have features, test whether visits and renewals are easy to set up for your own contracts, check that technicians can use it on a phone, confirm support and onboarding, and ask for a demo using your real contract data before you commit.',
+  },
+  {
+    q: 'Can AMC software track warranty as well?',
+    a: 'Many systems do. Tracking warranty and AMC on the same unit lets the technician and the office see at once whether a failure is covered by warranty, covered by a contract or chargeable.',
+  },
+  {
+    q: 'How long does it take to set up AMC software?',
+    a: 'The time depends on how many contracts and units you have to enter and how clean your existing records are. A sensible approach is to start with your active contracts and the next renewals, then add older records gradually.',
+  },
+]
+
+export const AMC_SOFTWARE_ARTICLE: BlogBlock[] = [
+  p(
+    'AMC management software is a system that keeps every annual maintenance contract in one place: the customer, the units covered, the visits promised, the visits already done and the date the contract ends. It reminds your team before each visit is due and warns you before a contract lapses, so recurring revenue stops depending on someone’s memory.',
+  ),
+  p(
+    'This guide is for owners and operations heads of AC, HVAC, CCTV, lift, solar and other service businesses in India that sell maintenance contracts. It explains what AMC management software is, the features that matter, how it works from contract to renewal, how it differs from an Excel sheet, and how to choose the best AMC management software for your business.',
+  ),
+  callout(
+    'Quick answer: good AMC management software records the contract and units covered, schedules the year’s visits, reminds the team before each one, logs every completed visit against the contract and alerts you before renewal. If a tool cannot do those five things for your own contracts, keep looking.',
+  ),
+  h2('What Is AMC Management Software?'),
+  p(
+    'An annual maintenance contract (AMC) is an agreement in which a customer pays a fixed fee and the service company carries out scheduled preventive visits, and often breakdown support, over a contract period. AMC management software is the system that runs those contracts day to day.',
+  ),
+  p(
+    'Instead of a spreadsheet listing contract dates, each contract becomes a record connected to the customer, the equipment and the jobs created from it. Each scheduled visit shows up on the calendar like any other job, gets a technician and a checklist, and counts against the contract once it is done.',
+  ),
+  h3('Comprehensive vs non-comprehensive AMC'),
+  p(
+    'Contracts differ in what they include, and the software should record which type applies so billing and expectations stay clear:',
+  ),
+  {
+    type: 'table',
+    caption: 'Comprehensive and non-comprehensive AMC compared',
+    head: ['Type', 'What it usually covers', 'What is usually charged separately'],
+    rows: [
+      ['Comprehensive AMC', 'Scheduled visits, labour and parts as listed in the contract', 'Items the contract excludes, such as misuse or damage'],
+      ['Non-comprehensive AMC', 'Scheduled visits and labour', 'Parts and consumables'],
+      ['Preventive-only AMC', 'A fixed number of preventive visits', 'Breakdown calls, parts and extra visits'],
+    ],
+  },
+  p(
+    'These are common patterns, not a standard. Always write the exact inclusions and exclusions into the contract. For pricing, see our [HVAC AMC pricing guide](/blog/hvac-amc-pricing-guide).',
+  ),
+  h2('Why Service Businesses Need AMC Management Software'),
+  p(
+    'Contracts are easy to sell and surprisingly easy to mismanage. The same problems appear in almost every service company that tracks AMCs on paper or in a spreadsheet:',
+  ),
+  ul(
+    'Visits are missed, so a quarterly contract quietly becomes a once-a-year visit and the customer notices.',
+    'Renewals lapse, because nobody was alerted before the end date and the customer has already moved to another vendor.',
+    'Coverage is unclear. When a unit fails, nobody can say quickly whether it is under warranty, under AMC or chargeable.',
+    'Visit history is scattered across notebooks, WhatsApp messages and individual phones.',
+    'The owner cannot see how many contracts are due this month or how many visits are pending.',
+    'Technician workload is unpredictable, because scheduled visits were never planned ahead.',
+  ),
+  p(
+    'Our guide to [service contract management software](/blog/service-contract-management-software) covers the wider contract picture. This article focuses on the AMC-specific tools and how to choose them.',
+  ),
+  h3('AMC software vs Excel'),
+  {
+    type: 'table',
+    caption: 'AMC management in a spreadsheet vs in AMC software',
+    head: ['Task', 'Excel or paper', 'AMC management software'],
+    rows: [
+      ['Store contract details', 'Yes, in rows and columns', 'Yes, as a record linked to customer and units'],
+      ['Schedule the year’s visits', 'Manual, copied into a calendar', 'Laid out from the contract and shown on the schedule'],
+      ['Remind before a visit', 'Depends on someone remembering', 'Upcoming visits are flagged in advance'],
+      ['Show visits used and remaining', 'Manual count', 'Updated as each visit is completed'],
+      ['Alert before renewal', 'Needs a manual date check', 'Contracts nearing expiry are flagged'],
+      ['Keep visit reports', 'Separate files or paper', 'Checklist and report saved against the visit'],
+    ],
+  },
+  h2('Key Features of AMC Management Software'),
+  p(
+    'Features differ between products, but these are the capabilities that decide whether AMC software actually saves time. Use them as a checklist when you compare options.',
+  ),
+  {
+    type: 'table',
+    caption: 'Key features of AMC management software and why each matters',
+    head: ['Feature', 'What it does', 'Why it matters'],
+    rows: [
+      ['Contract record', 'Stores customer, units covered, visits per year, start and end dates and value', 'One place to read the whole contract'],
+      ['Unit linkage', 'Connects the contract to specific equipment', 'Shows exactly what is covered'],
+      ['Visit scheduling', 'Lays out the year’s visits from the contract', 'Prevents visits from being forgotten'],
+      ['Visit reminders', 'Flags upcoming visits ahead of time', 'Lets you plan technicians and parts'],
+      ['Visit logging', 'Records the checklist, report and parts for each visit', 'Builds service history and proof of work'],
+      ['Visits used and remaining', 'Counts completed against promised visits', 'Shows contract status at a glance'],
+      ['Renewal alerts', 'Flags contracts approaching expiry', 'Protects recurring revenue'],
+      ['Warranty tracking', 'Records warranty alongside AMC on each unit', 'Clarifies what is covered when a unit fails'],
+      ['Reports', 'Lists contracts due, visits pending and contracts by customer', 'Gives the owner visibility'],
+    ],
+  },
+  h2('How AMC Management Software Works: From Contract to Renewal'),
+  p('A typical contract life cycle in AMC software follows these steps:'),
+  ul(
+    'Step 1: Create the contract with customer, units covered, visits per year, start and end dates and contract value.',
+    'Step 2: Lay out the scheduled visits across the contract period so each one appears on the calendar.',
+    'Step 3: Assign a technician to each visit, with a checklist for the equipment type.',
+    'Step 4: The team is reminded before each visit is due.',
+    'Step 5: The technician completes the visit, records parts and notes and gets customer sign-off.',
+    'Step 6: The completed visit is logged against the contract, so visits used and remaining stay current.',
+    'Step 7: The contract is flagged as it nears its end date and the renewal is quoted.',
+    'Step 8: Once the customer agrees, the renewed contract starts the cycle again.',
+  ),
+  p(
+    'The visits themselves are ordinary jobs, so they follow the same job record described in our [work order format guide](/blog/work-order-format-for-service-businesses) and [job card format guide](/blog/job-card-format-for-service-businesses).',
+  ),
+  h2('AMC Management Software for AC, CCTV, Lift and Solar Businesses'),
+  p(
+    'The core contract features are the same across trades. Each trade adds details that the software should let you record against the unit or contract.',
+  ),
+  h3('HVAC AMC management software'),
+  p(
+    'HVAC AMC management software handles contracts for split, cassette, ducted and VRF systems. Clinics, offices and housing societies often sign quarterly contracts covering several units, so the record needs unit count, location and visit frequency. Our [HVAC technician management guide](/blog/hvac-technician-management-amc-renewals) shows how this fits daily operations.',
+  ),
+  h3('CCTV AMC software'),
+  p(
+    'For CCTV, the contract usually covers cameras, a recorder and cabling. The record should show the camera count, recorder details and visit frequency. See our [CCTV AMC format guide](/blog/cctv-amc-format-installation-service-renewals) for what a contract should say.',
+  ),
+  h3('Lift and elevator AMC'),
+  p(
+    'Lift service companies run recurring maintenance contracts with strict visit schedules. If you service lifts, check that the software can record each lift as a unit, schedule visits per contract and keep a visit history for each one.',
+  ),
+  h3('Solar AMC'),
+  p(
+    'Solar service contracts typically cover periodic inspection and cleaning of panels and inverter checks. Record the system size and equipment on the unit and schedule visits from the contract. For project-side workflows, see our [solar after-sales service guide](/blog/solar-after-sales-service-management).',
+  ),
+  h2('How to Choose the Best AMC Management Software in India'),
+  p(
+    'There is no single best AMC management software for every business. The best choice is the one that fits your contracts, your team and your budget. Use these questions to compare options.',
+  ),
+  {
+    type: 'table',
+    caption: 'Questions to ask when choosing AMC management software',
+    head: ['Question', 'What to look for'],
+    rows: [
+      ['Can it record my contract types?', 'Visits per year, units covered, start and end dates, contract value and notes on inclusions'],
+      ['Does it schedule visits from the contract?', 'The year’s visits appear on the schedule without retyping'],
+      ['Will my team get reminders?', 'Upcoming visits and renewals are flagged in advance'],
+      ['Can technicians use it on a phone?', 'Checklists, photos, parts and sign-off from the site'],
+      ['Does it link contracts to equipment and history?', 'Coverage and visit history appear on the unit'],
+      ['Can it handle warranty too?', 'Warranty and AMC status visible on the same unit'],
+      ['Can I quote renewals easily?', 'Quotations connect to the contract and the customer'],
+      ['What are support and onboarding like?', 'Help with importing existing contracts and training the team'],
+      ['Can I try it with my own data?', 'A demo or trial using your real contracts'],
+    ],
+  },
+  p(
+    'Be cautious about tools that only store dates. A list of expiry dates is a spreadsheet with a different logo. For a wider checklist, read our guide to [choosing AC service management software](/blog/how-to-choose-ac-service-management-software).',
+  ),
+  h2('How to Set Up AMC Management Software'),
+  ul(
+    'Step 1: Collect your active contracts, with customer, units, visit count, dates and value.',
+    'Step 2: Clean the data. Fix duplicate customers, missing end dates and unclear unit lists.',
+    'Step 3: Enter active contracts first, starting with those renewing soonest.',
+    'Step 4: Attach the equipment covered by each contract.',
+    'Step 5: Lay out the scheduled visits and assign technicians for the next quarter.',
+    'Step 6: Train technicians to complete the checklist and sign-off on the phone.',
+    'Step 7: Review contracts due and visits pending every week.',
+  ),
+  h2('Common Mistakes When Managing AMCs'),
+  ul(
+    'Selling a contract with vague inclusions, which leads to arguments about what is covered.',
+    'Not scheduling visits at the start of the contract, so they bunch up near the end.',
+    'Tracking contracts in one file and visit history in another.',
+    'Waiting until the last week to approach a customer about renewal.',
+    'Not recording parts used during visits, so the cost of the contract is unknown.',
+    'Skipping sign-off, which weakens your position if the customer disputes a visit.',
+    'Choosing software on price alone without testing it on real contracts.',
+  ),
+  h2('How FSMFlow Helps Service Businesses Manage AMC Contracts'),
+  p(
+    'The points below describe what FSMFlow documents on its product pages. FSMFlow organises contracts and visits; it does not set your contract prices or guarantee renewals.',
+  ),
+  ul(
+    'Contract records: [warranty and AMC management](/features/warranty-management-software) stores units covered, visits per year, start and end dates and contract value on one AMC record.',
+    'Scheduled visits: the year’s service visits are laid out from the contract and assigned like any other job.',
+    'Renewal alerts: contracts and warranties nearing their end are flagged in advance so you can quote the renewal before cover lapses.',
+    'Visit tracking: each completed visit is recorded with its checklist and report, so the contract shows visits used and remaining.',
+    'Equipment history: [asset management](/features/asset-management-software) keeps warranty status and service history on each unit.',
+    'Jobs and renewals: visits run through [work order management](/features/work-order-management-software) and renewals can be prepared with [quotation software](/features/quotation-software).',
+  ),
+  p(
+    'To see how this works for your own contracts, explore [FSMFlow warranty and AMC management](/features/warranty-management-software), see the [HVAC field service solution](/solutions/hvac-field-service-software) or [book a demo](/demo).',
+  ),
+  h2('Frequently Asked Questions'),
+  ...AMC_SOFTWARE_FAQS.flatMap((f) => [h3(f.q), p(f.a)]),
+  h2('Conclusion'),
+  p(
+    'AMC management software turns annual maintenance contracts from a list of dates into a managed process: a contract record, scheduled visits, reminders, visit logging and renewal alerts. It is most valuable when you hold many contracts and cannot afford missed visits or lapsed renewals.',
+  ),
+  p(
+    'Start by listing what your contracts need, compare tools using the questions above and test the shortlist with your own data. To see how FSMFlow handles AMC contracts, visit [warranty and AMC management](/features/warranty-management-software) or [book a demo](/demo).',
+  ),
+]
