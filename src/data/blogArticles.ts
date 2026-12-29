@@ -10364,3 +10364,238 @@ export const AMC_SOFTWARE_ARTICLE: BlogBlock[] = [
     'Start by listing what your contracts need, compare tools using the questions above and test the shortlist with your own data. To see how FSMFlow handles AMC contracts, visit [warranty and AMC management](/features/warranty-management-software) or [book a demo](/demo).',
   ),
 ]
+
+/* -------------------------------------------------------------------------- */
+/* Preventive maintenance software                                             */
+/* -------------------------------------------------------------------------- */
+
+export const PM_SOFTWARE_FAQS: { q: string; a: string }[] = [
+  {
+    q: 'What is preventive maintenance software?',
+    a: 'Preventive maintenance software is a system that schedules routine servicing before equipment fails. It records the equipment, sets the service interval, creates the visits, reminds the team, collects a checklist and report for each visit and keeps the service history for every unit.',
+  },
+  {
+    q: 'What is preventive maintenance?',
+    a: 'Preventive maintenance is planned, routine servicing carried out on a schedule to find and fix small problems before they become breakdowns. Examples include cleaning AC filters and coils, checking CCTV recorders and cabling, and inspecting solar panels and inverters.',
+  },
+  {
+    q: 'What is the difference between preventive and reactive maintenance?',
+    a: 'Preventive maintenance happens on a plan, before a fault appears. Reactive maintenance happens after a failure, when the customer calls. Preventive work costs time up front but usually reduces emergency breakdown calls and unplanned downtime.',
+  },
+  {
+    q: 'What is the difference between preventive and predictive maintenance?',
+    a: 'Preventive maintenance follows a fixed schedule, such as every three months. Predictive maintenance uses condition data, such as sensor readings, to decide when servicing is needed. Many service businesses start with preventive scheduling because it needs no sensors.',
+  },
+  {
+    q: 'What features should preventive maintenance software have?',
+    a: 'Look for equipment records, recurring service schedules, automatic visit creation, reminders, technician assignment, checklists, parts and photo capture, customer sign-off, service history per unit, overdue tracking and reports showing visits due and completed.',
+  },
+  {
+    q: 'Is preventive maintenance software the same as CMMS?',
+    a: 'They overlap. A CMMS is a broader system built mainly for maintenance teams managing assets inside their own plant or building. Preventive maintenance software for service businesses focuses on scheduling and recording visits at customer sites. Choose by who owns the equipment.',
+  },
+  {
+    q: 'Who needs preventive maintenance software?',
+    a: 'Service companies that visit customer equipment on a schedule need it, such as AC and HVAC contractors, CCTV installers, lift service firms and solar service companies. Facility teams that manage their own assets may prefer a CMMS.',
+  },
+  {
+    q: 'Is there HVAC preventive maintenance software?',
+    a: 'Yes. HVAC preventive maintenance software tracks each AC unit, schedules recurring service visits, attaches the right checklist, records parts and readings and keeps history per unit. It supports quarterly or half-yearly service contracts for homes, offices and clinics.',
+  },
+  {
+    q: 'How do I choose the best preventive maintenance software?',
+    a: 'Define your equipment and visit frequency, test whether schedules are easy to set up for your own contracts, check phone access for technicians, confirm reminders and overdue tracking, review reports and ask for a demo with your real data before you decide.',
+  },
+  {
+    q: 'Is preventive maintenance software suitable for small companies?',
+    a: 'Yes, if it is simple to set up. A small service company with dozens of recurring visits benefits from reminders and history without needing a heavy enterprise system. Check that setup and pricing match your size.',
+  },
+  {
+    q: 'Is free preventive maintenance software enough?',
+    a: 'Free tools can work for a handful of units. They usually lack reminders, technician access on a phone, history per unit and support. As visits and customers grow, the time lost to manual follow-up often outweighs the saving.',
+  },
+  {
+    q: 'How does preventive maintenance software connect to AMC contracts?',
+    a: 'Many preventive visits come from annual maintenance contracts. Software can lay out each contract’s visits on the schedule, count visits used and remaining and flag renewals. Our AMC management software guide explains this in detail.',
+  },
+]
+
+export const PM_SOFTWARE_ARTICLE: BlogBlock[] = [
+  p(
+    'Preventive maintenance software is a system that plans routine servicing before equipment fails. It records each unit, sets how often it needs a visit, creates those visits on the schedule, reminds the team, collects a checklist and report for each one and keeps the service history. The aim is simple: fewer emergency breakdowns and no forgotten visits.',
+  ),
+  p(
+    'This guide is for owners and operations heads of AC, HVAC, CCTV, lift and solar service businesses in India that visit customer sites on a schedule. It explains what preventive maintenance software is, the features that matter, how it compares with a CMMS and a spreadsheet, and how to choose the best preventive maintenance software for a small or growing service company.',
+  ),
+  callout(
+    'Quick answer: good preventive maintenance software does five things. It records the equipment, schedules recurring visits, reminds the team before each one, captures a checklist and report on site and keeps the history per unit. If a tool cannot do those for your own equipment, keep looking.',
+  ),
+  h2('What Is Preventive Maintenance Software?'),
+  p(
+    'Preventive maintenance is planned servicing on a fixed schedule: cleaning AC coils every quarter, testing CCTV recorders and cabling twice a year, or inspecting a solar inverter on a set interval. The point is to catch small faults while they are still cheap to fix. Maintenance teams also call this planned preventive maintenance, or PPM.',
+  ),
+  p(
+    'Preventive maintenance software turns that plan into a working process. Instead of a list of dates in a notebook, every unit has a schedule, every visit is a job with a technician and a checklist, and every completed visit updates the unit’s history. For the technical side of what to inspect, see our [preventive maintenance guide](/blog/preventive-maintenance-guide-sri-lanka) and [AC service checklist](/blog/ac-service-checklist).',
+  ),
+  h3('Preventive vs reactive vs predictive maintenance'),
+  {
+    type: 'table',
+    caption: 'Preventive, reactive and predictive maintenance compared',
+    head: ['Approach', 'When work happens', 'Needs sensors?', 'Typical use'],
+    rows: [
+      ['Reactive', 'After a failure, when the customer calls', 'No', 'Breakdown repairs'],
+      ['Preventive', 'On a fixed schedule, before a fault appears', 'No', 'AMC visits, quarterly or half-yearly services'],
+      ['Predictive', 'When condition data shows servicing is needed', 'Yes', 'Large plants and critical equipment'],
+    ],
+  },
+  p(
+    'Most service businesses begin with preventive scheduling because it needs no sensors. It is also the model behind annual maintenance contracts, covered in our [AMC management software guide](/blog/amc-management-software).',
+  ),
+  h2('Why Service Businesses Need Preventive Maintenance Software'),
+  p(
+    'Preventive work is easy to promise and easy to forget. Without a system, the same problems repeat:',
+  ),
+  ul(
+    'Visits slip. A quarterly service becomes a yearly one because no one was reminded.',
+    'Breakdowns increase, because small issues such as a weak capacitor or a blocked drain were never inspected.',
+    'Visit records live in notebooks and phones, so nobody can tell what was done last time.',
+    'Technician workload bunches up, because scheduled visits were not planned across the calendar.',
+    'Customers see the gap. A missed visit on a paid contract damages trust and renewals.',
+    'The owner cannot see how many visits are due, done or overdue.',
+  ),
+  h2('Key Features of Preventive Maintenance Software'),
+  p('Use these capabilities as a checklist when you compare tools.'),
+  {
+    type: 'table',
+    caption: 'Key features of preventive maintenance software and why each matters',
+    head: ['Feature', 'What it does', 'Why it matters'],
+    rows: [
+      ['Equipment records', 'Stores each unit with model, location and customer', 'Every schedule starts from a known unit'],
+      ['Recurring schedules', 'Sets service intervals such as quarterly or half-yearly', 'Visits are planned, not remembered'],
+      ['Automatic visit creation', 'Lays out visits on the calendar', 'No retyping each job'],
+      ['Reminders', 'Flags upcoming visits ahead of time', 'Lets you plan technicians and parts'],
+      ['Technician assignment', 'Assigns each visit to a person and a slot', 'Clear ownership of every visit'],
+      ['Checklists', 'Attaches the right steps for the equipment type', 'Keeps work consistent'],
+      ['Photos, parts and sign-off', 'Captures evidence and customer acceptance on site', 'Proof of work and billing facts'],
+      ['Service history per unit', 'Keeps every visit against the equipment', 'The next technician starts informed'],
+      ['Overdue tracking and reports', 'Shows visits due, done and late', 'Gives the owner visibility'],
+    ],
+  },
+  h2('How Preventive Maintenance Software Works: Schedule to Service History'),
+  ul(
+    'Step 1: Add the customer and the equipment to be maintained.',
+    'Step 2: Set the service interval, usually from a contract or your standard plan.',
+    'Step 3: The visits appear on the schedule across the period.',
+    'Step 4: A dispatcher assigns each visit to a technician and confirms the time with the customer.',
+    'Step 5: The team is reminded before the visit is due.',
+    'Step 6: The technician follows the checklist, records readings, parts and photos and gets sign-off.',
+    'Step 7: The visit is saved against the unit and counted as done.',
+    'Step 8: Overdue visits are flagged and reviewed in the weekly report.',
+  ),
+  p(
+    'Each visit is a normal job, so it follows the same record described in our [work order format guide](/blog/work-order-format-for-service-businesses) and [job card format guide](/blog/job-card-format-for-service-businesses).',
+  ),
+  h2('Preventive Maintenance Software vs CMMS vs Spreadsheets'),
+  p(
+    'People often search for preventive maintenance software when they actually need either a plant CMMS or a field service tool. The right choice depends on who owns the equipment and where the work happens.',
+  ),
+  {
+    type: 'table',
+    caption: 'Spreadsheet, CMMS and field service software for preventive maintenance',
+    head: ['Option', 'Best for', 'Limits'],
+    rows: [
+      ['Spreadsheet', 'A handful of units and one person managing them', 'No reminders, no technician access, history is manual'],
+      ['CMMS', 'Maintenance teams managing assets inside their own plant or building', 'Often built around in-house teams, not customer sites and contracts'],
+      ['Field service software with scheduling', 'Service companies visiting customer equipment under contracts', 'Not designed for factory sensors or meter-based triggers'],
+    ],
+  },
+  p(
+    'If you run the equipment yourself, read our [CMMS guide for Indian businesses](/blog/computerized-maintenance-management-software) and [industrial maintenance management guide](/blog/industrial-maintenance-management). If you service other people’s equipment under contracts, field service software with preventive scheduling is usually the closer fit.',
+  ),
+  h2('HVAC Preventive Maintenance Software and Other Trades'),
+  h3('HVAC preventive maintenance software'),
+  p(
+    'HVAC preventive maintenance software tracks each AC unit, schedules recurring services, attaches a checklist and records parts, readings and sign-off. Clinics, offices and housing societies often sign quarterly contracts across many units, so the schedule must handle many units per site. See our [HVAC technician management guide](/blog/hvac-technician-management-amc-renewals).',
+  ),
+  h3('CCTV preventive maintenance'),
+  p(
+    'CCTV visits cover cameras, the recorder, cabling and power supply. Record camera count and recorder details on the unit and schedule periodic checks so footage gaps are found before an incident, not after.',
+  ),
+  h3('Lift and elevator service'),
+  p(
+    'Lift service follows strict visit schedules. If you service lifts, check that the software can treat each lift as a unit with its own schedule and visit history.',
+  ),
+  h3('Solar preventive maintenance'),
+  p(
+    'Solar plants need periodic inspection, cleaning and inverter checks. Schedule visits per system and record what was found. Our [solar after-sales service guide](/blog/solar-after-sales-service-management) covers the wider process.',
+  ),
+  h2('How to Choose the Best Preventive Maintenance Software'),
+  p(
+    'There is no single best preventive maintenance software for everyone. The best choice fits your equipment, your contracts and the size of your team. Use these questions.',
+  ),
+  {
+    type: 'table',
+    caption: 'Questions to ask when choosing preventive maintenance software',
+    head: ['Question', 'What to look for'],
+    rows: [
+      ['Can it model my equipment and intervals?', 'Units per customer and site, with quarterly, half-yearly or yearly schedules'],
+      ['Does it create visits from the schedule?', 'Visits appear on the calendar without retyping'],
+      ['Will reminders reach my team?', 'Upcoming and overdue visits are flagged'],
+      ['Can technicians use it on a phone?', 'Checklists, photos, parts and sign-off from the site'],
+      ['Does it keep history per unit?', 'Every visit is saved against the equipment'],
+      ['Does it connect to contracts and billing?', 'Visits link to AMC or warranty and to quotations'],
+      ['Is it suitable for a small company?', 'Setup and pricing fit your size'],
+      ['Is it built for India?', 'Support, onboarding and rupee billing that match local practice'],
+      ['Can I test it with my own data?', 'A demo or trial using your real units and schedules'],
+    ],
+  },
+  p(
+    'Small teams do not need an enterprise system. Look for preventive maintenance software for small companies that is quick to set up, works on a phone and does not demand a long implementation project.',
+  ),
+  p(
+    'Be cautious with free preventive maintenance software for anything beyond a few units. It usually stores dates but lacks phone access, reminders and per-unit history. For a wider checklist, see our guide to [choosing AC service management software](/blog/how-to-choose-ac-service-management-software).',
+  ),
+  h2('How to Implement Preventive Maintenance Software'),
+  ul(
+    'Step 1: List your recurring contracts and the equipment each one covers.',
+    'Step 2: Decide a standard interval and checklist per equipment type.',
+    'Step 3: Enter customers and units, starting with the contracts renewing soonest.',
+    'Step 4: Lay out the next quarter’s visits and assign technicians.',
+    'Step 5: Train technicians to use the checklist and sign-off on the phone.',
+    'Step 6: Review visits due, done and overdue every week.',
+    'Step 7: Adjust intervals and checklists using what the visit records show.',
+  ),
+  h2('Common Preventive Maintenance Mistakes'),
+  ul(
+    'Selling preventive contracts with no schedule behind them.',
+    'Using one checklist for every kind of equipment.',
+    'Bunching all visits into the same month and overloading technicians.',
+    'Not recording readings and parts, so trends are invisible.',
+    'Ignoring overdue visits until the customer complains.',
+    'Keeping contract data and visit history in separate places.',
+    'Choosing software on price without testing it on real schedules.',
+  ),
+  h2('How FSMFlow Helps Service Businesses Run Preventive Maintenance'),
+  p(
+    'The points below describe what FSMFlow documents on its product pages. FSMFlow schedules visits from warranty and AMC records; it is a field service platform, not an industrial CMMS with meter-based triggers or sensor integration.',
+  ),
+  ul(
+    'Scheduled visits: [warranty and AMC management](/features/warranty-management-software) lays out the year’s visits from the contract, shows each on the schedule and flags upcoming visits and renewals in advance.',
+    'Jobs and checklists: [work order management](/features/work-order-management-software) keeps checklists, parts, photos and service reports on each visit.',
+    'Technician access: the [field service app](/features/field-service-app) lets technicians open the unit’s history, tick the checklist, record parts and get customer sign-off on site.',
+    'Equipment history: [asset management](/features/asset-management-software) saves each visit, repair and part against the unit.',
+    'Parts: [inventory management](/features/inventory-management-software) tracks warehouse and van stock so the right parts are on hand.',
+  ),
+  p(
+    'To see how this fits your contracts, explore [FSMFlow for service businesses](/solutions/service-business-management-software), see the [HVAC field service solution](/solutions/hvac-field-service-software) or [book a demo](/demo).',
+  ),
+  h2('Frequently Asked Questions'),
+  ...PM_SOFTWARE_FAQS.flatMap((f) => [h3(f.q), p(f.a)]),
+  h2('Conclusion'),
+  p(
+    'Preventive maintenance software turns routine servicing from a list of intentions into a managed process: equipment records, recurring schedules, reminders, checklists on site and history per unit. It matters most when you hold many contracts and cannot afford forgotten visits.',
+  ),
+  p(
+    'List your equipment and intervals, compare tools with the questions above and test the shortlist on your own data. To see how FSMFlow handles scheduled visits, explore [FSMFlow for service businesses](/solutions/service-business-management-software) or [book a demo](/demo).',
+  ),
+]

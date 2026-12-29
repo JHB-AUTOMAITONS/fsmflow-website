@@ -1,5 +1,5 @@
 import { AirVent, ClipboardCheck, BarChart3, FileText, Briefcase, Cctv, ClipboardList, Compass, FileSignature, HardHat, Navigation, Package, ReceiptText, Route, Smartphone, SunMedium, Users, Wrench, TriangleAlert, Calculator, type LucideIcon } from 'lucide-react'
-import { CCTV_ARTICLE, CONSTRUCTION_ARTICLE, HVAC_ARTICLE, SERVICE_BUSINESS_ARTICLE, SOLAR_ARTICLE, CMMS_ARTICLE, MOBILE_FSM_ARTICLE, SERVICE_CONTRACT_ARTICLE, SERVICE_REPORT_FORMAT_ARTICLE, SERVICE_REQUEST_MANAGEMENT_ARTICLE, AC_SERVICE_SOFTWARE_ARTICLE, TECHNICIAN_SCHEDULING_ARTICLE, SOLAR_SOFTWARE_BUYERS_ARTICLE, CCTV_PROJECT_MANAGEMENT_ARTICLE, INDUSTRIAL_MAINTENANCE_ARTICLE, WEB_MAINTENANCE_NIGERIA_ARTICLE, DISPATCH_SOFTWARE_ARTICLE, PREVENTIVE_MAINTENANCE_ARTICLE, WHAT_IS_FSM_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_FAQS, FIELD_WORKFORCE_ARTICLE, FIELD_WORKFORCE_FAQS, CONTRACT_MANAGEMENT_ARTICLE, CONTRACT_MANAGEMENT_FAQS, SOLAR_FSM_ARTICLE, SOLAR_FSM_FAQS, FSA_ARTICLE, FSA_FAQS, JOB_CARD_ARTICLE, JOB_CARD_FAQS, WORK_ORDER_ARTICLE, WORK_ORDER_FAQS, CSRM_ARTICLE, CSRM_FAQS, AC_SRI_LANKA_ARTICLE, AC_SRI_LANKA_FAQS, FM_SINGAPORE_ARTICLE, FM_SINGAPORE_FAQS, HVAC_INVENTORY_ARTICLE, HVAC_INVENTORY_FAQS, SOLAR_ASM_ARTICLE, SOLAR_ASM_FAQS, CMMS_INDIA_ARTICLE, CMMS_INDIA_FAQS, FSR_ARTICLE, FSR_FAQS, FSMC_ARTICLE, FSMC_FAQS, HVAC_AMC_PRICING_ARTICLE, HVAC_AMC_PRICING_FAQS, AC_SERVICE_CHECKLIST_ARTICLE, AC_SERVICE_CHECKLIST_FAQS, HVAC_FTFR_ARTICLE, HVAC_FTFR_FAQS, QUOTATION_FORMAT_ARTICLE, QUOTATION_FORMAT_FAQS, JOB_CARD_FORMAT_ARTICLE, JOB_CARD_FORMAT_FAQS, WORK_ORDER_FORMAT_ARTICLE, WORK_ORDER_FORMAT_FAQS, AMC_SOFTWARE_ARTICLE, AMC_SOFTWARE_FAQS } from './blogArticles'
+import { CCTV_ARTICLE, CONSTRUCTION_ARTICLE, HVAC_ARTICLE, SERVICE_BUSINESS_ARTICLE, SOLAR_ARTICLE, CMMS_ARTICLE, MOBILE_FSM_ARTICLE, SERVICE_CONTRACT_ARTICLE, SERVICE_REPORT_FORMAT_ARTICLE, SERVICE_REQUEST_MANAGEMENT_ARTICLE, AC_SERVICE_SOFTWARE_ARTICLE, TECHNICIAN_SCHEDULING_ARTICLE, SOLAR_SOFTWARE_BUYERS_ARTICLE, CCTV_PROJECT_MANAGEMENT_ARTICLE, INDUSTRIAL_MAINTENANCE_ARTICLE, WEB_MAINTENANCE_NIGERIA_ARTICLE, DISPATCH_SOFTWARE_ARTICLE, PREVENTIVE_MAINTENANCE_ARTICLE, WHAT_IS_FSM_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_ARTICLE, FIELD_SERVICE_INDUSTRY_SOFTWARE_FAQS, FIELD_WORKFORCE_ARTICLE, FIELD_WORKFORCE_FAQS, CONTRACT_MANAGEMENT_ARTICLE, CONTRACT_MANAGEMENT_FAQS, SOLAR_FSM_ARTICLE, SOLAR_FSM_FAQS, FSA_ARTICLE, FSA_FAQS, JOB_CARD_ARTICLE, JOB_CARD_FAQS, WORK_ORDER_ARTICLE, WORK_ORDER_FAQS, CSRM_ARTICLE, CSRM_FAQS, AC_SRI_LANKA_ARTICLE, AC_SRI_LANKA_FAQS, FM_SINGAPORE_ARTICLE, FM_SINGAPORE_FAQS, HVAC_INVENTORY_ARTICLE, HVAC_INVENTORY_FAQS, SOLAR_ASM_ARTICLE, SOLAR_ASM_FAQS, CMMS_INDIA_ARTICLE, CMMS_INDIA_FAQS, FSR_ARTICLE, FSR_FAQS, FSMC_ARTICLE, FSMC_FAQS, HVAC_AMC_PRICING_ARTICLE, HVAC_AMC_PRICING_FAQS, AC_SERVICE_CHECKLIST_ARTICLE, AC_SERVICE_CHECKLIST_FAQS, HVAC_FTFR_ARTICLE, HVAC_FTFR_FAQS, QUOTATION_FORMAT_ARTICLE, QUOTATION_FORMAT_FAQS, JOB_CARD_FORMAT_ARTICLE, JOB_CARD_FORMAT_FAQS, WORK_ORDER_FORMAT_ARTICLE, WORK_ORDER_FORMAT_FAQS, AMC_SOFTWARE_ARTICLE, AMC_SOFTWARE_FAQS, PM_SOFTWARE_ARTICLE, PM_SOFTWARE_FAQS } from './blogArticles'
 
 /**
  * Blog content model.
@@ -993,6 +993,32 @@ export const BLOG_POSTS: BlogPost[] = [
     supports: '/features/warranty-management-software',
     body: AMC_SOFTWARE_ARTICLE,
     faqs: AMC_SOFTWARE_FAQS,
+  },
+  {
+    slug: 'preventive-maintenance-software',
+    title: 'Preventive Maintenance Software: Features, Benefits and How to Choose',
+    seoTitle: 'Preventive Maintenance Software: Features & How to Choose',
+    seoDescription:
+      'Preventive maintenance software schedules visits, sends reminders and keeps service history per unit. Compare features, CMMS and how to choose in India.',
+    excerpt:
+      'What preventive maintenance software does, the features that matter, how it compares with a CMMS and a spreadsheet, and how AC, CCTV, lift and solar businesses can choose.',
+    category: 'Service Management',
+    readMinutes: 13,
+    status: 'published',
+    icon: Wrench,
+    accent: 'mint',
+    image: {
+      src: '/blog-images/preventive-maintenance-software.webp',
+      alt: 'Illustration of a preventive maintenance schedule listing equipment, customers, due dates and visit status with a checklist attached to every visit',
+    },
+    publishedAt: '2026-12-29',
+    updatedAt: '2026-12-29',
+    author: 'FSMFlow Team',
+    primaryKeyword: 'Preventive Maintenance Software',
+    secondaryKeywords: ['HVAC preventive maintenance software', 'best preventive maintenance software', 'preventive maintenance software for small', 'planned preventive maintenance', 'preventive maintenance software vs CMMS', 'free preventive maintenance software', 'predictive maintenance', 'reactive maintenance', 'service history'],
+    supports: '/solutions/service-business-management-software',
+    body: PM_SOFTWARE_ARTICLE,
+    faqs: PM_SOFTWARE_FAQS,
   },
   {
     slug: 'run-amc-renewals-without-spreadsheets',
