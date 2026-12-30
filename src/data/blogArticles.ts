@@ -10599,3 +10599,213 @@ export const PM_SOFTWARE_ARTICLE: BlogBlock[] = [
     'List your equipment and intervals, compare tools with the questions above and test the shortlist on your own data. To see how FSMFlow handles scheduled visits, explore [FSMFlow for service businesses](/solutions/service-business-management-software) or [book a demo](/demo).',
   ),
 ]
+
+/* -------------------------------------------------------------------------- */
+/* AC installation charges in India                                            */
+/* -------------------------------------------------------------------------- */
+
+export const AC_INSTALL_FAQS: { q: string; a: string }[] = [
+  {
+    q: 'What are AC installation charges?',
+    a: 'AC installation charges are the fee for fitting an air conditioner at your site. They usually cover mounting the indoor and outdoor units, connecting copper piping, drain and power, and testing the system. Extras such as additional piping or a stand are often charged separately.',
+  },
+  {
+    q: 'What is included in AC installation charges?',
+    a: 'Basic installation commonly includes mounting the indoor unit, placing the outdoor unit, a standard length of copper piping, a drain pipe, the electrical connection and commissioning. What counts as standard differs by seller and contractor, so ask for the inclusions in writing.',
+  },
+  {
+    q: 'How much are AC installation charges in India?',
+    a: 'There is no single national rate. Charges vary by city, AC type, capacity, site conditions, extra materials and the contractor or brand. The reliable way to know is to get a written quotation that lists what is included and what is extra.',
+  },
+  {
+    q: 'What affects split AC installation charges?',
+    a: 'Split AC installation charges depend on capacity, the piping length between indoor and outdoor units, wall type, floor height, access for the outdoor unit, electrical work, drainage and whether an old AC must be removed.',
+  },
+  {
+    q: 'Are window AC installation charges lower than split AC?',
+    a: 'Window AC installation is usually simpler because there is no refrigerant piping between separate units, but it can still involve a window frame or cutout and a safe support. The actual charge depends on the site and the contractor.',
+  },
+  {
+    q: 'How are cassette AC installation charges different?',
+    a: 'Cassette AC installation charges are usually higher in effort because the indoor unit is fitted into a ceiling, with condensate drainage, ducting or piping above the false ceiling and often an electrician and ceiling work involved. Site surveys are common before quoting.',
+  },
+  {
+    q: 'Are new AC installation charges free with the purchase?',
+    a: 'It depends on the brand, model, seller and any offer running at the time. Some sellers include basic installation, others charge for it or for extras. Confirm in writing what is free and what is charged before you buy.',
+  },
+  {
+    q: 'Do brands like Voltas, LG or Daikin have fixed installation charges?',
+    a: 'Brands and their authorised service partners set their own installation terms, and these can differ by city, model and offer. Do not rely on a figure from the internet. Ask the seller or authorised installer for a current written quote.',
+  },
+  {
+    q: 'What extra charges can come with AC installation?',
+    a: 'Common extras are additional copper piping per metre, core cutting, an outdoor stand or bracket, extra wiring or a dedicated MCB, dismantling an old AC, drain extension and work at height or in hard-to-reach places.',
+  },
+  {
+    q: 'How should an HVAC contractor price AC installation?',
+    a: 'Build the price from labour, materials, travel, site difficulty and a margin, and list standard and extra items on separate lines. A clear written quotation with a validity date and payment terms avoids disputes about what was included.',
+  },
+  {
+    q: 'What should I check before paying AC installation charges?',
+    a: 'Check the scope, the standard piping length, the cost of extra piping, who supplies materials such as the stand, the warranty on installation work, the payment terms and whether the quotation is in writing with the contractor’s details.',
+  },
+  {
+    q: 'How can service businesses manage installation jobs better?',
+    a: 'Quote with parts and labour as separate lines, convert the approved quotation into a job, use a checklist and photos on site, collect customer sign-off and record the unit and warranty start date. Our guides to quotation format and work orders cover each step.',
+  },
+]
+
+export const AC_INSTALL_ARTICLE: BlogBlock[] = [
+  p(
+    'AC installation charges are the fee you pay to have an air conditioner fitted at your home or office. They usually cover mounting the indoor and outdoor units, connecting the copper piping, drain and power supply, and testing the system. The part that confuses most buyers is what the basic charge includes and what is billed as an extra.',
+  ),
+  p(
+    'This guide explains AC installation charges in India for both sides of the job. Customers will find what is normally included, what pushes the cost up and what to ask before booking. HVAC contractors will find how to build and write a clear installation quotation. We deliberately do not quote fixed rupee rates, because charges vary by city, brand, AC type and site, and any number we printed would soon be wrong.',
+  ),
+  callout(
+    'Quick answer: basic AC installation covers mounting both units, a standard length of piping, drain, electrical connection and testing. Extra piping, core cutting, a stand, extra wiring, removing an old AC and difficult access are often charged separately. Always get the inclusions and extras in writing before work starts.',
+  ),
+  h2('What Are AC Installation Charges?'),
+  p(
+    'AC installation charges pay for the labour, tools and basic materials needed to put a new air conditioner into working order at your site. They are separate from the price of the AC itself and from any later service or AMC.',
+  ),
+  p(
+    'Some sellers include basic installation in the purchase price, some charge a fixed fee and some quote after a site visit. Because practice differs, the same AC can end up with very different total installation costs depending on where it is bought and who fits it.',
+  ),
+  h2('What Is Included in AC Installation Charges?'),
+  p(
+    'There is no legal standard for "basic installation", so the list below shows common practice, not a guarantee. Treat it as a checklist to compare quotations.',
+  ),
+  {
+    type: 'table',
+    caption: 'What basic AC installation commonly includes and what is often charged extra',
+    head: ['Item', 'Usually included in basic installation', 'Often charged extra'],
+    rows: [
+      ['Indoor unit mounting', 'Mounting plate and fitting on a suitable wall', 'Difficult walls or special brackets'],
+      ['Outdoor unit placement', 'Placing on a ledge or existing support', 'Outdoor stand or bracket, work at height'],
+      ['Copper piping', 'A standard length stated by the installer', 'Additional length per metre, extra insulation'],
+      ['Drain pipe', 'Standard drain connection', 'Longer drain run or pump'],
+      ['Electrical connection', 'Connecting to an existing power point', 'New wiring, extra MCB, dedicated line'],
+      ['Wall work', 'A standard hole for piping', 'Core cutting through thick or reinforced walls'],
+      ['Testing and commissioning', 'Gas check, test run and demonstration', 'Repeat visits for site issues outside the installer’s scope'],
+      ['Old AC', 'Not usually included', 'Dismantling and disposal of an old unit'],
+    ],
+  },
+  h2('Factors That Affect AC Installation Charges'),
+  p('Two homes with the same AC can get very different quotes. These factors explain most of the gap:'),
+  ul(
+    'AC type and capacity: larger units and ducted or cassette systems need more work than a small split AC.',
+    'Piping length: the further the outdoor unit is from the indoor unit, the more copper pipe, insulation and labour are needed.',
+    'Wall and site conditions: thick or reinforced walls, false ceilings and tight shafts add time.',
+    'Floor height and access: outdoor units on upper floors or in hard-to-reach spots need safe access and sometimes extra staff.',
+    'Electrical readiness: a suitable power point and MCB must exist, or an electrician is needed.',
+    'Drainage: a long or awkward condensate route can need extra pipe or a pump.',
+    'Old AC removal: dismantling and carrying away an existing unit takes extra time.',
+    'City and contractor: labour rates, travel distance and company overheads differ.',
+  ),
+  h2('Split AC, Window AC and Cassette AC Installation Charges'),
+  p(
+    'The type of air conditioner changes what the installer has to do, and so what the quotation looks like.',
+  ),
+  {
+    type: 'table',
+    caption: 'How installation work differs by AC type',
+    head: ['AC type', 'What the installation involves', 'What to check on the quote'],
+    rows: [
+      ['Split AC', 'Indoor and outdoor units joined by copper piping, drain and wiring', 'Standard piping length, stand, extra piping rate'],
+      ['Window AC', 'Fitting into a window frame or wall cutout with support', 'Frame or cutout work, support bracket, safe mounting'],
+      ['Cassette AC', 'Ceiling-mounted indoor unit with piping and drain above the ceiling', 'Site survey, ceiling work, drain route, electrician'],
+      ['Ducted AC', 'Indoor unit with ducting to several outlets', 'Duct design, ceiling access, balancing and testing'],
+    ],
+  },
+  p(
+    'Searches such as split AC installation charges, window AC installation charges and cassette AC installation charges all come down to this list of tasks. The AC type decides which tasks apply to you.',
+  ),
+  h2('Brand-Wise AC Installation Charges: What to Check'),
+  p(
+    'Many buyers search for installation charges by brand name, for example Voltas, LG, Daikin, Godrej, Samsung, Blue Star or Panasonic. Brands and their authorised partners set their own installation terms, and these change with the model, city and any running offer. Brand names here are used only to describe the question buyers ask; we are not affiliated with any brand and we do not publish brand rates.',
+  ),
+  ul(
+    'Is basic installation free, or is there a fee, with this model and this seller?',
+    'What length of piping and what accessories count as standard?',
+    'What is the charge per extra metre of piping, and for core cutting and the stand?',
+    'Is the installation carried out by the brand’s authorised partner or a third party?',
+    'Does the brand’s warranty depend on installation by an authorised installer?',
+    'Will I get the terms and charges in writing before the visit?',
+  ),
+  h2('New AC Installation Charges: Questions to Ask Before You Book'),
+  ul(
+    'Ask for a written quotation that lists included items and extras.',
+    'Ask the installer to inspect the site, or share photos, so extras are not a surprise.',
+    'Check who supplies the stand, piping and wiring, and what quality is used.',
+    'Confirm whether electrical work is included and who is responsible for it.',
+    'Ask about the warranty on the installation work itself, separate from the AC warranty.',
+    'Confirm payment terms, such as advance and balance on completion.',
+    'Keep the invoice and the installation date. It helps with warranty claims later.',
+  ),
+  h2('How HVAC Contractors Should Price and Quote AC Installation'),
+  p(
+    'For contractors, installation is a repeatable job that is easy to under-price. A clear build-up and a clear quotation protect both margin and reputation.',
+  ),
+  {
+    type: 'table',
+    caption: 'Building up an AC installation price',
+    head: ['Cost element', 'How to price it', 'Show on the quotation as'],
+    rows: [
+      ['Labour', 'Technician time, helper time and any specialist such as an electrician', 'Installation labour line'],
+      ['Standard materials', 'Mounting plate, standard piping length, tape, insulation, drain pipe', 'Included in basic installation'],
+      ['Extra materials', 'Extra piping, stand, wiring and MCB at a per-unit rate', 'Separate lines with quantity and rate'],
+      ['Site difficulty', 'Height, access, wall type and time on site', 'Separate line or listed extras'],
+      ['Travel', 'Distance and number of visits', 'Included or a clear line'],
+      ['Margin and overheads', 'Your running cost plus profit', 'Built into the line rates'],
+    ],
+  },
+  h3('Steps to quote an AC installation'),
+  ul(
+    'Step 1: Capture the AC type, capacity, site address and photos of the install location.',
+    'Step 2: Inspect or review photos to estimate piping length, access and wall work.',
+    'Step 3: List standard inclusions and every extra as separate lines with rates.',
+    'Step 4: Add the total, validity date, payment terms and installation warranty.',
+    'Step 5: Send it the same day and follow up on a fixed date.',
+    'Step 6: Convert the approved quotation into a job with the same scope.',
+  ),
+  p(
+    'Our [quotation format guide](/blog/quotation-format-for-service-businesses) gives a ready template with the fields to include. For the AMC that often follows a new installation, see our [HVAC AMC pricing guide](/blog/hvac-amc-pricing-guide).',
+  ),
+  h2('Common AC Installation Mistakes'),
+  ul(
+    'Customers comparing only the headline installation fee and ignoring extras.',
+    'Contractors quoting "installation" with no list of what is included.',
+    'Not measuring the piping route, then arguing about extra metres afterwards.',
+    'Skipping the electrical check, which causes tripping or a second visit.',
+    'Poor drain slope that leads to water leakage later.',
+    'No commissioning test or customer demonstration.',
+    'Not recording the unit details and installation date, which weakens warranty claims.',
+    'No checklist or photos, so there is no evidence of how the work was done.',
+  ),
+  p(
+    'After installation, regular servicing keeps the unit performing. Our [AC service checklist](/blog/ac-service-checklist) covers what to inspect on each visit.',
+  ),
+  h2('How FSMFlow Helps HVAC Businesses Manage Installation Jobs'),
+  p(
+    'The points below describe what FSMFlow documents on its product pages. FSMFlow organises quotations, jobs and records; it does not set your prices.',
+  ),
+  ul(
+    'Quotations: [quotation software](/features/quotation-software) builds estimates with the unit, copper piping, stand, wiring and installation labour as separate lines, then converts the approved quotation into a job and an invoice.',
+    'Jobs: [work order management](/features/work-order-management-software) keeps the agreed scope, checklist, parts, photos and report on the installation job.',
+    'On-site work: the [field service app](/features/field-service-app) lets technicians tick the checklist, attach photos, record parts and get customer sign-off.',
+    'Unit and warranty: [asset management](/features/asset-management-software) and [warranty and AMC tracking](/features/warranty-management-software) record the unit and its warranty start at installation, and can carry it into an AMC.',
+  ),
+  p(
+    'To see how this works for installation jobs, explore [FSMFlow for HVAC field service](/solutions/hvac-field-service-software), read our [AC service management software guide](/blog/how-to-choose-ac-service-management-software) or [book a demo](/demo).',
+  ),
+  h2('Frequently Asked Questions'),
+  ...AC_INSTALL_FAQS.flatMap((f) => [h3(f.q), p(f.a)]),
+  h2('Conclusion'),
+  p(
+    'AC installation charges depend on what is included, the type of AC, the piping length, the site and the contractor, so the only dependable number is the one on a written quotation. Customers should compare scope, not just the headline fee. Contractors should list inclusions and extras clearly and quote quickly.',
+  ),
+  p(
+    'If you run an HVAC business and want installation quotes, jobs and warranty records in one place, explore [FSMFlow for HVAC field service](/solutions/hvac-field-service-software) or [book a demo](/demo).',
+  ),
+]
