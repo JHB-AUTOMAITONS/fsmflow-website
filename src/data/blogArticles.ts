@@ -10809,3 +10809,217 @@ export const AC_INSTALL_ARTICLE: BlogBlock[] = [
     'If you run an HVAC business and want installation quotes, jobs and warranty records in one place, explore [FSMFlow for HVAC field service](/solutions/hvac-field-service-software) or [book a demo](/demo).',
   ),
 ]
+
+/* -------------------------------------------------------------------------- */
+/* Technician app for service businesses                                      */
+/* -------------------------------------------------------------------------- */
+
+export const TECH_APP_FAQS = [
+  {
+    q: 'What is a technician app?',
+    a: 'A technician app is a mobile app that a service business gives to its own field technicians. It shows the day’s jobs, customer and unit details and a checklist, and lets the technician record work, photos, parts and customer sign-off, with the office seeing each update.',
+  },
+  {
+    q: 'What features should a technician app have?',
+    a: 'At minimum: a clear list of today’s jobs, customer and unit history, job status updates, a checklist, photo upload, parts used and customer sign-off. Owners should also check how fast it opens on a mid-range phone and how it behaves on poor network.',
+  },
+  {
+    q: 'Is a technician app the same as a gig platform app?',
+    a: 'No. Marketplace apps connect independent workers with customers. A technician app for a service business is used by your own employees to run your own jobs, with your customers, contracts and records. This guide covers the second kind.',
+  },
+  {
+    q: 'Do technicians need a smartphone for a technician app?',
+    a: 'Yes, a smartphone is needed, and a mid-range Android phone is usually enough. Ask the vendor which phone versions are supported and test on the phones your technicians already carry before you commit.',
+  },
+  {
+    q: 'Is there a technician app for Android?',
+    a: 'Most field service tools are used on Android phones, which most technicians in India already own. Confirm in a demo exactly how the app is delivered and which Android versions it supports, because that varies by product.',
+  },
+  {
+    q: 'What is the difference between an HVAC technician app and an electrical technician app?',
+    a: 'The core is the same: jobs, history, checklist, photos, parts and sign-off. The difference is the checklist and the records. An HVAC technician app needs AC service and installation checklists and unit history, while an electrical technician app needs site job checklists and material use.',
+  },
+  {
+    q: 'Can a technician app work without internet?',
+    a: 'It depends on the product. FSMFlow’s website does not state offline use, so ask about it in a demo. For any app, test it in a basement, lift or remote site where your technicians really work, and ask what happens to a job update when the network drops.',
+  },
+  {
+    q: 'How do I get technicians to actually use the app?',
+    a: 'Start with two or three simple actions such as updating job status and ticking the checklist, train in small groups, let your best technicians lead, and stop accepting WhatsApp updates as the record once the app is live. Reviewing a few jobs together in the first weeks helps.',
+  },
+  {
+    q: 'What does a technician app mean for the owner?',
+    a: 'The owner gets live job status, photo proof, checklist records and customer sign-off without chasing calls. Over time that means fewer disputes, quicker billing and cleaner service history for each customer and unit.',
+  },
+  {
+    q: 'Is a technician app better than WhatsApp for field teams?',
+    a: 'WhatsApp is fine for quick messages but it is not a record system. Job details, photos and approvals get buried in chats and cannot be reported on. A technician app keeps everything attached to the job and the customer.',
+  },
+  {
+    q: 'How much does a technician app cost?',
+    a: 'Pricing varies by vendor and is often per technician per month. FSMFlow’s pricing is not finalised on the website, so please ask in a demo. Whatever the vendor, compare the cost with what missed visits, lost photos and delayed billing cost you today.',
+  },
+  {
+    q: 'How does FSMFlow’s technician app work?',
+    a: 'FSMFlow’s field service app shows the technician’s jobs for the day, customer and unit details, a checklist, photo and parts capture and customer sign-off, with a service report generated from the checklist, parts and photos. The office sees status updates on the job.',
+  },
+]
+
+export const TECH_APP_ARTICLE: BlogBlock[] = [
+  p(
+    'A technician app is a mobile app that a service business gives to its own field technicians so they can see their jobs, record the work and close each visit from a phone. It replaces the daily stream of calls, WhatsApp messages and paper slips with one place where each job, customer and unit is recorded as the work happens.',
+  ),
+  p(
+    'This guide is for owners of AC, CCTV, solar, electrical and other service companies who are wondering what a technician app would actually change. It explains what technicians do in it, what the owner gets, which features matter, how to compare it with WhatsApp and paper, and how to roll it out to a team that is used to the old way. It is about apps for your own technicians, not marketplace apps that connect independent workers with customers.',
+  ),
+  callout(
+    'Quick answer: a good technician app shows today’s jobs in order, gives customer and unit history before arrival, runs a checklist, captures photos and parts, takes customer sign-off and updates the office live. Judge it on the technician’s experience on a mid-range phone, not on the office demo.',
+  ),
+  h2('What Is a Technician App?'),
+  p(
+    'A technician app is the technician’s side of a field service system. The office creates and assigns jobs, and the app puts each job in the technician’s hand, then sends back status, notes, photos, parts and the customer’s sign-off. Some people call it a field service technician app or a service technician app; the idea is the same.',
+  ),
+  p(
+    'It is different from a calling or chat app. A call tells the technician where to go. A technician app also tells them who the customer is, what is installed, what was done last time and what must be checked, and then keeps a record of what was done this time.',
+  ),
+  h2('What Technicians Do in a Technician App'),
+  p('A technician’s day in the app usually follows the same few steps:'),
+  ul(
+    'Open the day’s job list and see the next job at the top with address and time.',
+    'Check customer details, unit history, warranty and AMC status before leaving.',
+    'Update status as the day moves: on the way, arrived, work started, completed.',
+    'Work through the checklist for the job type and tick each step.',
+    'Add before-and-after photos and record the parts used.',
+    'Take the customer’s sign-off on the phone and close the job.',
+  ),
+  p(
+    'Each of these steps replaces something that used to be a phone call, a message or a handwritten note. The fewer steps the technician must think about, the more likely the app is used on every job.',
+  ),
+  h2('What the Owner Gets From a Technician App'),
+  p('For the owner and the office team, the value is visibility and records:'),
+  ul(
+    'Live job status without calling each technician.',
+    'Photo and checklist proof of work, attached to the job at the time.',
+    'Customer sign-off recorded on the visit, which reduces disputes.',
+    'Parts used recorded against the job, which supports billing and stock control.',
+    'A service history for every customer and unit, ready for the next visit or the AMC renewal.',
+    'Faster billing, because the paperwork is finished at the customer’s door.',
+  ),
+  h2('Technician App Features to Look For'),
+  p(
+    'Demos are usually led by the office screens. Use this table to make sure the technician side gets equal attention. It lists what to expect from a technician app features checklist and what to ask for in each area.',
+  ),
+  {
+    type: 'table',
+    caption: 'Technician app features to check before you buy',
+    head: ['Feature', 'What to look for', 'Question to ask in the demo'],
+    rows: [
+      ['Job list', 'Today’s jobs in order, with area, time and job type', 'How does a technician see a job added in the middle of the day?'],
+      ['Customer and unit history', 'Address, contact, units, warranty and last visit', 'Can the technician open the unit’s past jobs on site?'],
+      ['Status updates', 'Simple taps for on the way, arrived, started, completed', 'How quickly does the office see a change?'],
+      ['Checklists', 'Checklists by job type that the technician ticks', 'Can we use our own AC, CCTV or solar checklists?'],
+      ['Photos', 'Before-and-after photos attached to the job', 'How many photos can be attached, and where are they stored?'],
+      ['Parts used', 'Parts recorded against the job', 'Does stock update when the job is closed?'],
+      ['Customer sign-off', 'Signature or confirmation on the phone', 'What does the customer receive afterwards?'],
+      ['Speed on a mid-range phone', 'Opens quickly and works with one hand', 'Can we test it on our technicians’ own phones?'],
+      ['Poor network behaviour', 'Clear behaviour when the signal drops', 'What happens to an update made without internet?'],
+      ['Language and simplicity', 'Short screens, little typing', 'How long does it take to train a new technician?'],
+    ],
+  },
+  h2('Technician App vs WhatsApp vs Paper'),
+  p(
+    'Most small service teams start with calls and WhatsApp, and many keep paper job cards. These work until volume grows. The table below compares the three with a technician app on the things owners usually care about.',
+  ),
+  {
+    type: 'table',
+    caption: 'Technician app compared with WhatsApp and paper job cards',
+    head: ['Need', 'WhatsApp and calls', 'Paper job card', 'Technician app'],
+    rows: [
+      ['Job instructions', 'Buried in chat history', 'Written by the office, can be unclear', 'Attached to the job'],
+      ['Unit history', 'Someone has to remember it', 'Needs a separate file', 'Opens from the customer and unit record'],
+      ['Photos', 'Scattered in chats and gallery', 'Not possible', 'Attached to the job at the time'],
+      ['Customer sign-off', 'Verbal or by message', 'Paper signature that may be lost', 'Taken on the phone and recorded'],
+      ['Live status', 'Phone calls', 'Known only when the slip comes back', 'Updated on the job as the day moves'],
+      ['Reporting', 'Manual and slow', 'Manual re-typing', 'Built from job records'],
+      ['Audit trail', 'Weak', 'Depends on filing', 'Each update is recorded on the job'],
+    ],
+  },
+  p(
+    'None of this means WhatsApp must disappear. It is useful for quick messages. The shift is that the job record, not the chat, becomes the source of truth. Our guide to [job card format](/blog/job-card-format-for-service-businesses) shows what a good job record should contain, and the [work order format](/blog/work-order-format-for-service-businesses) guide explains how that record starts.',
+  ),
+  h2('Technician App for HVAC, Electrical and Other Trades'),
+  p(
+    'The core flow is the same in every trade. What changes is the checklist, the records and the kind of photo that matters most.',
+  ),
+  h3('HVAC technician app'),
+  p(
+    'An HVAC technician app should handle installation, repair and AMC visits. The technician needs the unit’s model and warranty status, the service checklist for the visit and the history of previous gas top-ups or repairs. Our [AC service checklist](/blog/ac-service-checklist) is a good starting point for the checklist itself, and the guide on [HVAC first-time fix rate](/blog/hvac-first-time-fix-rate) shows why arriving informed matters.',
+  ),
+  h3('Electrical technician app'),
+  p(
+    'An electrical technician app is used for site jobs, fault visits and small installations. The checklist focuses on safety checks and materials used, and photos of the finished work are the best protection against later disputes. Material use recorded on the job also helps with billing.',
+  ),
+  h3('CCTV and solar technicians'),
+  p(
+    'CCTV crews need the camera list and locations and a handover checklist. Solar crews need the system details and after-sales visit history. In both cases the app is where the site record is built, so the next visit starts with facts rather than memory.',
+  ),
+  h2('Technician App for Android: Practical Checks'),
+  p(
+    'Most technicians in India carry Android phones, and many are mid-range or a few years old. When you evaluate a technician app for Android, treat these as pass or fail checks:',
+  ),
+  ul(
+    'Test on the phones your technicians already use, not on a new demo phone.',
+    'Check how long the job list takes to open on mobile data.',
+    'Check what happens when the network drops in a lift, basement or remote site.',
+    'Check that photos upload without freezing the app.',
+    'Check that a technician can finish a job in a few taps, one handed.',
+    'Ask how data is handled if a phone is lost or changed.',
+  ),
+  p(
+    'Ask the vendor to state clearly what the app does without internet, instead of assuming. FSMFlow’s website does not describe offline use, so ask about it in a demo if your technicians work in weak-signal sites.',
+  ),
+  h2('How to Roll Out a Technician App to Your Team'),
+  p(
+    'The technology is the easy part. Adoption is the real project. A steady rollout works better than switching everyone overnight.',
+  ),
+  ul(
+    'Pick one trade or one team of three to five technicians to start.',
+    'Teach only a few actions first: view the job, update status, tick the checklist and add photos.',
+    'Train in small groups on their own phones, with real jobs, not slides.',
+    'Name one or two senior technicians as helpers who can answer questions.',
+    'Stop accepting job updates on WhatsApp as the official record once the app is live.',
+    'Review a handful of completed jobs together each week and fix confusing steps.',
+    'Add more features, such as parts and sign-off, after the basics are habit.',
+  ),
+  p(
+    'Resistance usually comes from fear of extra work or of being watched. Explain what the app removes for them: fewer calls from the office, no paper to carry, quicker proof when a customer questions a visit. If it only feels like extra monitoring, it will be avoided.',
+  ),
+  h2('Common Technician App Mistakes to Avoid'),
+  ul(
+    'Choosing on the office dashboard and never testing the technician’s screens.',
+    'Making the checklist so long that technicians tick everything without checking.',
+    'Keeping the old paper process running in parallel for months.',
+    'Skipping training because the app looks simple.',
+    'Not deciding who is responsible for fixing wrong or missing updates.',
+    'Expecting live visibility while technicians have no data connection and no plan for it.',
+  ),
+  h2('How FSMFlow’s Technician App Helps'),
+  p(
+    'FSMFlow’s [field service app](/features/field-service-app) is built around the technician’s day. It opens on the day’s jobs in order, shows customer and unit details with warranty and AMC status, and lets the technician work through a checklist, attach photos, record parts used and take customer sign-off. A service report is generated from the checklist, parts and photos on the job, and the office sees each status change on the job.',
+  ),
+  p(
+    'The jobs come from [work order management](/features/work-order-management-software), technician availability is handled in [employee management](/features/employee-management-software), and parts used feed [inventory management](/features/inventory-management-software). That way the app is not a separate tool but the field end of one system. If you want the wider picture, read our guides to [mobile field service management software](/blog/mobile-field-service-management-software) and [technician scheduling software](/blog/technician-scheduling-software-for-service-businesses).',
+  ),
+  p(
+    'We have not claimed offline use, specific phone support or automatic customer messages, because the website does not state them. Ask about anything that matters to your team in a demo.',
+  ),
+  h2('Frequently Asked Questions'),
+  ...TECH_APP_FAQS.flatMap((f) => [h3(f.q), p(f.a)]),
+  h2('Conclusion'),
+  p(
+    'A technician app turns a phone into the technician’s job card, checklist, camera and sign-off pad, and gives the owner a live, reliable record of every visit. The best choice is the one your technicians will actually open on every job, so test it on their phones, start small and keep the process simple.',
+  ),
+  p(
+    'To see how FSMFlow’s technician app works for your trade, explore the [field service app](/features/field-service-app), see the [HVAC](/solutions/hvac-field-service-software), [CCTV](/solutions/cctv-software) and [solar](/solutions/solar-software) solutions, or [request a demo](/demo).',
+  ),
+]
